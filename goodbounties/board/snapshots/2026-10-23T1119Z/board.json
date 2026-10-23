@@ -1,0 +1,4806 @@
+{
+  "runAt": "2026-10-23T11:19:56.415Z",
+  "totalCount": 197,
+  "fetched": 197,
+  "baseline": "2026-10-23 full scan (snapshot/2026-10-23/raw, 10:36 UTC)",
+  "items": [
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/184",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqekc",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 184,
+      "title": "[Enhancement] Update / Pull with page Refresh",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/184",
+      "author": "decentralauren",
+      "assignees": [
+        "decentralauren"
+      ],
+      "labels": [
+        "P2 - Medium",
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/186",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUpA",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 186,
+      "title": "[Enhancement] Share Donation on Twitter / X",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/186",
+      "author": "decentralauren",
+      "assignees": [
+        "L03TJ3",
+        "decentralauren"
+      ],
+      "labels": [
+        "Future GoodBounty"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/209",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqemU",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 209,
+      "title": "Update \"Please see smart contract\" Info to have rich description.",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/209",
+      "author": "sirpy",
+      "assignees": [
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 5
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/223",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUrE",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 223,
+      "title": "Loading state for GoodCollective",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/223",
+      "author": "decentralauren",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "Future GoodBounty"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/233",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeo4",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 233,
+      "title": "WIP - Update GoodCollective contracts to support other Supertokens on Celo",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/233",
+      "author": "decentralauren",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/234",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeqs",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 234,
+      "title": "Update descriptive text for Red Tent pools with payment logic",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/234",
+      "author": "decentralauren",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/268",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqes0",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 268,
+      "title": "[BUG, GoodCollective]  total received not calculating in the wallet profile",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/268",
+      "author": "vldkhh",
+      "assignees": [
+        "nickventon"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 6
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocol/issues/288",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeC8",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocol",
+      "number": 288,
+      "title": "GoodDollar OFT - LayerZero Cross-Chain Bridge",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocol/issues/288",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocol/issues/290",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeFk",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocol",
+      "number": 290,
+      "title": "Update buygdclone to work with glo and mento reserve",
+      "state": "OPEN",
+      "stateReason": "REOPENED",
+      "url": "https://github.com/GoodDollar/GoodProtocol/issues/290",
+      "author": "sirpy",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocol/issues/297",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUvg",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocol",
+      "number": 297,
+      "title": "[Feature]: GoodDAO MVP Governance Contract",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocol/issues/297",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/50",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZu8",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 50,
+      "title": "Getting people to donate to the protocol ",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/50",
+      "author": "sirpy",
+      "assignees": [
+        "sirpy"
+      ],
+      "labels": [
+        "Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 5
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/113",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZyk",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 113,
+      "title": "User should have a DAO Treasury dashboard",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/113",
+      "author": "sirpy",
+      "assignees": [
+        "YpetrovAJ"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/129",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZ1I",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 129,
+      "title": "User should be able to donate his staking rewards",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/129",
+      "author": "sirpy",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/144",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZ3U",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 144,
+      "title": "Replacement/Cancelled transactions are not handled in the pending/confirmed cycle",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/144",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/210",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZ5Y",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 210,
+      "title": "Implement savings feature",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/210",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "Ready for deploy",
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/260",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZ7k",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 260,
+      "title": "Finalize savings UI",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/260",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "QA",
+        "UI"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/305",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZ90",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 305,
+      "title": "Update dark theme",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/305",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "On Hold",
+        "UI"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodProtocolUI/issues/583",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/502",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqaEQ",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 502,
+      "title": "Update Buy G$ FAQ",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/502",
+      "author": "patpedrosa",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "On Hold"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 5
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/533",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqaGY",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 533,
+      "title": "[UX/UI]: Fix FAQ formatting on buygd page",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/533",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "On Hold",
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/556",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUks",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 556,
+      "title": "[GoodID]: handle next task with posthog",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/556",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "Future GoodBounty",
+        "P2 - Medium Priority"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/581",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqaJE",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 581,
+      "title": "[BUG, GoodDapp, GoodID] The Claiming from RedTent pool shows after refreshing the page",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/581",
+      "author": "vldkhh",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "P2 - Medium Priority"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/583",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUnI",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 583,
+      "title": "Feat: unify desing systems",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/583",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "Epic",
+        "Future GoodBounty",
+        "improvement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/584",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqaLk",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 584,
+      "title": "Feat: UI for minting UBI",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/584",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "improvement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/5",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeHY",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 5,
+      "title": "Should also check UBI pool if wallet can claim",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/5",
+      "author": "sirpy",
+      "assignees": [
+        "Oliverpt-1"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/9",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeKQ",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 9,
+      "title": "Improve SDK readme to include faucet and engagement rewards",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/9",
+      "author": "sirpy",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/46",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhC848c",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 46,
+      "title": "Fix: resolve savings sdk bugs and create demo",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/46",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/49"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/66",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg6Caqw",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 66,
+      "title": "Claim broken for new wallets",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/66",
+      "author": "vtamara",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "question"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/303",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqagk",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 303,
+      "title": "Error: topwallet timeout or unexpected: Request timeout: topwallet tx timeout",
+      "state": "CLOSED",
+      "stateReason": "NOT_PLANNED",
+      "url": "https://github.com/GoodDollar/GoodServer/issues/303",
+      "author": "sentry",
+      "assignees": [
+        "vldkhh"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/333",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqai0",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 333,
+      "title": "user index by address/mobile/email should be done on user profiles database",
+      "state": "CLOSED",
+      "stateReason": "NOT_PLANNED",
+      "url": "https://github.com/GoodDollar/GoodServer/issues/333",
+      "author": "sirpy",
+      "assignees": [
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/339",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqak8",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 339,
+      "title": "(Chore) Plan and migrate server to vercel",
+      "state": "CLOSED",
+      "stateReason": "NOT_PLANNED",
+      "url": "https://github.com/GoodDollar/GoodServer/issues/339",
+      "author": "sirpy",
+      "assignees": [
+        "johnsmith-gooddollar"
+      ],
+      "labels": [
+        "Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/426",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqan0",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 426,
+      "title": "Add extra log for balance check",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodServer/issues/426",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/487",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqaqQ",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 487,
+      "title": "Location, Location, Location ",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodServer/issues/487",
+      "author": "Mile91SusitnaNorth",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/509",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqasw",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 509,
+      "title": "KMS Ethereum Signing Library",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodServer/issues/509",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/512",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqavw",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 512,
+      "title": "Migrate to new alchemy API endpoint",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodServer/issues/512",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/12",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeMs",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 12,
+      "title": "[Bug]: Non-compatible value is returned as 'XRP Private key' that cannot be used as import in other wallets",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/12",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/45"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/23",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUx8",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 23,
+      "title": "[Feature]: Update main screen app-icons layout",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/23",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/24"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/37",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeP8",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 37,
+      "title": "[Feature Request]: Automated Playwright and Screenshot Flow",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/37",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/38",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUz0",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 38,
+      "title": "[PLAN] Automated Playwright and Screenshot Flow",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/38",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWallet/issues/37",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/39"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/41",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeSU",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 41,
+      "title": "Support xdc-prefixed addresses as valid format",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/41",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/44"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/50",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeXw",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 50,
+      "title": "Investigate and improve token curation for wallet token list",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/50",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/52",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeZ0",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 52,
+      "title": "Feature Request: Prepare GoodWallet for GoodWidget Integration",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/52",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/53",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqU2E",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 53,
+      "title": "[PLAN] Prepare GoodWallet for GoodWidget integration",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/53",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWallet/issues/52",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/54"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/76",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqU7k",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 76,
+      "title": "[DRAFT] Complete external-wallet login in GoodWallet",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/76",
+      "author": "L03TJ3",
+      "assignees": [
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/194",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZTw",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 194,
+      "title": "GoodID - Refresh Credentials",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/194",
+      "author": "decentralauren",
+      "assignees": [
+        "decentralauren"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/195",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZWM",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 195,
+      "title": "[GoodId]: Cache recent claim list",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/195",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/204",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZYI",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 204,
+      "title": "Add GoodID credential for when people belong to GoodCollective pools",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/204",
+      "author": "decentralauren",
+      "assignees": [
+        "decentralauren"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/227",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUdI",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 227,
+      "title": "Fix sticky header on Post-claim screen (look for elsewhere, too)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/227",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "Future GoodBounty"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/232",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZQw",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 232,
+      "title": "Improve translation workflow and CMS handling",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/232",
+      "author": "decentralauren",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/233",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZbc",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 233,
+      "title": "[GoodID, Bug] - Claim button shown after claim",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/233",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/258",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZdU",
+      "status": "To be organized",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 258,
+      "title": "Onramper requires url signing",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/258",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/59",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2wbRw",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 59,
+      "title": "Face verification broken",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/59",
+      "author": "blahkheart",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/62",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3IMqE",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 62,
+      "title": "ClaimSDK: support optional transaction-submitted callback before confirmation",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/62",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/63"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/68",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAKRCM",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 68,
+      "title": "bridging-sdk: package not published to npm (blocks GoodWidget#243)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/68",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/49",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0Q1oQ",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 49,
+      "title": "[Feature Proposal] Device verification for GoodWallet access and sensitive actions",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/49",
+      "author": "edehvictor",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/84",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgy46kQ",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 84,
+      "title": "[Feature]: Integrate invite-sdk into citizen-claim-widget following GoodWallet design & flow",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/84",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/85",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgy5AMk",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 85,
+      "title": "[PLAN] Integrate invite SDK into citizen-claim-widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/85",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/84",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/91"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/94",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgzBQ0w",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 94,
+      "title": "Convert buy G$ to a goodwidget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/94",
+      "author": "sirpy",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/113",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgz9LGU",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 113,
+      "title": "[Feature]: Add Connect-a-wallet widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/113",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/114",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgz9iPw",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 114,
+      "title": "[PLAN] Add Connect-a-wallet widget to GoodWidget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/114",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/113",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/116"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/120",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0RvaM",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 120,
+      "title": "AI Credits improvements — multi-buyer and channel list",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/120",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/124",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0WySw",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 124,
+      "title": "Opened channels list and close flow in AI Credits widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/124",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/120",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/127",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0a2Ek",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 127,
+      "title": "[Feature]: Add Superfluid Campaign GoodWidget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/127",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/129",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0eogc",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 129,
+      "title": "[PLAN] Add Superfluid Campaign GoodWidget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/129",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/127",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/137",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg02UVY",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 137,
+      "title": "Extract buyerAddress & operatorSignature from URL",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/137",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/139",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1TPg0",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 139,
+      "title": "[Feature]: Add Scorecard (KPI card) chart component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/139",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/141",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1YQ0k",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 141,
+      "title": "[DRAFT][PLAN] Add Scorecard (KPI card) chart component to packages/ui",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/141",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/139",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/144",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1nHek",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 144,
+      "title": "[Feature]: Add Bar chart component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/144",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/145",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1nH3E",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 145,
+      "title": "[Feature]: Add Line/Area chart component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/145",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/146",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1nILE",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 146,
+      "title": "[Feature]: Add Data Table component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/146",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/147",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1nNfo",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 147,
+      "title": "[DRAFT][PLAN] Add Pie/Donut, Bar, Line/Area, and Data Table chart components to packages/ui",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/147",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/143",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/155",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2GwrI",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 155,
+      "title": "[Feature] AI Credits × AntSeed: intro, terminology, and embed UX",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/155",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/158",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2ISaU",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 158,
+      "title": "[Feature] AI Credits widget: Disconnect button (standalone only)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/158",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/160",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2Qa5I",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 160,
+      "title": "[Feature] AI Credits widget: buyer key setup — generate vs import choice",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/160",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/167",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2uJzw",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 167,
+      "title": "Adopt createViemFallbackClient in manual viem client call sites",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/167",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/172",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg216lE",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 172,
+      "title": "[PATCH] GovernanceWidget follow-up: skip onboarding, Storybook alignment, QA re-audit",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/172",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/176",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3ChA4",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 176,
+      "title": "[Feature] AI Credits analytics data widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/176",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/178",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3Dul4",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 178,
+      "title": "[DRAFT][PLAN] AI Credits analytics data widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/178",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/186",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3MMl0",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 186,
+      "title": "[PLAN] AI Credits onboarding: Download AntSeed step content",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/186",
+      "author": "L03TJ3",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/190",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3ST1c",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 190,
+      "title": "[PATCH] Citizen-claim-widget invite how-it-works: contract-sourced thresholds",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/190",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [
+        "patch"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/191"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/197",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3Yh_U",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 197,
+      "title": "[PLAN] AI Credits onboarding: Download AntSeed step content",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/197",
+      "author": "blueogin",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/198"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/205",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3gs-g",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 205,
+      "title": "[Polish] AI Credits Setup onboarding — copy, UX, and UI finalization",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/205",
+      "author": "blueogin",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/222",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg4y7sE",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 222,
+      "title": "[Feature] AI Credits dashboard: display, labeling, and scale fixes",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/222",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/227"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/223",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg4zBfc",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 223,
+      "title": "[Feature] Scorecard: add subtitle prop",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/223",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/224",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg4zCoo",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 224,
+      "title": "[DRAFT][PLAN] AI Credits dashboard: display, labeling, and scale fixes",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/224",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/225",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg4zGsU",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 225,
+      "title": "[DRAFT][PLAN] Scorecard: add subtitle prop",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/225",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/223",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/243",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAJf5Y",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 243,
+      "title": "[Feature] Bridging GoodWidget using the bridging SDK",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/243",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "pheobeayo"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/244",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAKC9I",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 244,
+      "title": "[DRAFT][PLAN] Bridging GoodWidget using the bridging SDK",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/244",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/243",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/245",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAXMcA",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 245,
+      "title": "[GoodBounty-Patch] Connect-a-wallet widget: follow-up fixes and testing",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/245",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 6
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/246",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAYzi4",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 246,
+      "title": "[Feature] Create a Next Task component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/246",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/248"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/247",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAcPys",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 247,
+      "title": "[DRAFT][PLAN] Create a Next Task component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/247",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/250",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAf094",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 250,
+      "title": "[Feature] Widget showcase in storybook",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/250",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "0xOlivanode"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/252",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAp1qc",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 252,
+      "title": "[PLAN] Widget showcase in storybook",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/252",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/253"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/254",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhArVHg",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 254,
+      "title": "[BountyPrep] Storybook: missing primitives and design system gaps",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/254",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/264",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCZveM",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 264,
+      "title": "[DRAFT][GoodBounty] Finalize Widget showcase in Storybook PR (#253)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/264",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/267",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhC9Wo4",
+      "status": "Prepare AI Task",
+      "stage": "01",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 267,
+      "title": "[QA][Draft] - Governance Widget in storybook",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/267",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/75",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/635",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgsmHH8",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 635,
+      "title": "Bug: Error displayed before Approve/Swap on Celo Reserve, but transaction completes",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/635",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/636"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/640",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgt00-s",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 640,
+      "title": "Feat: Fuse -> Celo staking migration: modal on Savings and Stake",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/640",
+      "author": "blueogin",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [
+        "improvement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/641"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/40",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgztbxM",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 40,
+      "title": "[GoodBounty] Finalize automated Playwright screenshot flow PR",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/40",
+      "author": "L03TJ3",
+      "assignees": [
+        "Godbrand0"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWallet/issues/37",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 10
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/75",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgyLFa4",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 75,
+      "title": "[Feature]: Build functionality into GovernanceWidget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/75",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3DqwU",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 177,
+      "title": "[Feature] AI Credits: Update Setup onboarding, signer key flow, and AntSeed guidance",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "author": "blueogin",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/206"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/255",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhBBtU4",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 255,
+      "title": "[GoodBounty-Patch] Streaming widget: light-theme parity and UI structure alignment",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/255",
+      "author": "blueogin",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/256"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/257",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhBMG70",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 257,
+      "title": "[GoodBounty] Fix per-chain decimals, wallet-gate, and chain-selection bugs in Bridging GoodWidget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/257",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 8
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/263",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCLb90",
+      "status": "In Progress",
+      "stage": "03",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 263,
+      "title": "[QA] Streaming widget — full exploratory sweep (ties to PR #256)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/263",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "Khemmie-Ray"
+      ],
+      "labels": [
+        "GoodBounties - QA"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 8
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodServer/issues/574",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqb7U",
+      "status": "In Review",
+      "stage": "04",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodServer",
+      "number": 574,
+      "title": "AdminWallet init crashes process when all admin wallets are underfunded",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodServer/issues/574",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodServer/pull/575"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/221",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiJwQ",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 221,
+      "title": "Wallet Detail - Action Summary & Action Logs for stewards",
+      "state": "OPEN",
+      "stateReason": "REOPENED",
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/221",
+      "author": "decentralauren",
+      "assignees": [
+        "EmekaManuel"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodCollective/pull/297"
+      ],
+      "comments": 10
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/287",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiMLk",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 287,
+      "title": "[Epic] - Community Pools",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/287",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/314",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgmEQmk",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 314,
+      "title": "Feature: Bulk Add Members to Pools in UI",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/314",
+      "author": "sirpy",
+      "assignees": [
+        "0xcoredev"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodCollective/pull/315"
+      ],
+      "comments": 16
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/317",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgnLuuw",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 317,
+      "title": "Update: Create a UBI Pool",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/317",
+      "author": "L03TJ3",
+      "assignees": [
+        "0xcoredev"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodCollective/pull/318"
+      ],
+      "comments": 9
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/10",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiN-I",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 10,
+      "title": "Add Farcaster support for the identity flow",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/10",
+      "author": "L03TJ3",
+      "assignees": [
+        "vortex-hue"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/14",
+        "https://github.com/GoodDollar/GoodSDKs/pull/57"
+      ],
+      "comments": 5
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/55",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgzhwNU",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 55,
+      "title": "[Bug]: InviteSDK blocks late inviter attachment supported by InvitesV2",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/55",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/56"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/35",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgzzWks",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 35,
+      "title": "Change OTP to SMS in UI",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/35",
+      "author": "sirpy",
+      "assignees": [],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/275",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUgw",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 275,
+      "title": "[GoodBounty-QA]: Testing of reserve swapping with delegation marked wallets",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/275",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "GoodBounties - QA"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/10",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrPP7M",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 10,
+      "title": "[Plan] feat: Citizen SDK → Citizen Claim Widget Migration",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/10",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/11"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/15",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrt3jc",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 15,
+      "title": "[Plan]: Build GoodReserve Widget — Reserve swap UI backed by GoodReserve SDK",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/15",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/39"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/26",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgtEENg",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 26,
+      "title": "[Feature]: Create a streaming widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/26",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/31"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/42",
+      "itemId": "PVTI_lADOAn88J84BIo_wzguE50E",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 42,
+      "title": "[PLAN] Create staking migration widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/42",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/40",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/43"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/61",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgwSDqw",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 61,
+      "title": "AI Credits Widget: Buy AI coding credits with G$",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/61",
+      "author": "blueogin",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/62",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgwljq8",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 62,
+      "title": "[PLAN] AI Credits Widget: Buy AI coding credits with G$",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/62",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/61",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/63"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/74",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgyBjho",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 74,
+      "title": "AI Credits Widget — UX improvements for buy and manage flows",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/74",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/61",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/78"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/79",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgyqUW0",
+      "status": "QA Needed",
+      "stage": "05",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 79,
+      "title": "Feature: AI Credits Widget UX polish (errors, badges, Manage stats)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/79",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/81"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/109",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgzuYUw",
+      "status": "Prepare for Deployment",
+      "stage": "06",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 109,
+      "title": "[GoodBounty]: Finalize citizen claim Invite Rewards PR",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/109",
+      "author": "L03TJ3",
+      "assignees": [
+        "robertocarlous"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/112"
+      ],
+      "comments": 12
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/122",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0VNOQ",
+      "status": "Prepare for Deployment",
+      "stage": "06",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 122,
+      "title": "[GoodBounty] Finalize Connect-a-wallet Widget PR",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/122",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "sammajayi"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/113",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/135"
+      ],
+      "comments": 12
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/33",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgm6ntA",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 33,
+      "title": "Feature: Add Connect-A-Wallet Flow Support to Citizen SDK",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/33",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/36",
+        "https://github.com/GoodDollar/GoodSDKs/pull/38"
+      ],
+      "comments": 9
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/67",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhAKA-4",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 67,
+      "title": "bridging-sdk: protocol fee, bridgeLimits(), chain/provider matrix, and status granularity gaps",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/67",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/69"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/82",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgy4tEk",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 82,
+      "title": "Feat: add default reown appkit provider",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/82",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/83"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/100",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgzGgrg",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 100,
+      "title": "Feat: AI Credit History tab for AI credits widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/100",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/102"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/143",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1nHMY",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 143,
+      "title": "[Feature]: Add Pie/Donut chart component",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/143",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/148"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/164",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2XEtI",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 164,
+      "title": "[BUG] Superfluid campaign widget: multi-chain claim flow broken under AppKit",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/164",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/165"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/234",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg6MWK8",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 234,
+      "title": "[PATCH] Superfluid campaign widget: pause Ecosystem action points",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/234",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [
+        "patch"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/235"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/236",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg-3NU8",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 236,
+      "title": "Display widget version in it's UI",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/236",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/237"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/239",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg_Hv3g",
+      "status": "Deploy & Verify",
+      "stage": "07",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 239,
+      "title": "Close Flow State voting/funding actions in Superfluid campaign widget",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/239",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [
+        "patch"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/240"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/231",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiMKs",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 231,
+      "title": "Create Community Pools",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/231",
+      "author": "decentralauren",
+      "assignees": [
+        "EmekaManuel"
+      ],
+      "labels": [
+        "GoodBounties - Legendary"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodCollective/issues/287",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 25
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/280",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiI00",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 280,
+      "title": "Feature: Manage community pool UI",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/280",
+      "author": "L03TJ3",
+      "assignees": [
+        "EmekaManuel"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodCollective/issues/287",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodCollective/pull/310"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/307",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiI0U",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 307,
+      "title": "GoodCollective pools should support BulkAdd members",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/307",
+      "author": "L03TJ3",
+      "assignees": [
+        "EmekaManuel"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodCollective/issues/287",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodCollective/pull/311"
+      ],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodCollective/issues/308",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiIzs",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodCollective",
+      "number": 308,
+      "title": "Pool Members should be able to join pools and claim their rewards",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodCollective/issues/308",
+      "author": "L03TJ3",
+      "assignees": [
+        "EmekaManuel"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodCollective/issues/287",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodCollective/pull/309"
+      ],
+      "comments": 5
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/611",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiMjI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 611,
+      "title": "Fix: Claim disabled message",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/611",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Basic",
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/626"
+      ],
+      "comments": 14
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/614",
+      "itemId": "PVTI_lADOAn88J84BIo_wzglChTA",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 614,
+      "title": "Bug: claim button appears clickable while loading claim data",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/614",
+      "author": "sirpy",
+      "assignees": [],
+      "labels": [
+        "GoodBounties - Common",
+        "bug",
+        "good first issue"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/633"
+      ],
+      "comments": 13
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/628",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgn5tJQ",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 628,
+      "title": "Feat: integrate the MessagePassingBridge",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/628",
+      "author": "L03TJ3",
+      "assignees": [
+        "Gutopro"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/631"
+      ],
+      "comments": 29
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/637",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgtSDIk",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 637,
+      "title": "[Plan] Bug: fetchAndTestRpcs failing",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/637",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/638",
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/643"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodProtocolUI/issues/639",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgtT2Ss",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodProtocolUI",
+      "number": 639,
+      "title": "[GoodBounty] Finalize fetchAndTestRpcs fix PR",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/639",
+      "author": "L03TJ3",
+      "assignees": [
+        "Gutopro"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodProtocolUI/issues/637",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/638",
+        "https://github.com/GoodDollar/GoodProtocolUI/pull/643"
+      ],
+      "comments": 13
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/6",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiONs",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 6,
+      "title": "Citizen SDK main readme doesnt direct to the claim sdk",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/6",
+      "author": "sirpy",
+      "assignees": [
+        "romeoscript"
+      ],
+      "labels": [
+        "documentation"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/8"
+      ],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/17",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiOLA",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 17,
+      "title": "Add savings widget",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/17",
+      "author": "L03TJ3",
+      "assignees": [
+        "kadiray34"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/16"
+      ],
+      "comments": 8
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/23",
+      "itemId": "PVTI_lADOAn88J84BIo_wzglChYc",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 23,
+      "title": "Superfluid Streaming SDK (Celo + Base)",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/23",
+      "author": "L03TJ3",
+      "assignees": [
+        "HushLuxe"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/31"
+      ],
+      "comments": 6
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/24",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgkeFUY",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 24,
+      "title": "Refactor: support connected accounts for claiming flow",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/24",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/25"
+      ],
+      "comments": 10
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/26",
+      "itemId": "PVTI_lADOAn88J84BIo_wzglHYUQ",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 26,
+      "title": "Add MessagePassingBridge SDK Package",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/26",
+      "author": "L03TJ3",
+      "assignees": [
+        "Godbrand0"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/32"
+      ],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/27",
+      "itemId": "PVTI_lADOAn88J84BIo_wzglHAQg",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 27,
+      "title": "Bug: Savings widget does not verify allowance for spending G$",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/27",
+      "author": "L03TJ3",
+      "assignees": [
+        "HushLuxe"
+      ],
+      "labels": [
+        "GoodBounties - Common",
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/28"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/34",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgm6s3o",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 34,
+      "title": "Feature: SDK for interacting with the GoodDollar Reserve",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/34",
+      "author": "L03TJ3",
+      "assignees": [
+        "Ryjen1"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/35"
+      ],
+      "comments": 9
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodSDKs/issues/43",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrOmKk",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodSDKs",
+      "number": 43,
+      "title": "feat: new `@goodsdks/invite-sdk` package — scope and integration plan",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodSDKs/issues/43",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodSDKs/pull/44"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/46",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeVI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 46,
+      "title": "Support simultaneous localized translations and browser translation override",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/46",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/55",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqecs",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 55,
+      "title": "Integrate AI Credits widget into GoodWallet",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/55",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/56",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqU4Y",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 56,
+      "title": "[PLAN] Prepare GoodWallet for GoodWidget integration",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/56",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWallet/issues/55",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/57"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/58",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqefE",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 58,
+      "title": "Prepare GoodWallet for Superfluid Campaign widget integration",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/58",
+      "author": "L03TJ3",
+      "assignees": [
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/59"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWallet/issues/66",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqeh0",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWallet",
+      "number": 66,
+      "title": "[PATCH] Track widget dashboard button clicks: AI Credits, GoodReserve, Superfluid Rewards",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWallet/issues/66",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [
+        "patch"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWallet/pull/67"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/224",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiNvU",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 224,
+      "title": "Add Social Share after first claim",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/224",
+      "author": "L03TJ3",
+      "assignees": [
+        "vortex-hue"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWeb3-Mono/pull/244"
+      ],
+      "comments": 15
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/228",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiNpQ",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 228,
+      "title": "Feature: manage user tasks",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/228",
+      "author": "L03TJ3",
+      "assignees": [
+        "YanVictorSN"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWeb3-Mono/pull/261"
+      ],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/251",
+      "itemId": "PVTI_lADOAn88J84BIo_wzghiNgY",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 251,
+      "title": "Micro bridge: UI/UX bugs",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/251",
+      "author": "sirpy",
+      "assignees": [
+        "EmekaManuel"
+      ],
+      "labels": [
+        "GoodBounties - Basic",
+        "bug"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWeb3-Mono/pull/262"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/259",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgkeEAY",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 259,
+      "title": "Refactor: support connected wallets",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/259",
+      "author": "L03TJ3",
+      "assignees": [
+        "HushLuxe"
+      ],
+      "labels": [
+        "GoodBounties - Common"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWeb3-Mono/pull/260"
+      ],
+      "comments": 7
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/268",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqZfk",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 268,
+      "title": "[Bug]: MPB Bridge Transaction History does not load reliably",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/268",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWeb3-Mono/pull/269"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/270",
+      "itemId": "PVTI_lADOAn88J84BIo_wzhCqUfA",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWeb3-Mono",
+      "number": 270,
+      "title": "[GoodBounty]: Finalize MBPBridge refactor of tx history",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/270",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/268",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWeb3-Mono/pull/271"
+      ],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/3",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrWv1E",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 3,
+      "title": "[BOUNTY] Migrate First-Wave UI Primitives To Tamagui-Native Wrappers",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/3",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/7"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/5",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrWvSU",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 5,
+      "title": "feat: route-based demo lab + Playwright setup for Copilot cloud agent",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/5",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/8"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/13",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrtt2Q",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 13,
+      "title": "Restructure the GoodWidget agent and architecture documentation",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/13",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/14"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/22",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgr1jhA",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 22,
+      "title": "Create a simplified bounty/issue template for agent-based planning and output",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/22",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/28",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgtEQYY",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 28,
+      "title": "[PLAN] Create a streaming widget",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/28",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/26",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/31"
+      ],
+      "comments": 4
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/36",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgtNrmU",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 36,
+      "title": "[GoodBounty] Finalize Streaming Widget PR",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/36",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/26",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/31",
+        "https://github.com/GoodDollar/GoodWidget/pull/38"
+      ],
+      "comments": 10
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/44",
+      "itemId": "PVTI_lADOAn88J84BIo_wzguXq_I",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 44,
+      "title": "[GoodBounty] Finalize GoodReserve widget PR",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/44",
+      "author": "L03TJ3",
+      "assignees": [
+        "Ryjen1"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/15",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/53"
+      ],
+      "comments": 9
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/46",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgvdFfg",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 46,
+      "title": "[Feature]: Governance homepage components",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/46",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/49"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/47",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgvdJaw",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 47,
+      "title": "[PLAN] Governance homepage components",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/47",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/46",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/49"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/50",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgvjPYw",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 50,
+      "title": "[GoodBounty]: Finalize Governance Dashboard Components PR",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/50",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Rare"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/46",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/54"
+      ],
+      "comments": 12
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/55",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgv5Aic",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 55,
+      "title": "[Feature]: Governance UI Onboarding components",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/55",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/57"
+      ],
+      "comments": 3
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/56",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgv5DLI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 56,
+      "title": "[PLAN] Governance UI onboarding components",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/56",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/55",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/57"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/58",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgv74vg",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 58,
+      "title": "[GoodBounty]: Finalize Governance Onboarding UI/Components",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/58",
+      "author": "L03TJ3",
+      "assignees": [
+        "HushLuxe"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/55",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/60"
+      ],
+      "comments": 6
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/64",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgwnSfk",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 64,
+      "title": "[GoodBounty]: Polish storybook interaction and presentation",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/64",
+      "author": "L03TJ3",
+      "assignees": [
+        "Godbrand0"
+      ],
+      "labels": [
+        "GoodBounties - Epic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/73"
+      ],
+      "comments": 6
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/76",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgyLMOM",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 76,
+      "title": "[PLAN] Wire GovernanceWidget functionality to GoodDaoHouses",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/76",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/75",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/77"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/80",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgywL48",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 80,
+      "title": "[GoodBounty]: Finalize GovernanceWidget functionality membership lifecycle, runtime QA, and UI/UX structure",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/80",
+      "author": "L03TJ3",
+      "assignees": [
+        "edehvictor"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/75",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/99"
+      ],
+      "comments": 9
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/103",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgziuAk",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 103,
+      "title": "Dynamic ai credits discount display",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/103",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "blueogin",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/104"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/105",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgzivh0",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 105,
+      "title": "Verify status is not updated when switching accounts in metamask",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/105",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/106"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/118",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0PUUQ",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 118,
+      "title": "Test",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/118",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/123",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0WyR8",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 123,
+      "title": "Multi-buyer support in AI Credits widget",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/123",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "blueogin",
+        "sirpy"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/120",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/136"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/132",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0hsbI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 132,
+      "title": "Prepare AI Credits Widget for GoodWallet Integration",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/132",
+      "author": "L03TJ3",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/133",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg0hvVw",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 133,
+      "title": "[PLAN] Prepare AI Credits Widget for GoodWallet integration",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/133",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "L03TJ3"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/132",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/134"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/150",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg19-rg",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 150,
+      "title": "[Feature] AI Credits widget: explicit operator consent, updated consent copy, antseed widget-only view",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/150",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/153"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/152",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg1-UjI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 152,
+      "title": "[DRAFT][PLAN] AI Credits widget: explicit operator consent, updated consent copy, antseed widget-only view",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/152",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/150",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/154",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2EBf0",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 154,
+      "title": "[Feature] AI Credits widget: \"Revoke Operator\" button with confirmation dialog",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/154",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/189"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/156",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2Gw4A",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 156,
+      "title": "[Feature] AI Credits widget: operator revoke + bonus refund UX",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/156",
+      "author": "blueogin",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/157",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2G6VY",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 157,
+      "title": "[DRAFT][PLAN] AI Credits widget: \"Revoke Operator\" button with confirmation dialog",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/157",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/154",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/159",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg2IYt4",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 159,
+      "title": "[DRAFT][PLAN] AI Credits widget: Disconnect button (standalone only)",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/159",
+      "author": "goodbounties-nanoclaw-agent",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/175",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3BqHw",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 175,
+      "title": "Redesign AI credits widget: split Setup / Manage / Connect, rename Buyer Key → Signer key, add inline explanations",
+      "state": "CLOSED",
+      "stateReason": "DUPLICATE",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/175",
+      "author": "rael-ship-it",
+      "assignees": [],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/180",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3HT60",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 180,
+      "title": "[PLAN] Create/Modify UI components for AI credits widget redesign (Storybook-only states)",
+      "state": "CLOSED",
+      "stateReason": "DUPLICATE",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/180",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [
+        "GoodBounties - Basic"
+      ],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/175",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/183",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3MF2c",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 183,
+      "title": "[PLAN] AI Credits onboarding: inline wallet connection and Setup tab foundation",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/183",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/188"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/184",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3MMkI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 184,
+      "title": "[PLAN] AI Credits onboarding: Setup guidance card and in-widget help views",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/184",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/192"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/185",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3MMlE",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 185,
+      "title": "[PLAN] AI Credits onboarding: Signer Key generation and import flow",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/185",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/202"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/187",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3MMmI",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 187,
+      "title": "[PLAN] AI Credits onboarding: Authorize Wallet copy and consent step rename",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/187",
+      "author": "L03TJ3",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/204"
+      ],
+      "comments": 2
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/199",
+      "itemId": "PVTI_lADOAn88J84BIo_wzg3Y15o",
+      "status": "Done",
+      "stage": "08",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 199,
+      "title": "[PLAN] AI Credits onboarding: Download AntSeed step content",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/199",
+      "author": "blueogin",
+      "assignees": [
+        "Copilot",
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/177",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/200"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/16",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgru2dg",
+      "status": "Blocked",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 16,
+      "title": "[Feature]: Create a new GoodWidget around the savings-sdk",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/16",
+      "author": "L03TJ3",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [
+        "GoodBounties - Mythic"
+      ],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/21"
+      ],
+      "comments": 1
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/19",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgrvOcM",
+      "status": "Blocked",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 19,
+      "title": "[Plan] Build packages/savings-widget: SDK integration, UI mapping, and execution checklist",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/19",
+      "author": "sirpy",
+      "assignees": [
+        "Copilot",
+        "sirpy"
+      ],
+      "labels": [],
+      "parent": "https://github.com/GoodDollar/GoodWidget/issues/16",
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [
+        "https://github.com/GoodDollar/GoodWidget/pull/21"
+      ],
+      "comments": 0
+    },
+    {
+      "key": "https://github.com/GoodDollar/GoodWidget/issues/40",
+      "itemId": "PVTI_lADOAn88J84BIo_wzgt9z2Y",
+      "status": "Blocked",
+      "stage": "n/a",
+      "type": "Issue",
+      "repo": "GoodDollar/GoodWidget",
+      "number": 40,
+      "title": "[Feature] Create Staking migration widget (Fuse -> Celo savings)",
+      "state": "OPEN",
+      "stateReason": null,
+      "url": "https://github.com/GoodDollar/GoodWidget/issues/40",
+      "author": "blueogin",
+      "assignees": [
+        "blueogin"
+      ],
+      "labels": [],
+      "parent": null,
+      "isDraft": null,
+      "reviewDecision": null,
+      "links": [],
+      "comments": 1
+    }
+  ]
+}
