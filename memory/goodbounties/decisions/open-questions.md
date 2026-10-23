@@ -29,7 +29,7 @@ Decisions in [decision-log.md](decision-log.md). Nothing here is decided. Each i
 - Blocked column: remove after items are moved back to their stage with the label? Needs approval (D-007).
 - Stage 07 exit gate: the Manager brief says production deployment and verification are recorded; msg 24 says fully merged into main plus publishing, wallet release and UAT. Not reconciled (D-005).
 - "Stage 5" wording: whether a return to QA Needed happens (D-006).
-- Scheduled "goodbounties snapshot refresh" task still runs the full-scan approach (D-047).
+- Morning summary: what time, daily? Admin asked for it in msg 146 (13:51 UTC). Content: important items and what happened since the last summary.
 
 ## AI Credits workstream (see [workstream-ai-credits.md](workstream-ai-credits.md))
 - GoodWidget#177: merged PR #206 did not close it; status history 2026-10-22 Deploy & Verify move by goodbounties-nanoclaw-agent is unexplained (D-026).
