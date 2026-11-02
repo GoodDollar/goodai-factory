@@ -51,13 +51,13 @@ Basis: Laurence Weening's direction (Slack #goodbounties-manager, 2026-10-22 05:
 ## E. Facts checked against the board (2026-10-22 snapshot)
 
 - 170 board items; Done 39 (1 with repo item still open: GoodWidget#56).
-- 26 board items closed or merged but not in Done (see snapshot/2026-10-22/summary.md, readings). Most are closed Prepare AI Task items.
+- 26 board items closed or merged but not in Done (see snapshot/archive/2026-10-22/summary.md, readings). Most are closed Prepare AI Task items.
 - Blocked: 9 items.
 - Cap check: see C2.
 - 81 open issues and 88 open PRs in the eight repos are not on the board. GoodServer and GoodProtocol have no board items.
 - 6 open issues carry "Future GoodBounty" and are not on the board.
 - 3 items carry a GoodBounties tier label and are not on the board: GoodWeb3-Mono#270 (Epic), GoodWeb3-Mono#275 (QA), GoodCollective#315 (Common).
 - Several merged PRs on the board (Deploy and Verify, or Blocked) close issues that are still open and on the board at an earlier stage. Examples: GoodWidget PR#43 / #42, GoodSDKs PR#44 / #43, GoodWidget PR#99 / #80.
-- GoodWidget#56 is Done on the board and OPEN in the repo; it was reopened on 2026-07-08 by L03TJ3 after PR#57 closed it. Update 2026-10-22 07:12:29 UTC: closed by L03TJ3 (reason COMPLETED).
+- GoodWidget#56 is Done on the board and OPEN in the repo; it was reopened on 2026-07-08 by L03TJ3 after PR#57 closed it.
 
-Full data: snapshot/2026-10-22/scan/analysis.md (not committed yet); readings: snapshot/2026-10-22/summary.md
+Full data: /workspace/agent/goodbounties/snapshot/archive/2026-10-22/scan/analysis.md; readings: /workspace/agent/goodbounties/snapshot/archive/2026-10-22/summary.md

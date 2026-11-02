@@ -10,7 +10,7 @@ Decision D-047 (msgs 116-128, 2026-10-23 10:42-11:17 UTC). Decisions in [decisio
 ## Decision
 - Snapshots cover only what is on project #5 now (board items), not a repo scan. Repo scans were slow and re-surfaced concluded items.
 - Each run compares with the previous run and writes a delta. Items that leave the board are shown as removed, with their last status. They are not dropped silently (msg 122 question; planned as "show as removed").
-- The 2026-10-23 full scan (goodbounties/snapshot/2026-10-23/) stays as the baseline for the first board run.
+- The 2026-10-23 full scan (goodbounties/snapshot/archive/2026-10-23/) stays as the baseline for the first board run.
 - A partial GraphQL result stops the run. Nothing is written for partial data.
 
 ## Where

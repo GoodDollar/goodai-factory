@@ -32,7 +32,7 @@ Decisions in [decision-log.md](decision-log.md). Live GitHub is the source of tr
 
 ## Msg 58 (09:23 UTC): merged-to-main items
 - D-019: Moved 19 items to Deploy & Verify: the 18 Prepare AI Task items with linked PR merged into main, plus GoodWidget#76 (In Progress). Verified via GraphQL. Not treated as Done (production verification not evidenced).
-- D-019 gap: the full list of the 19 items is not written in memory. It can be recovered from the 2026-10-22 snapshot (goodbounties/snapshot/2026-10-22/) and the board history. Open.
+- D-019 gap: the full list of the 19 items is not written in memory. It can be recovered from the 2026-10-22 snapshot (goodbounties/snapshot/archive/2026-10-22/) and the board history. Open.
 - D-019: Per-item leftover check (open sub-issues, unchecked boxes, open same-repo issues or PRs) was recorded in the reply, not in the repo. Unchecked boxes may be template residue.
 
 ## "To be organized" and PR cards (msgs 62-72, 09:40-09:59 UTC)

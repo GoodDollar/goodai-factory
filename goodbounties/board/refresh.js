@@ -3,12 +3,12 @@
 const { execFileSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
-const { STAGES, stageNo } = require("../snapshot/2026-10-23/scan/stages.js");
+const { STAGES, stageNo } = require("./stages.js");
 
 const PROJECT = "PVT_kwDOAn88J84BIo_w";
 const ROOT = __dirname;
 const SNAPS = path.join(ROOT, "snapshots");
-const FULL_BASELINE = path.join(ROOT, "../snapshot/2026-10-23/raw/board_items.json");
+const FULL_BASELINE = path.join(ROOT, "../snapshot/archive/2026-10-23/raw/board_items.json");
 
 const QUERY = `
 query($cursor: String) {
@@ -138,7 +138,7 @@ function loadBaseline() {
     return { name: last, records: JSON.parse(fs.readFileSync(path.join(SNAPS, last, "board.json"), "utf8")).items };
   }
   const raw = JSON.parse(fs.readFileSync(FULL_BASELINE, "utf8"));
-  return { name: "2026-10-23 full scan (snapshot/2026-10-23/raw, 10:36 UTC)", records: raw.map(norm) };
+  return { name: "2026-10-23 full scan (snapshot/archive/2026-10-23/raw, 10:36 UTC)", records: raw.map(norm) };
 }
 
 const FIELDS = ["status", "state", "stateReason", "title", "assignees", "labels", "parent", "isDraft", "reviewDecision", "links"];

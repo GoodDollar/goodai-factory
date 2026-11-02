@@ -5,7 +5,7 @@ const path = require("path");
 const ROOT = __dirname;
 const SNAPS = path.join(ROOT, "snapshots");
 const LOG = path.join(ROOT, "../../memory/goodbounties/decisions/decision-log.md");
-const FULL_BASELINE = path.join(ROOT, "../snapshot/2026-10-23/raw/board_items.json");
+const FULL_BASELINE = path.join(ROOT, "../snapshot/archive/2026-10-23/raw/board_items.json");
 
 const dirs = fs.readdirSync(SNAPS).filter(d => fs.existsSync(path.join(SNAPS, d, "board.json"))).sort();
 const latest = JSON.parse(fs.readFileSync(path.join(SNAPS, dirs[dirs.length - 1], "board.json"), "utf8")).items;

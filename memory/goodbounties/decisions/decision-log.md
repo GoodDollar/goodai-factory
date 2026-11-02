@@ -1,11 +1,11 @@
 ---
 type: decision-log
-description: Index of every GoodBounties decision from Laurence's clarifications, with message ID, time, item refs and the topic file that holds the detail. Machine-read by goodbounties/board/link.js.
+description: Changelog of GoodBounties decisions and rule changes from Laurence's clarifications, with message ID, time, item refs and the topic file for reasoning. Standing rules are in instructions.prepend.md. Machine-read by goodbounties/board/link.js.
 ---
 
-# Decision log
+# Decision log (changelog)
 
-Each row is one decision. Item refs use repo short name and number (GoodWidget#177). Times are UTC. "Refs" are the board items the decision concerns; link.js joins them to the latest board snapshot. Topic files are in this folder.
+A changelog of decisions and rule changes, one row per decision, for reference and reasoning. It does not hold the current rules: those are in /workspace/agent/instructions.prepend.md, the single source. Item refs use repo short name and number (GoodWidget#177). Times are UTC. "Refs" are the board items the decision concerns; link.js joins them to the latest board snapshot. Topic files are in this folder.
 
 | ID | Msg | Time (UTC) | Decision | Refs | File |
 |---|---|---|---|---|---|
@@ -62,4 +62,15 @@ Each row is one decision. Item refs use repo short name and number (GoodWidget#1
 | D-052 | 130 | 2026-10-23 13:27 | Rule check: closed NOT_PLANNED items left on board are GoodServer#303, #333, #339; asked admin | GoodServer#303, GoodServer#333, GoodServer#339 | board-cleanup-2026-10-23.md |
 | D-053 | 134 (on 130) | 2026-10-23 13:32 | Condition 2 means no comments after closing; older comments do not count. GoodServer#333 meets all three conditions and was removed from project #5 (issue not changed). GoodServer#303 and #339 removed 13:47 on admin msg 142 (sirpy's closing counts as working on it) | GoodServer#333, GoodServer#303, GoodServer#339 | board-cleanup-2026-10-23.md |
 | D-055 | 146 | 2026-10-23 13:52 | Board scripts, decision notes and board snapshots pushed to goodbounties-manager (commit b0d9fbb). Scheduled snapshot switched to board-only refresh, daily 02:00 UTC. Morning summary time: open | | board-cleanup-2026-10-23.md |
+| D-056 | 162, 164, 176 | 2026-10-23 14:17 | Stage rule: once the [GoodBounty] is assigned, the [Feature] and its [Plan] move to In Progress together; the [Feature] assignee is accountable, not the trigger. Applied to GoodWidget#243 and #244 | GoodWidget#243, GoodWidget#244, GoodWidget#257 | rules-lifecycle.md |
+| D-057 | 8 | 2026-10-29 05:30 | Standing rules made a single source in instructions.prepend.md; this log is a changelog. Rule text removed from the board playbook and clarifications; confirmed lifecycle, QA and applicant-screening rules added to instructions.prepend.md; unconfirmed items kept in open-questions | | instructions.prepend.md |
+| D-058 | 10 | 2026-10-29 05:44 | Blocked column kept until admin confirms otherwise; Done = current workstream and requested items finalized, follow-ups tracked separately; main treated as dev | | instructions.prepend.md |
+| D-059 | 16 (as cited; 2026-10-28, message not in saved transcripts) | 2026-10-28 | Storybook-related items may be moved; other decisions wait for the next morning summary. Applied to GoodWidget#250 and #252 (Prepare AI Task to In Progress). Not a standing rule; the cited message number clashes with the 2026-10-23 removal rule (msg 16) | GoodWidget#250, GoodWidget#252, GoodWidget#264 | board-changes-2026-10-28.md |
+| D-060 | 12 | 2026-10-29 05:55 | Standing rules must not be about particular items. They must enable: efficient navigation and linking of repos, issues and PRs; efficient board reading; clear next steps and who decides; plain-language status context. Added to instructions.prepend.md | | instructions.prepend.md |
+| D-061 | 12 | 2026-10-29 05:55 | Removal rule, condition 1: for named people, no context on their work, or a clear comment such as "not fixing" or "stale", counts as met. Confirmed in msg 14 | | instructions.prepend.md |
+| D-062 | 14 | 2026-10-29 05:57 | Closed-completed items move to Done when closed because related PRs were merged and the work is confirmed approved and deployed. Otherwise ask | | instructions.prepend.md |
+| D-063 | 16 | 2026-10-29 06:01 | Summaries and status updates: plain language, no technical detail, enough context that the reader need not open GitHub, state understood from live data (snapshots only for local surfacing). Added to the reporting style in instructions.prepend.md | | instructions.prepend.md |
 | D-054 | 136 (on 132, 130) | 2026-10-23 13:31 | GoodProtocol#178: closed NOT_PLANNED by sirpy 10:39:23 UTC, removed by L03TJ3 (Laurence) 10:44:44 UTC; no comment after closing. Question on restoring withdrawn | GoodProtocol#178 | board-cleanup-2026-10-23.md |
+| D-065 | 8 | 2026-11-02 06:17 | Status format accepted: four lines per item (what it is, where it stands checked live, what it waits on, last decision and by whom). Use it for status requests and in the morning summary. Before any status update, verify live state against timeline events, comments and activity. Added to the reporting standard in instructions.prepend.md once the container restarts | | instructions.prepend.md |
+| D-066 | 18 | 2026-11-02 06:50 | GoodWidget#147 moved Prepare AI Task to Done (admin: "should be moved to done"). Live check first: closed completed by thalescb 30 Oct, comment says delivered in GoodWidget#148 (merged 21 Aug). Read back: Done. Same session, a wrong item ID set GoodWidget#190 to Done; reverted to Prepare AI Task and read back. #190 was not changed otherwise | GoodWidget#147, GoodWidget#190 | decision-log.md |
+| D-064 | 2 | 2026-10-30 09:05 | GoodWidget#177 moved In Progress to Done (admin: yes). GoodWeb3-Mono#279 added to project #5 at To be organized. Comment posted on GoodWidget#137 pinging blueogin for expected status | GoodWidget#177, GoodWeb3-Mono#279, GoodWidget#137 | board-changes-2026-10-30.md |
