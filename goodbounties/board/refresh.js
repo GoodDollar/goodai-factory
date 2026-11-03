@@ -8,7 +8,6 @@ const { STAGES, stageNo } = require("./stages.js");
 const PROJECT = "PVT_kwDOAn88J84BIo_w";
 const ROOT = __dirname;
 const SNAPS = path.join(ROOT, "snapshots");
-const FULL_BASELINE = path.join(ROOT, "../snapshot/archive/2026-10-23/raw/board_items.json");
 
 const QUERY = `
 query($cursor: String) {
@@ -133,12 +132,9 @@ function loadBaseline() {
   const dirs = fs.existsSync(SNAPS)
     ? fs.readdirSync(SNAPS).filter(d => fs.existsSync(path.join(SNAPS, d, "board.json"))).sort()
     : [];
-  if (dirs.length) {
-    const last = dirs[dirs.length - 1];
-    return { name: last, records: JSON.parse(fs.readFileSync(path.join(SNAPS, last, "board.json"), "utf8")).items };
-  }
-  const raw = JSON.parse(fs.readFileSync(FULL_BASELINE, "utf8"));
-  return { name: "2026-10-23 full scan (snapshot/archive/2026-10-23/raw, 10:36 UTC)", records: raw.map(norm) };
+  if (!dirs.length) return { name: "none (no earlier snapshot)", records: [] };
+  const last = dirs[dirs.length - 1];
+  return { name: last, records: JSON.parse(fs.readFileSync(path.join(SNAPS, last, "board.json"), "utf8")).items };
 }
 
 const FIELDS = ["status", "state", "stateReason", "title", "assignees", "labels", "parent", "isDraft", "reviewDecision", "links"];
