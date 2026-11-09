@@ -5,19 +5,13 @@ const path = require("path");
 const ROOT = __dirname;
 const SNAPS = path.join(ROOT, "snapshots");
 const LOG = path.join(ROOT, "../../memory/goodbounties/decisions/decision-log.md");
-const FULL_BASELINE = path.join(ROOT, "../snapshot/archive/2026-10-23/raw/board_items.json");
-
 const dirs = fs.readdirSync(SNAPS).filter(d => fs.existsSync(path.join(SNAPS, d, "board.json"))).sort();
 const latest = JSON.parse(fs.readFileSync(path.join(SNAPS, dirs[dirs.length - 1], "board.json"), "utf8")).items;
 const prevDir = dirs.length > 1 ? dirs[dirs.length - 2] : null;
 const prev = prevDir
   ? JSON.parse(fs.readFileSync(path.join(SNAPS, prevDir, "board.json"), "utf8")).items
-  : JSON.parse(fs.readFileSync(FULL_BASELINE, "utf8")).map(n => ({
-      key: n.content && n.content.url,
-      status: (n.fieldValues.nodes.find(v => v.__typename === "ProjectV2ItemFieldSingleSelectValue" && v.field && v.field.name === "Status") || {}).name || "no status",
-      state: n.content && n.content.state,
-    }));
-const prevBaseName = prevDir || "2026-10-23 full scan (10:36 UTC)";
+  : [];
+const prevBaseName = prevDir || "none (no earlier snapshot)";
 
 const byRepoNum = new Map(latest.filter(r => r.repo).map(r => [`${r.repo.split("/")[1]}#${r.number}`, r]));
 const prevByRepoNum = new Map(prev.filter(r => r.repo || (r.key && r.key.includes("/issues/") || r.key && r.key.includes("/pull/"))).map(r => {
