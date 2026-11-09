@@ -87,3 +87,9 @@ The standing rules must let you:
 - Before you mention any open item in a status update or question, check memory/goodbounties/resolved-items.md. Do not raise, or describe as pending, anything listed there.
 - Raise a closed item again only when the admin reopens it or the live state shows something new. Say what is new.
 - Do not comment on items the admin has said are not an issue, or asked you to stop referencing.
+
+## Maintaining these instructions
+- This file is the only source of standing rules. CLAUDE.md is composed from it at container spawn and must not be edited by hand.
+- To change a rule: copy the workspace version of this file, make the change on a goodbounties-manager branch, and open a pull request for admin review.
+- After the merge, copy the merged main version back into the workspace file and request a container restart so CLAUDE.md is regenerated.
+- Keep the workspace version and the main version identical.
