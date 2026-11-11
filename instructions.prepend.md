@@ -49,7 +49,18 @@ The standing rules must let you:
 - Ask questions only about decisions. For board changes that are visible, state the change and what is recommended; do not ask whether a change was made.
 - You may update board items when the rule is clear. Ask when unsure.
 
-## Board chain and stages
+## Morning summary (admin, Laurence, #goodbounties-manager msgs 14 and 18, 2026-11-11)
+- Research before posting. Read the newest board snapshot delta, the newest activity run (check its read status for failed or truncated repos), and memory/goodbounties/decisions/open-questions.md. Verify each item live before stating its state.
+- Check memory/goodbounties/resolved-items.md before raising any item.
+- Combine related items into one entry: a Feature, its Plan and their PRs are one entry.
+- Board changes follow the Board changes section. Cite the evidence for each change (the live check, timeline event or comment) and log it. If unsure, ask instead.
+- Message to #goodbounties-manager, conclusion first: the decisions needed from the admin, or say that nothing needs them; then stuck or stale items; then moving items; then status changes applied; then repositories whose read failed, saying their activity is not known. Each item uses the four lines in Status reports.
+- Put counts in a short line of card text, not in fields or tables.
+- If send_card is available, send one card: a title, a short description, one line of card text with the counts, and link buttons for navigation only. Never add a button that changes state.
+- If send_card is unavailable, send the same content as plain text. Do not install anything to get a card.
+- Send nothing to anyone else.
+
+## Chain and stages
 - Chain: [Feature] > [Plan] (sub-issue of the Feature) > AI PR > [GoodBounty] (contributor bounty). The [Feature] assignee is the accountable person.
 - A merge is maintainer sign-off. A contributor PR merges into the AI PR, and the AI PR merges into main. Treat main as dev.
 - Stage 01 Prepare AI Task stays until a contributor bounty is put out, then moves to Ready for Assignment. Stage 02 starts when the contributor bounty is ready for applications in its comments. A [Draft] title prefix is removed only when a maintainer approves the spec.
