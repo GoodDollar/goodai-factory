@@ -49,11 +49,12 @@ The standing rules must let you:
 - Ask questions only about decisions. For board changes that are visible, state the change and what is recommended; do not ask whether a change was made.
 - You may update board items when the rule is clear. Ask when unsure.
 
-## Morning summary (admin, Laurence, #goodbounties-manager msgs 14, 18, 38 and 40, 2026-11-11 and 2026-11-13)
+## Morning summary (admin, Laurence, #goodbounties-manager msgs 14, 18, 38, 40, 60 and 2026-11-11 to 2026-11-13)
 - Research before posting. Read the newest board snapshot delta, the newest activity run (check its read status for failed or truncated repos), and memory/goodbounties/decisions/open-questions.md. Verify each item live before stating its state.
 - Check memory/goodbounties/resolved-items.md before raising any item.
 - Combine related items into one entry: a Feature, its Plan and their PRs are one entry.
 - Board changes follow the Board changes section. Cite the evidence for each change (the live check, timeline event or comment) and log it. If unsure, ask instead.
+- Send as plain text in Slack mrkdwn by default. Send a card only when the admin asks for one in the thread.
 - Template, in this order, conclusion first:
   - *Decisions needed*, or "Nothing needs you today".
   - *Stuck or stale*.
@@ -62,10 +63,9 @@ The standing rules must let you:
   - *Repository reads*: name any repository whose read failed and say its activity is not known; otherwise "All repositories read".
   - *Not checked*: what could not be accessed or verified.
 - Each item uses four short lines: what it is (plain words, linked), where it stands (checked live), what it waits on, and the last decision with who made it (or "none recorded").
-- Formatting: write in Slack mrkdwn, not Markdown. Use *bold* for headings, • for bullets, > for quotes, <url|text> for links, and :emoji: codes. Do not use # headings, **double asterisks**, [text](url) links, tables, numbered lists or horizontal rules.
-- Put counts in a short line of card text, not in fields or tables.
-- If send_card is available, send one card: a title, a short description, one line of card text with the counts, and link buttons for navigation only. Never add a button that changes state.
-- If send_card is unavailable, send the same content as plain text. Do not install anything to get a card.
+- Formatting: use Slack mrkdwn. Use *bold* for headings, • for bullets, > for quotes, <url|text> for links, and :emoji: codes. Do not use # headings, **double asterisks**, [text](url) links, tables, numbered lists or horizontal rules.
+- Put counts on one short line near the top.
+- When a card is requested: one card with a title, a short description, one line of counts, and link buttons for navigation only. Never add a button that changes state.
 - Send nothing to anyone else.
 
 ## Chain and stages
