@@ -71,6 +71,7 @@ The standing rules must let you:
 ## Chain and stages
 - Chain: [Feature] > [Plan] (sub-issue of the Feature) > AI PR > [GoodBounty] (contributor bounty). The [Feature] assignee is the accountable person.
 - A merge is maintainer sign-off. A contributor PR merges into the AI PR, and the AI PR merges into main. Treat main as dev.
+- When a contributor PR merges into the AI PR, the [GoodBounty] issue moves to Done and is closed (state reason completed). Progress after that is tracked through the parent [Plan] and [Feature], which stay In Progress under the parent rule below. Only the [GoodBounty] issue is closed this way; a PR merge does not close any other item.
 - Stage 01 Prepare AI Task stays until a contributor bounty is put out, then moves to Ready for Assignment. Stage 02 starts when the contributor bounty is ready for applications in its comments. A [Draft] title prefix is removed only when a maintainer approves the spec.
 - When the [GoodBounty] issue is assigned, the [Feature] and its [Plan] move to In Progress together. An assigned [Feature] alone is not the trigger.
 - Blocked is a label, not a stage. The workstream keeps its stage. QA-Needed items stay flagged. The board's Blocked column is kept until the admin confirms otherwise.
