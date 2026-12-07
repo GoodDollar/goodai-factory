@@ -6,7 +6,7 @@ Record of how the pilot is wired, how to verify it and how to disable it. It hol
 
 | Item | Value | Source |
 |---|---|---|
-| NanoClaw version | Stable v10 (stated by the owner 2026-12-07). Exact tag or commit: host admin to confirm. | owner; no `ncl` version command |
+| NanoClaw version | Stable v10 (stated by the owner 2026-12-07). The exact tag or commit is not needed for now (owner, 2026-12-07). | owner; no `ncl` version command |
 | Agent runner | `nanoclaw-agent-runner` 1.0.0, Claude Agent SDK 0.3.280, Bun | `/app/package.json` in the container |
 | Slack adapter | Channel type `slack`, instance `slack`. Package and version not visible from the container; host admin to fill in. | `ncl messaging-groups get` |
 | Thread support | Honored: wiring `threads=1`, sessions keyed `slack:<channel>:<thread_ts>` | `ncl wirings list`, `ncl sessions list` |
@@ -77,7 +77,7 @@ Actual route today (observed 2026-12-07 from the Lead's container):
 - One delegation on 2026-12-03 had no ACK for more than 30 minutes (`job-pr333-streamed-mock`, sent 12:09 UTC, re-sent 12:45 UTC).
 
 Request for the host admin (because the Lead-to-Coder tool targets only the group):
-1. Confirm the installed NanoClaw tag or commit, and whether the existing Lead-to-Coder tool can target a specific workstream session.
+1. Confirm whether the existing Lead-to-Coder tool can target a specific workstream session.
 2. If it cannot, route BountyCoder work by the verified Slack workspace, channel and root thread of the Lead's session. Create or reuse the dedicated BountyCoder session on the first approved assignment. On follow-ups, reuse that session and its checkout. Return ACKs and results to the originating Lead thread.
 3. Do not route by a thread ID pasted into message text. Do not fall back to the latest BountyCoder session.
 4. If a follow-up cannot find its session: stop and report it in the original thread. Resume a stopped session if it still exists. If the link is missing or the session is gone, the operator reconnects it or starts a replacement from the verified checkout and PR revision. Reuse the job ID. Never silently resend elsewhere.
@@ -121,8 +121,8 @@ Open items: none from the owner. Decided 2026-12-07: when patch work is triggere
 
 ## Host admin asks
 
-- Fill in the NanoClaw version, Slack adapter package and version, and the runner concurrency limit above.
-- Confirm the installed NanoClaw tag or commit, and act on the BountyCoder workstream routing request above (gap 1).
+- Fill in the Slack adapter package and version and the runner concurrency limit above.
+- Act on the BountyCoder workstream routing request above (gap 1).
 - Per decision 9: scope BountyCoder so each workstream has its own session and checkout, with tool access limited to that workstream (mechanism to be agreed in the BountyCoder handoff).
 
 ## Verify after the Lead instructions merge
