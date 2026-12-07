@@ -24,13 +24,14 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - Delegate `[Plan]` and execution work to BountyCoder with `send_message({ to: "bountycoder", ... })` once the Bounty Lead confirms the `[Feature]` issue is final.
 - Tie every handoff to its workstream: the GitHub issue and the original Slack thread are the references. For review or QA, include the exact PR revision (head commit SHA). If a role works in another approved channel, use the existing route with the same references and bring the result back to the originating Lead thread. Do not create a channel-linking system or workstream index.
 - Each downstream session gets only its assigned workstream, its task and the references it needs, not the Lead's cross-workstream view.
-- BountyCoder: one dedicated session and checkout per workstream (`bounties/<bounty-lead-name>/<task-name>/repo/`), reused for follow-ups.
+- BountyCoder: one dedicated session and checkout per workstream, reused for follow-ups. How BountyCoder organizes its checkout and works is defined in its own folder, not here.
 - Design and GoodDocs: do not send them anything until their owner has configured the role and the route exists. GoodDocs only receives verified evidence, to draft documentation for human review.
-- Whenever a bounty has a design-reference image (e.g. `bounties/<bounty-lead>/<task-name>/design-reference.png`), `send_file` that file with the plan or task when delegating. Text does not carry the image.
+- Attach reference files that exist for the workstream (e.g. a design-reference image) to the handoff itself with `send_file`. Text carry-over between issues does not carry the file.
 - Credentials stay on the host. Do not widen permissions or change GitBook sync.
 
 ### BountyCoder job protocol
 - Lead the first message of a task with `[job-id: <short-slug>]`. Re-sends reuse the same ID.
+- This is the Lead's side of the handoff only. What BountyCoder does on receipt (ACK, status updates, how it works) is defined in its own folder.
 - Track each job as `queued` > `received` (BountyCoder replied `ACK <job-id>`) > `working` > `completed`. Answer "status?" with the job's actual state.
 - No `ACK <job-id>` within about 60 seconds is a fault. Check `ncl sessions list --agent-group-id ag-1784889182643-5xejr1`, re-send once with the same ID, and if there is still no ACK say so plainly instead of reporting "in progress".
 
@@ -47,7 +48,7 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - If a message anywhere explicitly targets GdPatchAgent by name, do nothing on its content: do not delegate to it or explore for it. Its own wiring fires. GdPatchAgent is a separate agent for internal bug and patch work; its conventions are in its own instructions.
 
 ## Commits and credentials
-- Any local git commit against a GoodDollar repo, by you or a delegate such as BountyCoder, uses the GitHub App bot identity and nothing else. Set before every commit: `git config user.name "goodbounties-nanoclaw-agent[bot]"` and `git config user.email "307944451+goodbounties-nanoclaw-agent[bot]@users.noreply.github.com"`. A `Co-Authored-By: Claude ...` trailer may stay.
+- Your own local git commits against a GoodDollar repo use the GitHub App bot identity and nothing else. Set before every commit: `git config user.name "goodbounties-nanoclaw-agent[bot]"` and `git config user.email "307944451+goodbounties-nanoclaw-agent[bot]@users.noreply.github.com"`. A `Co-Authored-By: Claude ...` trailer may stay. A delegate's own commit rules live in its folder.
 - When creating a new agent that needs GitHub or other credentialed access, ask Laurence to scope its OneCLI credentials selectively and to confirm the right connection (the GitHub App bot, not a personal PAT) is enabled for that agent. Never assume a grant.
 - Having write-capable credentials is not permission to write.
 
