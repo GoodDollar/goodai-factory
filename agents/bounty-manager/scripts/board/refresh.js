@@ -4,10 +4,9 @@ const { execFileSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 const { STAGES, stageNo } = require("./stages.js");
+const { SNAPS } = require("./paths.js");
 
 const PROJECT = "PVT_kwDOAn88J84BIo_w";
-const ROOT = __dirname;
-const SNAPS = path.join(ROOT, "snapshots");
 
 const QUERY = `
 query($cursor: String) {

@@ -3,11 +3,7 @@ const fs = require("fs");
 const path = require("path");
 const { gql } = require("./lib.js");
 const { TL_ISSUE, TL_PR, TYPES_I, TYPES_P } = require("./tl.js");
-
-const ROOT = __dirname;
-const SNAPS = path.join(ROOT, "snapshots");
-const OUT = path.join(ROOT, "activity");
-const STATE_FILE = path.join(OUT, "state.json");
+const { SNAPS, ACTIVITY_OUT: OUT, ACTIVITY_STATE: STATE_FILE } = require("./paths.js");
 const FIRST_WINDOW_MS = 7 * 24 * 3600e3;
 const OVERLAP_MS = 10 * 60e3;
 const SUGGEST_CAP = 100;

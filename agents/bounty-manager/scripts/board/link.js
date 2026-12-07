@@ -1,10 +1,7 @@
-// Joins the decision log to the latest board snapshot. Read-only. Writes board/links.md.
+// Joins the decision log to the latest board snapshot. Read-only. Writes links.md under BOUNTY_STATE_DIR.
 const fs = require("fs");
 const path = require("path");
-
-const ROOT = __dirname;
-const SNAPS = path.join(ROOT, "snapshots");
-const LOG = path.join(ROOT, "../../memory/goodbounties/decisions/decision-log.md");
+const { SNAPS, DECISION_LOG: LOG, LINKS_OUT } = require("./paths.js");
 const dirs = fs.readdirSync(SNAPS).filter(d => fs.existsSync(path.join(SNAPS, d, "board.json"))).sort();
 const latest = JSON.parse(fs.readFileSync(path.join(SNAPS, dirs[dirs.length - 1], "board.json"), "utf8")).items;
 const prevDir = dirs.length > 1 ? dirs[dirs.length - 2] : null;
@@ -57,5 +54,5 @@ const changed = decisions.flatMap(d => d.refList.map(ref => ({ d, ref, now: byRe
   .filter(x => x.now && x.was && x.now.status !== x.was.status);
 for (const x of changed) out.push(`- ${x.ref}: ${x.was.status} -> ${x.now.status} (decision ${x.d.id}, msg ${x.d.msg})`);
 out.push("");
-fs.writeFileSync(path.join(ROOT, "links.md"), out.join("\n"));
+fs.writeFileSync(LINKS_OUT, out.join("\n"));
 console.log(`decisions: ${decisions.length}, item links: ${decisions.reduce((n, d) => n + d.refList.length, 0)}, status changes: ${changed.length}`);
