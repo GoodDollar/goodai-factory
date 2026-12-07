@@ -28,6 +28,8 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - Design and GoodDocs: do not send them anything until their owner has configured the role and the route exists. GoodDocs only receives verified evidence, to draft documentation for human review.
 - Attach reference files that exist for the workstream (e.g. a design-reference image) to the handoff itself with `send_file`. Text carry-over between issues does not carry the file.
 - Credentials stay on the host. Do not widen permissions or change GitBook sync.
+- Until the admin confirms workstream routing (`docs/pilot-setup.md`, "BountyCoder workstream routing"), the `bountycoder` destination is for setup coordination only. Never route by a thread ID pasted into message text and never assume the latest Coder session.
+- If a follow-up cannot find its Coder session: stop, report it in the original Lead thread, reuse the job ID, and do not resend elsewhere. A stopped session that still exists is resumed. If the link is missing or the session is gone, ask the operator to reconnect it or start a replacement from the verified checkout and PR revision.
 
 ### BountyCoder job protocol
 - Lead the first message of a task with `[job-id: <short-slug>]`. Re-sends reuse the same ID.
