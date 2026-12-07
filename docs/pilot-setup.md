@@ -69,23 +69,30 @@ Observed while running the previous Lead/BountyCoder flow. Whether and how each 
 | 2026-08-07 to 2026-08-21 | Multi-hour silent gaps from BountyCoder (e.g. the Pie/Donut chart stall); replies sometimes never reached the Lead | The Lead's channel session was `shared` (one session for every thread) until changed to `per-thread` on 2026-08-21; BountyCoder has no channel wiring and is reachable only by agent-to-agent `send_message` | Job ID, ACK and state tracking on the Lead side, plus a re-send-once rule |
 | ongoing | No reliable view of which BountyCoder session handled which workstream | `send_message` selects the target by destination only (gap 1 above) | Open: host admin to confirm |
 
-## Owner decisions (mismatches, not settled here)
+## Owner decisions
 
-1. `WORKFLOW.md` says the downstream contributor `[GoodBounty]` step is removed. The Lead's current workflow reference and rule ("every AI-executed task needs a human contributor to finish") still assume it. Which governs, and what replaces it?
-2. Intake, planning and delegation owners are marked "(confirm)" in `WORKFLOW.md`. Confirm the Lead as owner.
-3. Who triggers independent review/QA, and how fixes return to the same Coder on the exact PR revision, until a Reviewer role exists.
-4. Who performs human second-opinion QA, and what triggers it.
-5. GoodDocs takeover trigger.
-6. Whether the agent group is renamed from BountyAdmin to Bounty Lead, and where Laurence's other admin duties for this agent live.
-7. Which Slack channels are approved intake channels beyond #goodbounties-lead.
-8. BountyManager cutover: not confirmed with its owner. No Lead route depends on it, and none was changed.
-9. Whether BountyCoder's per-workstream session and checkout isolation must be technically enforced (gaps 1 and 2).
-10. Reconciling the Lead's responsibilities with BountyManager's `leading-rules.md` (e.g. Bounty Lead checks) is deferred to the reviewed follow-up.
+Answered by Laurence Weening on 2026-12-07 (#goodbounties-lead). "Handoff" means the follow-up handoff for that role.
+
+| # | Decision | Answer | State |
+|---|---|---|---|
+| 1 | Downstream `[GoodBounty]` contributor step vs the Lead's old rule | The contributor is replaced. Review/QA handoffs become event-driven back to the dedicated BountyCoder. Defined in the BountyCoder handoff. | Decided; details pending in BountyCoder handoff. Lead no longer assumes a human contributor. |
+| 2 | Owner of intake, planning and delegation | Lead confirmed: one human Bounty Lead per workstream, with the Lead agent orchestrating across workstreams. | Decided |
+| 3 | Who triggers independent review/QA until a Reviewer exists | Set up before the new flow is tested with new bounties. | Pending (Reviewer handoff) |
+| 4 | Who does human second-opinion QA, and its trigger | Part of the Reviewer handoff. | Pending (Reviewer handoff) |
+| 5 | GoodDocs takeover trigger | The new GoodDocs agent has its own setup. After a PR merges, it governs alignment with documentation updates. | Pending (GoodDocs handoff) |
+| 6 | Rename from BountyAdmin | Optional; may rename to BountyLead if the name causes confusion. | Not renamed; no confusion reported |
+| 7 | Approved intake channels | For now: #gd-patch, #goodbounties-manager; a docs channel and a design channel come when those agents are set up. The Lead's and BountyCoder's work stays in #goodbounties-lead. | List will grow. How the Lead is routed in the listed channels needs clarification (see open items). |
+| 8 | BountyManager cutover | Not confirmed with its owner. No Lead route depends on it and none was changed. | Open |
+| 9 | Enforce BountyCoder per-workstream session and checkout isolation technically | Yes. | Decided; mechanism pending (BountyCoder handoff, host admin) |
+| 10 | Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md` | Later, once the other agents are set up. | Deferred |
+
+Open items: decision 7 (routing in the listed channels) and decision 8.
 
 ## Host admin asks
 
 - Fill in the NanoClaw version, Slack adapter package and version, and the runner concurrency limit above.
 - Confirm how agent-to-agent messages choose the target session (gap 1).
+- Per decision 9: scope BountyCoder so each workstream has its own session and checkout, with tool access limited to that workstream (mechanism to be agreed in the BountyCoder handoff).
 
 ## Verify after the Lead instructions merge
 
