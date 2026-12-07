@@ -1,0 +1,13 @@
+# Runtime output and local state: kept on the host, not in Git
+CLAUDE.md
+memory/
+conversations/
+sessions/
+logs/
+*.log
+.env
+.env.*
+node_modules/
+agents/*/snapshots/
+agents/*/activity/
+agents/*/links.md
