@@ -1,11 +1,11 @@
 # WORKFLOW
 
-One guide to owners, handoffs and approval gates. Role details live in each agent's instructions. Items marked (confirm) are proposals the admin has not yet agreed. The downstream contributor bounty step is removed from this flow; its replacement is not yet defined (see Open questions).
+One guide to owners, handoffs and approval gates. Role details live in each agent's instructions. Items marked (confirm) are proposals the admin has not yet agreed. The downstream contributor bounty step is removed from this flow. Bounty Coder's draft PR replaces it; review and QA triggers are still open (see Open questions).
 
 ## Owners
 
-- Feature intake and planning: Bounty Lead (`agents/bounty-lead/`). (confirm)
-- Building: Bounty Coder (`agents/bounty-coder/`), which turns the plan into a draft AI PR and applies fixes. (confirm)
+- Feature intake, planning and delegation: Bounty Lead (`agents/bounty-lead/`).
+- Plan drafting and building: Bounty Coder (`agents/bounty-coder/`), which drafts the execution plan, turns the approved plan into a BountyCoder draft PR and applies fixes.
 - Review and QA: Reviewer (`agents/reviewer/`) and agent QA, with emphasis on these roles. (confirm)
 - Status, triage and follow-ups: BountyManager (`agents/bounty-manager/`). Its role and limits are in its own instructions.
 - Accountable person for a feature: its GitHub assignee.
@@ -18,8 +18,8 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 
 ## Handoffs
 
-1. A feature request goes to Bounty Lead, which writes the spec and plan. (confirm)
-2. Bounty Coder builds the plan into a draft AI PR. (confirm)
+1. A feature request goes to Bounty Lead, which writes the `[Feature]` spec. The human Bounty Lead signs off the description and the design.
+2. Bounty Coder drafts the execution plan. The Lead agent approves it and posts the `[PLAN]` sub-issue after human feedback. Bounty Coder then builds the plan into a BountyCoder draft PR.
 3. Reviewer and agent QA review the draft PR. Review and QA outcomes are recorded as "changes requested" review events, not only comments. QA results use the headings "QA Report", "QA Retest" or "QA Report (final)". QA requests are lead comments titled "QA Bounty". (confirm)
 4. Fixes from review or QA go back to Bounty Coder on the same PR, as "changes requested" review events. Reviewers re-review after fixes. (confirm)
 5. BountyManager reads progress and reports it. It does not send fixes and does not review.
@@ -36,6 +36,5 @@ GoodDocs (`agents/gooddocs/`) only proposes documentation changes, read-only. Wh
 
 ## Open questions
 
-- The replacement flow for the removed contributor bounty step, and the reviewer and QA rules that replace it. (admin)
-- Intake and delegation owners above. (admin)
+- The reviewer and QA rules and triggers. (admin)
 - The GoodDocs takeover trigger. (admin)
