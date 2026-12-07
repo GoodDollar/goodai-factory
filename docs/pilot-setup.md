@@ -57,6 +57,18 @@ Gaps found:
 2. Per-workstream checkouts are a directory convention (`bounties/<lead>/<task>/repo/`), not enforced. BountyCoder's container config shows no per-workstream mounts and CLI scope `group`. Thread sessions alone do not isolate a shared checkout or restrict tool access.
 3. Design, Reviewer/QA and GoodDocs routes cannot be wired until their owners create and configure those agent groups. When one is created: the owner scopes its OneCLI credentials selectively, and a destination is added with `ncl destinations add`.
 
+## Lessons so far (facts for the BountyCoder follow-up handoff, not rules)
+
+Observed while running the previous Lead/BountyCoder flow. Whether and how each becomes a BountyCoder rule is for its own folder.
+
+| Date | What happened | Cause | What was done |
+|---|---|---|---|
+| 2026-07-24 | BountyCoder did not see a bounty's design reference | Text carry-over between issues does not carry the image | Lead now attaches the file to the handoff |
+| 2026-07-24 | BountyCoder's PR creation got a 403 | It had blanket OneCLI credentials, so GitHub calls used a personal PAT instead of the App bot | Credentials must be scoped selectively per agent, with the GitHub App bot enabled (`memory/integrations/github.md`) |
+| 2026-07-30 | PR #116's commits showed no GitHub author or committer | Commits carried an invented identity GitHub could not resolve | All commits use the App bot identity `goodbounties-nanoclaw-agent[bot]` |
+| 2026-08-07 to 2026-08-21 | Multi-hour silent gaps from BountyCoder (e.g. the Pie/Donut chart stall); replies sometimes never reached the Lead | The Lead's channel session was `shared` (one session for every thread) until changed to `per-thread` on 2026-08-21; BountyCoder has no channel wiring and is reachable only by agent-to-agent `send_message` | Job ID, ACK and state tracking on the Lead side, plus a re-send-once rule |
+| ongoing | No reliable view of which BountyCoder session handled which workstream | `send_message` selects the target by destination only (gap 1 above) | Open: host admin to confirm |
+
 ## Owner decisions (mismatches, not settled here)
 
 1. `WORKFLOW.md` says the downstream contributor `[GoodBounty]` step is removed. The Lead's current workflow reference and rule ("every AI-executed task needs a human contributor to finish") still assume it. Which governs, and what replaces it?
