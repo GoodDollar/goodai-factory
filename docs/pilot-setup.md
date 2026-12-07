@@ -31,9 +31,20 @@ Behavior: the first qualifying message in a new thread (a mention by a known sen
 
 Other Slack messaging groups, not changed: #goodbounties-manager (BountyManager), #gd-patch (GdPatchAgent), #goodbounties-agent (`slack:C0BK0DK9CSD`, exists, no agent wired), DMs. Approved intake channels other than #goodbounties-lead are not on record (see owner decisions).
 
-## Routing changes made
+## Routing changes
 
-None. Per-thread routing was already in place (set 2026-08-21), so it was left alone.
+Requested 2026-12-07 (pending host approval; check `ncl wirings list`/`ncl destinations list` for the outcome): the Lead is wired into the channels the owner listed, with its own keyword trigger. A plain @mention there still belongs to that channel's agent.
+
+| Channel | Wiring requested | Destination requested |
+|---|---|---|
+| #gd-patch (`mg-1786600984729-yy8x2x`) | pattern `(?i)\bbountylead\b`, sender `known`, ignored messages `accumulate`, `per-thread`, threads on, priority -10 | `gd-patch` |
+| #goodbounties-manager (`mg-1792598838870-79ffo2`) | same | `goodbounties-manager` |
+
+Not verified: what happens when one message matches two agents' wirings (for example a message naming both). The Lead's instructions say to wait for the channel's own agent to respond first. Not wired yet: the design and docs channels.
+
+To disable: `ncl wirings delete <wiring-id>` for each new wiring (find the ids with `ncl wirings list`) and `ncl destinations remove --agent-group-id ag-1784707174734-ucaju3 --local-name gd-patch` (and `goodbounties-manager`).
+
+#goodbounties-lead: no change. Per-thread routing was already in place (set 2026-08-21), so it was left alone.
 
 How to disable Lead sessions (each needs host approval):
 - Stop new Lead sessions in the channel: `ncl wirings update mga-1784876595235-quetir --engage-mode pattern --engage-pattern '(?!)'` (a pattern that never matches), then re-check with `ncl wirings list`; `wirings` updates have ignored flags before.
