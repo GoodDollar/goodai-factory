@@ -14,6 +14,7 @@ Each agent takes its instructions only from its own folder. Do not use another a
 
 - Bounty Lead: `agents/bounty-lead/instructions.prepend.md` (role, limits, standing rules). Routing and setup record: `docs/pilot-setup.md`.
 - BountyManager: `agents/bounty-manager/instructions.prepend.md` (role, limits, standing rules). Assignment, board and review rules: `agents/bounty-manager/leading-rules.md`. Cutover and source map: `agents/bounty-manager/README.md`.
+- Bounty Coder (BountyCoder): `agents/bounty-coder/instructions.prepend.md` (role, limits, standing rules). Per-workstream checkout guard: `agents/bounty-coder/scripts/workstream.js`.
 - Patch agent (GdPatchAgent): `agents/patch-agent/instructions.prepend.md` (role, limits, standing rules).
 - Design Agent: none yet. `agents/design-agent/starting-kit.md` is a reference for whoever configures it, not instructions.
 - Other agents: their folder's `instructions.prepend.md` or `README.md`. Where a folder has neither yet, the role is planned and has no instructions.
@@ -38,7 +39,9 @@ Each agent takes its instructions only from its own folder. Do not use another a
 │   │   └── references/               # Brief IDs, reference image
 │   ├── patch-agent/          # Patch agent: internal bug and patch work
 │   │   └── instructions.prepend.md   # Role, limits and standing rules
-│   ├── bounty-coder/         # Plan, build, draft PR, and fixes (planned)
+│   ├── bounty-coder/         # Bounty Coder: plan, build, draft PR, and fixes
+│   │   ├── instructions.prepend.md   # Role, limits and standing rules
+│   │   └── scripts/workstream.js     # Per-workstream origin and checkout guard
 │   ├── design-agent/         # Design Agent (planned)
 │   │   └── starting-kit.md           # Penpot tools, access, workflow and hand-off reference (not instructions)
 │   ├── reviewer/             # Agent review and QA (planned)
