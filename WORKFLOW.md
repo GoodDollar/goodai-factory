@@ -28,7 +28,7 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 
 - Merging into main is maintainer sign-off. Agents never merge.
 - The [Draft] title prefix comes off only when a maintainer approves the spec.
-- Changes to standing rules, schedules and repository names need an admin decision in #goodbounties-manager.
+- Changes to standing rules, schedules and repository names need an admin decision in #goodbounties-manager. A rule in an open pull request is not in force until it merges.
 
 ## GoodDocs
 
