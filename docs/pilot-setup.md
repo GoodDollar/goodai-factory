@@ -29,14 +29,14 @@ Agent group `ag-1784707174734-ucaju3` (name `BountyAdmin`, folder `dm-with-laure
 
 ## Design Agent bindings
 
-Status: setup in progress, not ready. Role instructions: `agents/design-agent/instructions.prepend.md`.
+Status: setup in progress, not ready (intake and thread replies not yet verified). Role instructions: `agents/design-agent/instructions.prepend.md`.
 
 | Item | State |
 |---|---|
-| Agent group | Not yet created |
-| Channel | #goodbounties-design: not yet registered with the host |
-| Penpot access | Not yet granted. Penpot MCP server `penpot` (`https://design.penpot.app/mcp/stream`) with a credential injected by the gateway, scoped to Design by the owner |
-| Intake, reply and Penpot file checks | Not run |
+| Agent group | `DesignAgent` (`ag-1796654784592-dpxd0v`, folder `designagent`), model `claude-sonnet-5-5`, MCP server `penpot` |
+| Channel | #goodbounties-design (`mg a19a66ab-64ac-4492-a028-582259b57de9`, `slack:C0CQ560ED1U`, unknown senders `strict`). Design wiring `64294006-360d-4f1f-a073-63726b9eab6d`: `mention-sticky`, sender scope `known`, `accumulate`, `per-thread`, priority 0. Lead keyword wiring `b3d9bbcb-6cc0-4b8b-bdd6-8d93b93e2a78`: pattern `(?i)\bbountylead\b`, `known`, `accumulate`, `per-thread`, priority -10. Destinations: `designagent` and `goodbounties-design` for the Lead; `goodbounties-design` for Design |
+| Penpot access | Verified 2026-12-07 (read-only): with the tab's `sessionId` passed, Design read file "Goodwidget-DesignSystem (copy)" (10 pages, active theme Dark) and exported one frame as PNG. Without `sessionId` the server reported "No Penpot sessions are connected". Server `https://design.penpot.app/mcp/stream`; credential injected by the gateway, assigned to Design by the owner |
+| Intake and thread replies | Not run. Human members of the design group not yet added. No GitHub tool configured for Design. Patch > Design destination not requested |
 
 ## Disable
 
