@@ -1,5 +1,5 @@
 // Board Status option names (GoodDollar project #5) mapped to the manager-brief lifecycle.
-// Sources: rules/manager-brief-visualization.png; admin messages 22, 24, 28, 30 (2026-10-22).
+// Sources: references/manager-brief-visualization.png; admin messages 22, 24, 28, 30 (2026-10-22).
 // Blocked is a label, not a stage (admin msg 30): the workstream keeps its stage.
 const STAGES = [
   { no: "01", board: "Prepare AI Task", name: "Prepare AI Task" },

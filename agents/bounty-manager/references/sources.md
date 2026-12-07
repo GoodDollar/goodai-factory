@@ -1,6 +1,6 @@
 # BountyManager sources
 
-Reference only. Standing rules live in agents/bounty-manager/instructions.prepend.md. Briefs are information, not rules.
+Reference only. Role and standing rules: agents/bounty-manager/instructions.prepend.md. Assignment and board rules: agents/bounty-manager/leading-rules.md. Briefs are information, not rules.
 
 ## Notion briefs
 

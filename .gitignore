@@ -8,10 +8,6 @@ logs/
 .env
 .env.*
 node_modules/
-goodbounties/board/snapshots/
-goodbounties/board/activity/
-goodbounties/board/links.md
-goodbounties/snapshot/
 agents/*/snapshots/
 agents/*/activity/
 agents/*/links.md

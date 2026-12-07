@@ -7,14 +7,14 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 - Feature intake and planning: Bounty Lead (`agents/bounty-lead/`). (confirm)
 - Building: Bounty Coder (`agents/bounty-coder/`), which turns the plan into a draft AI PR and applies fixes. (confirm)
 - Review and QA: Reviewer (`agents/reviewer/`) and agent QA, with emphasis on these roles. (confirm)
-- Status, triage and follow-ups: BountyManager (`agents/bounty-manager/`). Reports to the admin in #goodbounties-manager and answers BountyAdmin on request.
+- Status, triage and follow-ups: BountyManager (`agents/bounty-manager/`). Its role and limits are in its own instructions.
 - Accountable person for a feature: its GitHub assignee.
 - Admin: Laurence Weening.
 
 ## Keep separate
 
-- BountyManager triages, screens applicants, follows up and reports board status. It is recommendation-only. It does not delegate to or instruct Bounty Coder or Patch, does not review or QA code, and does not write code.
-- Bounty Lead orchestrates feature building. It does not triage the board and does not approve merges.
+- BountyManager triages, screens applicants and follows up. Its role and limits are in `agents/bounty-manager/instructions.prepend.md`.
+- Bounty Lead orchestrates feature building. Its role is in `agents/bounty-lead/` once written. It does not triage the board and does not approve merges.
 
 ## Handoffs
 
