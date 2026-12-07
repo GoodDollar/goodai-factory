@@ -68,6 +68,26 @@ Gaps found:
 2. Per-workstream checkouts are a directory convention (`bounties/<lead>/<task>/repo/`), not enforced. BountyCoder's container config shows no per-workstream mounts and CLI scope `group`. Thread sessions alone do not isolate a shared checkout or restrict tool access.
 3. Design, Reviewer/QA and GoodDocs routes cannot be wired until their owners create and configure those agent groups. When one is created: the owner scopes its OneCLI credentials selectively, and a destination is added with `ncl destinations add`.
 
+## BountyCoder workstream routing (admin request)
+
+Actual route today (observed 2026-12-07 from the Lead's container):
+- The Lead sends with `send_message({ to, text })`. The tool has no field for a session or thread, so it can only target the `bountycoder` destination, i.e. the BountyCoder group.
+- Replies (ACKs and results) arrive as inbound messages in the Lead session that sent the job. For example, `ACK job-gw106-invite-shortcut` and `ACK job-gw332-onchain-balance` appear in the Lead sessions of their own threads, so the return path matches the originating Lead thread.
+- Which BountyCoder session receives a message is not visible. The Lead can only read its own group's sessions (`ncl sessions history` works for those only). BountyCoder's session list shows no sessions created after 2026-08-10, yet it handled jobs on 2026-12-02 and 2026-12-03. Inferred: those jobs ran in older sessions, not one per Lead thread.
+- One delegation on 2026-12-03 had no ACK for more than 30 minutes (`job-pr333-streamed-mock`, sent 12:09 UTC, re-sent 12:45 UTC).
+
+Request for the host admin (because the Lead-to-Coder tool targets only the group):
+1. Confirm the installed NanoClaw tag or commit, and whether the existing Lead-to-Coder tool can target a specific workstream session.
+2. If it cannot, route BountyCoder work by the verified Slack workspace, channel and root thread of the Lead's session. Create or reuse the dedicated BountyCoder session on the first approved assignment. On follow-ups, reuse that session and its checkout. Return ACKs and results to the originating Lead thread.
+3. Do not route by a thread ID pasted into message text. Do not fall back to the latest BountyCoder session.
+4. If a follow-up cannot find its session: stop and report it in the original thread. Resume a stopped session if it still exists. If the link is missing or the session is gone, the operator reconnects it or starts a replacement from the verified checkout and PR revision. Reuse the job ID. Never silently resend elsewhere.
+
+Constraints: keep the current Slack intake wiring and the single BountyCoder group. No new agent groups, no permission expansion, no new test bounties.
+
+Until routing is confirmed, the shared `bountycoder` destination is for setup coordination only.
+
+When the first prepared bounties go through, check that two Lead threads reach different BountyCoder sessions and checkouts, and that each gets its replies back in its own thread. Record the result here.
+
 ## Lessons so far (facts for the BountyCoder follow-up handoff, not rules)
 
 Observed while running the previous Lead/BountyCoder flow. Whether and how each becomes a BountyCoder rule is for its own folder.
@@ -102,7 +122,7 @@ Open items: none from the owner. Decided 2026-12-07: when patch work is triggere
 ## Host admin asks
 
 - Fill in the NanoClaw version, Slack adapter package and version, and the runner concurrency limit above.
-- Confirm how agent-to-agent messages choose the target session (gap 1).
+- Confirm the installed NanoClaw tag or commit, and act on the BountyCoder workstream routing request above (gap 1).
 - Per decision 9: scope BountyCoder so each workstream has its own session and checkout, with tool access limited to that workstream (mechanism to be agreed in the BountyCoder handoff).
 
 ## Verify after the Lead instructions merge
