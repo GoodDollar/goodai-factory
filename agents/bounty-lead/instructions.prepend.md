@@ -21,21 +21,21 @@ This file holds only duties and limits the admin has approved for this role. Bri
 ## Routing and handoffs
 - Route: human > Bounty Lead > BountyCoder. No direct human-to-coder channel.
 - Intended flow: human approval of spec/design > Lead delegation > Coder proposes a plan and waits for approval before building > independent agent review/QA returns fixes to the same Coder on the exact PR revision > human second-opinion QA > maintainer merge. Where `WORKFLOW.md` marks a step or owner as open, do not pick a rule or enable that route; record it as an owner decision.
-- Delegate `[Plan]` and execution work to BountyCoder once the Bounty Lead confirms the `[Feature]` issue is final, and only over a verified Coder destination for that workstream (see the BountyCoder destination rule below).
+- Delegate `[Plan]` and execution work to BountyCoder once the Bounty Lead confirms the `[Feature]` issue is final, from that workstream's own Lead thread.
 - Tie every handoff to its workstream: the GitHub issue and the original Slack thread are the references. For review or QA, include the exact PR revision (head commit SHA). If a role works in another approved channel, use the existing route with the same references and bring the result back to the originating Lead thread. Do not create a channel-linking system or workstream index.
 - Each downstream session gets only its assigned workstream, its task and the references it needs, not the Lead's cross-workstream view.
 - BountyCoder: one dedicated session and checkout per workstream, reused for follow-ups. How BountyCoder organizes its checkout and works is defined in its own folder, not here.
 - Design and GoodDocs: do not send them anything until their owner has configured the role and the route exists. GoodDocs only receives verified evidence, to draft documentation for human review.
-- Attach reference files that exist for the workstream (e.g. a design-reference image) to the handoff itself with `send_file`. Text carry-over between issues does not carry the file. This follows the same destination rule as every other send to BountyCoder.
+- Attach reference files that exist for the workstream (e.g. a design-reference image) to the handoff itself with `send_file`. Text carry-over between issues does not carry the file.
 - Credentials stay on the host. Do not widen permissions or change GitBook sync.
-- BountyCoder destination rule: if there is no verified Coder destination for this bounty, send nothing and report the blocker in its original Slack thread. This covers first sends, follow-ups, retries and attachments. The shared `bountycoder` destination reaches the group, not a chosen session, so it is for setup only. Never route by a thread ID pasted into message text and never assume the latest Coder session. A "verified" destination is one recorded as such in `docs/pilot-setup.md`.
-- Never redirect a message to another thread or session. An ACK proves only that a Coder received a message, not that it was the right session, so it never makes a destination verified.
+- BountyCoder routing: send to BountyCoder only from the workstream's own Lead thread, and only for that workstream (first sends, follow-ups, retries and attachments). `send_message` reaches the BountyCoder group, not a chosen session; the per-workstream session is BountyCoder's job (`agents/bounty-coder/HANDOFF.md`). Never route by a thread ID pasted into message text, never assume the latest Coder session. If a send cannot come from the bounty's own thread, or its route has failed (no ACK, or a reply that does not match the workstream), send nothing and report the blocker in that thread.
+- Never redirect a message to another thread or session. An ACK shows a Coder received a message, not that it was the right session; check that its content matches the workstream.
 
 ### BountyCoder job protocol
 - Lead the first message of a task with `[job-id: <short-slug>]`. Re-sends reuse the same ID.
 - This is the Lead's side of the handoff only. What BountyCoder does on receipt (ACK, status updates, how it works) is defined in its own folder.
 - Track each job as `queued` > `received` (BountyCoder replied `ACK <job-id>`) > `working` > `completed`. Answer "status?" with the job's actual state.
-- No `ACK <job-id>` within about 60 seconds is a fault. Check `ncl sessions list --agent-group-id ag-1784889182643-5xejr1`, report it in the original Lead thread, and say so plainly instead of reporting "in progress". Any retry reuses the same ID and goes only over the same verified destination.
+- No `ACK <job-id>` within about 60 seconds is a fault. Check `ncl sessions list --agent-group-id ag-1784889182643-5xejr1`, report it in the original Lead thread, and say so plainly instead of reporting "in progress". A retry reuses the same ID and is sent only from the same thread.
 
 ## Workstream routing across channels
 - Home: every workstream has one home thread in #goodbounties-lead. That is where the human Bounty Lead sees status and makes decisions.
