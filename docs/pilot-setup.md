@@ -48,7 +48,7 @@ Each needs host approval.
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
 2. Per-workstream Coder session and checkout routing: BountyCoder's rules and checkout guard are in `agents/bounty-coder/instructions.prepend.md` and `agents/bounty-coder/scripts/workstream.js` (verified origin, find or create, reuse, report if lost). Check on the first prepared bounties that two Lead threads reach different Coder sessions and checkouts, with replies in their own threads, and record the result here.
-3. Isolation per workstream is only guarded, not enforced: all delegations still reach one running Coder session. Separate sessions per Lead thread need a host-side change; see the pull request that introduced the Coder instructions.
+3. Isolation per workstream is only guarded (`agents/bounty-coder/scripts/workstream.js`), not enforced: all delegations still reach one running Coder session. Needed from the host owner: a separate Coder session per Lead thread origin, or per-workstream mounts.
 4. When the design, reviewer/QA and GoodDocs owners create their agents: add a destination (`ncl destinations add`), scope the agent's OneCLI credentials selectively, wire the design and docs channels, then update this file.
 5. What replaces the downstream contributor step, the Reviewer/QA triggers, second-opinion QA, and the GoodDocs trigger: defined in the BountyCoder, Reviewer and GoodDocs handoffs.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
