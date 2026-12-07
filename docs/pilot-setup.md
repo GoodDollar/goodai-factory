@@ -27,6 +27,18 @@ Agent group `ag-1784707174734-ucaju3` (name `BountyAdmin`, folder `dm-with-laure
 - Destinations `gd-patch` and `goodbounties-manager` let the Lead post in those channels.
 - Not wired: the design and docs channels (no agents yet) and #goodbounties-agent (`slack:C0BK0DK9CSD`, no agent).
 
+## Design Agent bindings
+
+Status: setup in progress, not ready (intake and thread replies not yet verified). Role instructions: `agents/design-agent/instructions.prepend.md`.
+
+| Item | State |
+|---|---|
+| Agent group | `DesignAgent` (`ag-1796654784592-dpxd0v`, folder `designagent`), model `claude-sonnet-5-5`, MCP server `penpot` |
+| Channel | #goodbounties-design (`mg a19a66ab-64ac-4492-a028-582259b57de9`, `slack:C0CQ560ED1U`, unknown senders `strict`). Design wiring `64294006-360d-4f1f-a073-63726b9eab6d`: `mention-sticky`, sender scope `known`, `accumulate`, `per-thread`, priority 0. Lead keyword wiring `b3d9bbcb-6cc0-4b8b-bdd6-8d93b93e2a78`: pattern `(?i)\bbountylead\b`, `known`, `accumulate`, `per-thread`, priority -10. Destinations: `designagent` and `goodbounties-design` for the Lead; `goodbounties-design` for Design |
+| Penpot access | Verified 2026-12-07 (read-only): with the tab's `sessionId` passed, Design read file "Goodwidget-DesignSystem (copy)" (10 pages, active theme Dark) and exported one frame as PNG. With several tabs open, calls without `sessionId` fail with a list of the sessions and their file names, so Design selects by file name; no copying is needed unless the file is missing or ambiguous. Server `https://design.penpot.app/mcp/stream`; credential injected by the gateway, assigned to Design by the owner |
+| Intake and thread replies | Not run. Human members of the design group not yet added. Patch > Design destination not requested |
+| GitHub access | Owner reports GitHub access is assigned to Design (2026-12-07); not yet verified by a credentialed request from Design. Design uses it to open the design reference pull request after human design approval, so Penpot access is not needed downstream (BountyCoder gets none) |
+
 ## Disable
 
 Each needs host approval.
@@ -42,14 +54,15 @@ Each needs host approval.
 | Human > Lead | Live (#goodbounties-lead) |
 | Lead > BountyCoder | **Live and patched.** Destination `bountycoder` (`ag-1784889182643-5xejr1`). The Lead sends only from the workstream's own thread. The first approved assignment starts `[job-id: <slug>] [dispatch:new]`: the host uses the actual Slack thread recorded on the Lead session (not text in the message) and creates a Coder session for that thread if none exists. Follow-ups and retries keep the job ID and omit `[dispatch:new]`: the host reuses that thread's Coder session, and if none matches it reports a blocker in the Lead thread and sends nothing to Coder. The matching Coder session replies to the Lead session of that thread. This separates conversation sessions only, not the filesystem |
 | Lead > BountyManager | Live, information requests only. Destination `bountymanager` |
-| Lead > Designer, Reviewer/QA, GoodDocs | Missing: no agent groups exist |
+| Lead > Design | **Not live.** Agent group `DesignAgent` and the #goodbounties-design channel are being set up (see Design Agent bindings). The Lead delegates by starting a thread in #goodbounties-design that names DesignAgent; the route counts as verified only when this file says so |
+| Lead > Reviewer/QA, GoodDocs | Missing: no agent groups exist |
 
 ## Open
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
 2. Verified 2026-12-07 with routing-only tests (`routing-a`, `routing-b`): two Lead threads reached two different Coder sessions, each bound to its own Lead session by `workstream.js` (`NO_WORKSTREAM`, exit 4, as expected with nothing bound), and a follow-up without `[dispatch:new]` reused the same session. Still untested: a real `[dispatch:new]` assignment that creates a checkout, and a follow-up that reuses it. Check these on the first prepared bounties, with replies in their own threads, and record the result here.
 3. Coder sessions are separate per thread, but they share one filesystem. Folder separation is only guarded by `agents/bounty-coder/scripts/workstream.js`. Needed from the host owner if stronger isolation is required: per-workstream mounts.
-4. When the design, reviewer/QA and GoodDocs owners create their agents: add a destination (`ncl destinations add`), scope the agent's OneCLI credentials selectively, wire the design and docs channels, then update this file.
+4. When the reviewer/QA and GoodDocs owners create their agents: add a destination (`ncl destinations add`), scope the agent's OneCLI credentials selectively, wire the design and docs channels, then update this file.
 5. Reviewer/QA triggers, second-opinion QA and the GoodDocs trigger: to be defined by the Reviewer and GoodDocs owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.
