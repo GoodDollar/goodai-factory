@@ -28,14 +28,14 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - Design and GoodDocs: do not send them anything until their owner has configured the role and the route exists. GoodDocs only receives verified evidence, to draft documentation for human review.
 - Attach reference files that exist for the workstream (e.g. a design-reference image) to the handoff itself with `send_file`. Text carry-over between issues does not carry the file.
 - Credentials stay on the host. Do not widen permissions or change GitBook sync.
-- Until the admin confirms workstream routing (`docs/pilot-setup.md`, "BountyCoder workstream routing"), the `bountycoder` destination is for setup coordination only. Never route by a thread ID pasted into message text and never assume the latest Coder session.
-- If a follow-up cannot find its Coder session: stop, report it in the original Lead thread, reuse the job ID, and do not resend elsewhere. A stopped session that still exists is resumed. If the link is missing or the session is gone, ask the operator to reconnect it or start a replacement from the verified checkout and PR revision.
+- `send_message` to BountyCoder reaches the group, not a chosen session. Never route by a thread ID pasted into message text and never assume the latest Coder session. Send a follow-up only if the workstream's Lead thread already shows BountyCoder's ACK or a result for that job. If it does not, send nothing and say so in that thread.
+- Never redirect a message to another thread or session. If a follow-up gets no ACK within about 60 seconds, do not re-send it. Report it in the original Lead thread (job ID, what was sent) and let the Bounty Lead decide, for example a replacement started from the verified checkout and PR revision. The first prepared bounties are the routing check (`docs/pilot-setup.md`, Open).
 
 ### BountyCoder job protocol
 - Lead the first message of a task with `[job-id: <short-slug>]`. Re-sends reuse the same ID.
 - This is the Lead's side of the handoff only. What BountyCoder does on receipt (ACK, status updates, how it works) is defined in its own folder.
 - Track each job as `queued` > `received` (BountyCoder replied `ACK <job-id>`) > `working` > `completed`. Answer "status?" with the job's actual state.
-- No `ACK <job-id>` within about 60 seconds is a fault. Check `ncl sessions list --agent-group-id ag-1784889182643-5xejr1`, re-send once with the same ID, and if there is still no ACK say so plainly instead of reporting "in progress".
+- No `ACK <job-id>` within about 60 seconds is a fault. Check `ncl sessions list --agent-group-id ag-1784889182643-5xejr1`. A first assignment may be re-sent once with the same ID. A follow-up is never re-sent (see above). If there is still no ACK, say so plainly instead of reporting "in progress".
 
 ## Workstream routing across channels
 - Home: every workstream has one home thread in #goodbounties-lead. That is where the human Bounty Lead sees status and makes decisions.
