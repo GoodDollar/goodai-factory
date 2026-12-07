@@ -47,15 +47,9 @@ Each needs host approval.
 ## Open
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
-2. Per-workstream Coder session and checkout routing: BountyCoder's rules and checkout guard are in `agents/bounty-coder/instructions.prepend.md` and `agents/bounty-coder/scripts/workstream.js` (verified origin, find or create, reuse, report if lost). Check on the first prepared bounties that two Lead threads reach different Coder sessions and checkouts, with replies in their own threads, and record the result here.
+2. Check on the first prepared bounties that two Lead threads reach different Coder sessions and checkouts (guard: `agents/bounty-coder/scripts/workstream.js`), with replies in their own threads, and record the result here.
 3. Isolation per workstream is only guarded (`agents/bounty-coder/scripts/workstream.js`), not enforced: all delegations still reach one running Coder session. Needed from the host owner: a separate Coder session per Lead thread origin, or per-workstream mounts.
 4. When the design, reviewer/QA and GoodDocs owners create their agents: add a destination (`ncl destinations add`), scope the agent's OneCLI credentials selectively, wire the design and docs channels, then update this file.
-5. What replaces the downstream contributor step, the Reviewer/QA triggers, second-opinion QA, and the GoodDocs trigger: defined in the BountyCoder, Reviewer and GoodDocs handoffs.
+5. Reviewer/QA triggers, second-opinion QA and the GoodDocs trigger: to be defined by the Reviewer and GoodDocs owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.
-
-## After the Lead instructions merge
-
-1. Sync merged `main` `agents/bounty-lead/instructions.prepend.md` to `/workspace/agent/instructions.prepend.md` (identical copy).
-2. Request the restart of the Lead's group: `ncl groups restart` (admin approval).
-3. In a new thread, check that the generated `/workspace/agent/CLAUDE.md` contains the headings `Bounty Lead agent`, `Routing and handoffs` and `BountyCoder job protocol`.
