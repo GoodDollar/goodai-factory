@@ -1,3 +1,5 @@
+> Historical, superseded. Not a source of policy. Current standing rules: agents/bounty-manager/instructions.prepend.md.
+
 # GoodBounties leading rules (as documented, 2026-10-22)
 
 Status: documented from source text. Not yet verified against practice. Admin direction from Laurence Weening (Slack #goodbounties-manager, message 6, 2026-10-22 05:30 UTC; thread ts not captured): Allocation rules is the leading document for assignment, and the 2-active-assignment cap applies. Assignment is admin-signed-off for now; autonomous assignment comes later.

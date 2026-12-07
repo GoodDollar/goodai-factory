@@ -1,3 +1,5 @@
+> Historical, superseded. Not a source of policy. Current standing rules: agents/bounty-manager/instructions.prepend.md.
+
 # GoodBounties: what must change to align the documents (proposal, 2026-10-22)
 
 Proposal only. Nothing here has been applied to Notion or GitHub. Each change needs an admin decision or an owner's edit. Document IDs and sources are in leading-rules.md.
