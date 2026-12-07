@@ -14,7 +14,7 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 ## Keep separate
 
 - BountyManager triages, screens applicants and follows up. Its role and limits are in `agents/bounty-manager/instructions.prepend.md`.
-- Bounty Lead orchestrates feature building. Its role is in `agents/bounty-lead/` once written. It does not triage the board and does not approve merges.
+- Bounty Lead orchestrates feature building. Its role is in `agents/bounty-lead/`. It does not triage the board and does not approve merges.
 
 ## Handoffs
 
