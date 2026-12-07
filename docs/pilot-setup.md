@@ -40,14 +40,14 @@ Each needs host approval.
 | Route | State |
 |---|---|
 | Human > Lead | Live (#goodbounties-lead) |
-| Lead > BountyCoder | Live. Destination `bountycoder` (`ag-1784889182643-5xejr1`) targets the group only (`send_message` has no session field). Replies (ACKs, results) arrive in the Lead session of the thread that sent the job. Which BountyCoder session receives a message is not visible to the Lead |
+| Lead > BountyCoder | **Setup-only, not live for bounty work.** Destination `bountycoder` (`ag-1784889182643-5xejr1`) targets the group only (`send_message` has no session field), so it is used for setup coordination. No verified per-workstream Coder destination exists yet. Replies (ACKs, results) arrive in the Lead session of the thread that sent the job; an ACK does not show which Coder session received it |
 | Lead > BountyManager | Live, information requests only. Destination `bountymanager` |
 | Lead > Designer, Reviewer/QA, GoodDocs | Missing: no agent groups exist |
 
 ## Open
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
-2. Workstream routing check, on the first prepared bounties: two Lead threads must reach different BountyCoder sessions and checkouts, with replies in their own threads. Record the result here.
+2. Verified Coder destination per workstream: none is recorded. Until one is, the Lead sends no BountyCoder work and reports the blocker in the bounty's thread. How a destination gets verified and recorded here: to define. Then check on the first prepared bounties that two Lead threads reach different BountyCoder sessions and checkouts, with replies in their own threads, and record the result.
 3. BountyCoder session and checkout isolation per workstream must be technically enforced. Mechanism: BountyCoder handoff.
 4. When the design, reviewer/QA and GoodDocs owners create their agents: add a destination (`ncl destinations add`), scope the agent's OneCLI credentials selectively, wire the design and docs channels, then update this file.
 5. What replaces the downstream contributor step, the Reviewer/QA triggers, second-opinion QA, and the GoodDocs trigger: defined in the BountyCoder, Reviewer and GoodDocs handoffs.
