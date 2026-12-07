@@ -97,7 +97,7 @@ Answered by Laurence Weening on 2026-12-07 (#goodbounties-lead). "Handoff" means
 | 9 | Enforce BountyCoder per-workstream session and checkout isolation technically | Yes. | Decided; mechanism pending (BountyCoder handoff, host admin) |
 | 10 | Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md` | Later, once the other agents are set up. | Deferred |
 
-Open items: whether the Lead may open a #gd-patch thread that names GdPatchAgent (exception to the hands-off rule). Decision 7 is settled: Lead wired into the listed channels on the keyword "BountyLead".
+Open items: none from the owner. Decided 2026-12-07: when patch work is triggered from #goodbounties-lead, the Lead may open one #gd-patch thread naming GdPatchAgent (exception to the hands-off rule). Decision 7 is settled: Lead wired into the listed channels on the keyword "BountyLead".
 
 ## Host admin asks
 
