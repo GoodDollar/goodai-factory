@@ -14,6 +14,8 @@ Each agent takes its instructions only from its own folder. Do not use another a
 
 - Bounty Lead: `agents/bounty-lead/instructions.prepend.md` (role, limits, standing rules). Routing and setup record: `docs/pilot-setup.md`.
 - BountyManager: `agents/bounty-manager/instructions.prepend.md` (role, limits, standing rules). Assignment, board and review rules: `agents/bounty-manager/leading-rules.md`. Cutover and source map: `agents/bounty-manager/README.md`.
+- Patch agent (GdPatchAgent): `agents/patch-agent/instructions.prepend.md` (role, limits, standing rules).
+- Design Agent: none yet. `agents/design-agent/starting-kit.md` is a reference for whoever configures it, not instructions.
 - Other agents: their folder's `instructions.prepend.md` or `README.md`. Where a folder has neither yet, the role is planned and has no instructions.
 
 ## Shared files
@@ -34,9 +36,11 @@ Each agent takes its instructions only from its own folder. Do not use another a
 │   │   ├── README.md                 # Cutover runbook and source map
 │   │   ├── scripts/board/            # Board snapshot, activity and link scripts
 │   │   └── references/               # Brief IDs, reference image
-│   ├── patch-agent/          # Existing Patch role (source not yet in this repo)
+│   ├── patch-agent/          # Patch agent: internal bug and patch work
+│   │   └── instructions.prepend.md   # Role, limits and standing rules
 │   ├── bounty-coder/         # Plan, build, draft PR, and fixes (planned)
-│   ├── designer/             # Penpot design reference and states (planned)
+│   ├── design-agent/         # Design Agent (planned)
+│   │   └── starting-kit.md           # Penpot tools, access, workflow and hand-off reference (not instructions)
 │   ├── reviewer/             # Agent review and QA (planned)
 │   └── gooddocs/             # Read-only documentation proposals (planned)
 ├── docs/
