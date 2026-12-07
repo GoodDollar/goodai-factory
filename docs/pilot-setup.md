@@ -47,7 +47,7 @@ Each needs host approval.
 ## Open
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
-2. Workstream routing check, on the first prepared bounties: two Lead threads must reach different BountyCoder sessions and checkouts, with replies in their own threads. Record the result here. If it fails, hand the host admin the exact setting needed.
+2. Workstream routing check, on the first prepared bounties: two Lead threads must reach different BountyCoder sessions and checkouts, with replies in their own threads. Record the result here.
 3. BountyCoder session and checkout isolation per workstream must be technically enforced. Mechanism: BountyCoder handoff.
 4. When the design, reviewer/QA and GoodDocs owners create their agents: add a destination (`ncl destinations add`), scope the agent's OneCLI credentials selectively, wire the design and docs channels, then update this file.
 5. What replaces the downstream contributor step, the Reviewer/QA triggers, second-opinion QA, and the GoodDocs trigger: defined in the BountyCoder, Reviewer and GoodDocs handoffs.
