@@ -6,6 +6,7 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 
 - Feature intake, planning and delegation: Bounty Lead (`agents/bounty-lead/`).
 - Plan drafting and building: Bounty Coder (`agents/bounty-coder/`), which drafts the execution plan, turns the approved plan into a BountyCoder draft PR and applies fixes.
+- Design: Design Agent (`agents/design-agent/`), which produces and revises the Penpot design for human sign-off.
 - Review and QA: Reviewer (`agents/reviewer/`) and agent QA, with emphasis on these roles. (confirm)
 - Status, triage and follow-ups: BountyManager (`agents/bounty-manager/`). Its role and limits are in its own instructions.
 - Accountable person for a feature: its GitHub assignee.
