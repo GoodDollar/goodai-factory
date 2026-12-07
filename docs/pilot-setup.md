@@ -93,11 +93,11 @@ Answered by Laurence Weening on 2026-12-07 (#goodbounties-lead). "Handoff" means
 | 5 | GoodDocs takeover trigger | The new GoodDocs agent has its own setup. After a PR merges, it governs alignment with documentation updates. | Pending (GoodDocs handoff) |
 | 6 | Rename from BountyAdmin | Optional; may rename to BountyLead if the name causes confusion. | Not renamed; no confusion reported |
 | 7 | Approved intake channels | For now: #gd-patch, #goodbounties-manager; a docs channel and a design channel come when those agents are set up. The Lead's and BountyCoder's work stays in #goodbounties-lead. | List will grow. How the Lead is routed in the listed channels needs clarification (see open items). |
-| 8 | BountyManager cutover | Not confirmed with its owner. No Lead route depends on it and none was changed. | Open |
+| 8 | BountyManager cutover | Owner says not relevant to the Lead setup for now. No Lead route depends on it and none was changed. | Closed for the Lead |
 | 9 | Enforce BountyCoder per-workstream session and checkout isolation technically | Yes. | Decided; mechanism pending (BountyCoder handoff, host admin) |
 | 10 | Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md` | Later, once the other agents are set up. | Deferred |
 
-Open items: decision 7 (routing in the listed channels) and decision 8.
+Open items: whether the Lead may open a #gd-patch thread that names GdPatchAgent (exception to the hands-off rule). Decision 7 is settled: Lead wired into the listed channels on the keyword "BountyLead".
 
 ## Host admin asks
 
