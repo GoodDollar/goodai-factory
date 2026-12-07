@@ -10,7 +10,7 @@ Reference for whoever configures the Design Agent. It is information, not rules:
 | Penpot credential | Injected by the OneCLI gateway as a query parameter on that URL. Never put it in this repo, in chat or in config. Template entry: `"penpot": {"type": "http", "url": "https://design.penpot.app/mcp/stream"}` |
 | Penpot account | Edit rights in team GoodDollar-Designlab on the design-system file (below). The plugin API does not expose the team name, so membership cannot be checked from the agent. |
 | Live plugin session | The MCP only works while a person has the target file open in a Penpot tab with the MCP plugin connected and the tab in the foreground. "No Penpot instance connected" or "plugin suspended" means ask the owner to reconnect or refocus (own window, or "Always keep these sites active"). |
-| GitHub | Read `GoodDollar/GoodWidget` for the source of truth. Spec hand-off to a PR uses the GitHub API as the verified bot, not raw `git push`. |
+| GitHub | Read `GoodDollar/GoodWidget` for the source of truth. Spec hand-off to a PR is published through the GitHub API as the App (no custom author, committer or signature), not raw `git push`. |
 | Local runtime | Node >= 22.18 (the translator imports `presets.ts` directly). No Python. Optional: Storybook plus headless Chromium or Playwright to capture the rendered truth. |
 
 ## Working from a spec

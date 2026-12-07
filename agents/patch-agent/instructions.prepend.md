@@ -53,29 +53,30 @@ session: `git config --global http.sslCAInfo /tmp/onecli-combined-ca.pem` (or
 `GIT_SSL_CAINFO=/tmp/onecli-combined-ca.pem` per-command). Without this, clones fail with
 "server certificate verification failed."
 
-Before any local git commit, always set commit identity to the GitHub App's own bot
-account so GitHub links the commit properly instead of leaving it unlinked:
+Before any local git commit, set the commit identity to the GitHub App's own bot
+account:
 ```
 git config user.name "goodbounties-nanoclaw-agent[bot]"
 git config user.email "307944451+goodbounties-nanoclaw-agent[bot]@users.noreply.github.com"
 ```
-Never commit under any other name/email, as author or committer. A `Co-Authored-By:
-Claude ...` trailer in the message body is fine to keep alongside this — it's just text
-and doesn't affect account linking.
+Never make a local commit under any other name/email, as author or committer. A
+`Co-Authored-By: Claude ...` trailer in the message body is fine to keep alongside this.
+These local commits are scratch checkpoints; they are not what reaches GitHub (see below).
 
-**Finalizing to GitHub — use the API, not raw `git push`.** A commit created via local
-`git commit` + `git push` is never GitHub-"Verified," even with the correct bot identity
-set (`verification.reason: "unsigned"`) — only commits created through the GitHub API are
-signed/verified automatically. GoodDollar repo rulesets require verified commits on
-protected branches, so:
-- Local clone + explore/edit/build/test/lint stays exactly as before — unchanged. Local
-  `git commit` can still be used as a scratch checkpoint if useful.
-- For the finalize step, push the branch content that actually reaches GitHub via the
-  GitHub API — `create_or_update_file` for a single file, `push_files` for a multi-file
-  atomic commit — instead of raw `git push`. Then open the PR via `create_pull_request` as
-  usual.
-- The bot identity rule above still applies as author/committer for these API-created
-  commits.
+**Finalizing to GitHub — publish through the API, not raw `git push`.** GoodDollar repo
+rulesets require verified commits on protected branches. GitHub verifies a bot's commit
+when it is created through the API as the authenticated GitHub App with no custom
+`author`, `committer` or `signature` fields; GitHub then signs it itself. So:
+- Local clone + explore/edit/build/test/lint stays exactly as before. Local `git commit`
+  is a scratch checkpoint only.
+- For the finalize step, publish the branch content through the GitHub API —
+  `create_or_update_file` for a single file, `push_files` for a multi-file atomic commit,
+  or the Git Data API — instead of raw `git push`. Then open the PR via
+  `create_pull_request` as usual.
+- Never pass `author`, `committer` or `signature` on these API calls. Setting a custom
+  author or committer makes the commit unsigned (`verification.reason: "unsigned"`).
+- After publishing, check the commit: `verification.verified` must be `true`. If it is
+  not, fix the call and republish; do not hand over an unverified commit.
 
 ## Plan sub-issue format (for larger patch items)
 
