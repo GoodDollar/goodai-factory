@@ -1,0 +1,82 @@
+# Pilot setup
+
+Record of how the pilot is wired, how to verify it and how to disable it. It holds facts and owner decisions only, no agent rules. This revision covers the Bounty Lead agent (observed 2026-12-07 from inside its container, with `ncl` read commands). BountyManager's cutover is in `agents/bounty-manager/README.md` and is not changed here.
+
+## Installed environment
+
+| Item | Value | Source |
+|---|---|---|
+| NanoClaw version | Not exposed to the agent. Host admin to fill in. | no `ncl` version command |
+| Agent runner | `nanoclaw-agent-runner` 1.0.0, Claude Agent SDK 0.3.280, Bun | `/app/package.json` in the container |
+| Slack adapter | Channel type `slack`, instance `slack`. Package and version not visible from the container; host admin to fill in. | `ncl messaging-groups get` |
+| Thread support | Honored: wiring `threads=1`, sessions keyed `slack:<channel>:<thread_ts>` | `ncl wirings list`, `ncl sessions list` |
+| Runner concurrency limit | Not visible to the agent (host setting). Host admin to fill in. | none |
+
+## Bounty Lead bindings
+
+Agent group `ag-1784707174734-ucaju3` (name `BountyAdmin`, folder `dm-with-laurence`).
+
+| Setting | Value |
+|---|---|
+| Wiring | `mga-1784876595235-quetir` |
+| Channel | #goodbounties-lead, `slack:C0BK4FA9KLL` (`mg-1784876579046-wlvzh4`) |
+| Engage mode | `mention-sticky` |
+| Sender scope | `known` (only users with a role or membership) |
+| Ignored messages | `accumulate` (stored as context, do not start work) |
+| Session mode | `per-thread` (threads on) |
+| Priority | 0 |
+| Unknown sender policy | `request_approval` |
+
+Behavior: the first qualifying message in a new thread (a mention by a known sender) starts a Lead session; later messages in that thread resume it. A new session does not start work or allocate a coder. Sessions for different threads are separate containers, so workstreams can progress at the same time within the host's queue limit. Concurrent load was not exercised in this handoff.
+
+Other Slack messaging groups, not changed: #goodbounties-manager (BountyManager), #gd-patch (GdPatchAgent), #goodbounties-agent (`slack:C0BK0DK9CSD`, exists, no agent wired), DMs. Approved intake channels other than #goodbounties-lead are not on record (see owner decisions).
+
+## Routing changes made
+
+None. Per-thread routing was already in place (set 2026-08-21), so it was left alone.
+
+How to disable Lead sessions (each needs host approval):
+- Stop new Lead sessions in the channel: `ncl wirings update mga-1784876595235-quetir --engage-mode pattern --engage-pattern '(?!)'` (a pattern that never matches), then re-check with `ncl wirings list`; `wirings` updates have ignored flags before.
+- Remove the route: `ncl wirings delete mga-1784876595235-quetir`.
+- Undo per-thread sessions (not recommended: one session then handles every concurrent thread): `ncl wirings update mga-1784876595235-quetir --session-mode shared`.
+
+## Delegation routes
+
+| Route | State | Note |
+|---|---|---|
+| Human > Lead (#goodbounties-lead) | Live | see bindings |
+| Lead > BountyCoder | Live | destination `bountycoder` (`ag-1784889182643-5xejr1`); BountyCoder replies through its `parent` destination. It has no channel wiring of its own. |
+| Lead > BountyManager | Live, information requests only | destination `bountymanager`. BountyManager's own limits apply; it does not direct downstream agents. |
+| Lead > Designer | Not available | no agent group exists |
+| Lead > Reviewer / agent QA | Not available | no agent group exists |
+| Lead > GoodDocs | Not available | no agent group exists |
+| GdPatchAgent | Not a delegation route | wired to its own channel, #gd-patch |
+
+Gaps found:
+1. One BountyCoder session per workstream is not guaranteed by the route. `send_message` takes only a destination and text. `ncl sessions list` shows BountyCoder sessions keyed to Slack threads, but two recent Lead threads (2026-12-02 and 2026-12-03) have no BountyCoder session of their own, and BountyCoder's 2026-12-03 activity appears in a session created for an August thread. This is inferred from session listings, not confirmed. Host admin to confirm how agent-to-agent messages select the target session, and whether a per-thread session can be addressed.
+2. Per-workstream checkouts are a directory convention (`bounties/<lead>/<task>/repo/`), not enforced. BountyCoder's container config shows no per-workstream mounts and CLI scope `group`. Thread sessions alone do not isolate a shared checkout or restrict tool access.
+3. Design, Reviewer/QA and GoodDocs routes cannot be wired until their owners create and configure those agent groups. When one is created: the owner scopes its OneCLI credentials selectively, and a destination is added with `ncl destinations add`.
+
+## Owner decisions (mismatches, not settled here)
+
+1. `WORKFLOW.md` says the downstream contributor `[GoodBounty]` step is removed. The Lead's current workflow reference and rule ("every AI-executed task needs a human contributor to finish") still assume it. Which governs, and what replaces it?
+2. Intake, planning and delegation owners are marked "(confirm)" in `WORKFLOW.md`. Confirm the Lead as owner.
+3. Who triggers independent review/QA, and how fixes return to the same Coder on the exact PR revision, until a Reviewer role exists.
+4. Who performs human second-opinion QA, and what triggers it.
+5. GoodDocs takeover trigger.
+6. Whether the agent group is renamed from BountyAdmin to Bounty Lead, and where Laurence's other admin duties for this agent live.
+7. Which Slack channels are approved intake channels beyond #goodbounties-lead.
+8. BountyManager cutover: not confirmed with its owner. No Lead route depends on it, and none was changed.
+9. Whether BountyCoder's per-workstream session and checkout isolation must be technically enforced (gaps 1 and 2).
+10. Reconciling the Lead's responsibilities with BountyManager's `leading-rules.md` (e.g. Bounty Lead checks) is deferred to the reviewed follow-up.
+
+## Host admin asks
+
+- Fill in the NanoClaw version, Slack adapter package and version, and the runner concurrency limit above.
+- Confirm how agent-to-agent messages choose the target session (gap 1).
+
+## Verify after the Lead instructions merge
+
+1. Sync merged `main` `agents/bounty-lead/instructions.prepend.md` to `/workspace/agent/instructions.prepend.md` (identical copy).
+2. Request the normal restart of the Lead's own group: `ncl groups restart` (admin approval).
+3. In a new thread, check that the generated `/workspace/agent/CLAUDE.md` contains the headings `Bounty Lead agent`, `Routing and handoffs` and `BountyCoder job protocol`.
