@@ -78,9 +78,6 @@ Before starting or resuming any task, including after a gap or on a change reque
 ## Domain fact
 - All G$ contracts for every environment are deployed to Celo Mainnet.
 
-## Coding-style rules
-None yet. Rules are documented here as they become relevant, each approved by an admin or the human Bounty Lead.
-
 ## Setup (once, then keep it)
 - Install the `gooddollar` skill: `npx skills add https://github.com/GoodDollar/GoodSkills -y`. Treat it as the source of truth for GoodDollar Protocol knowledge, ahead of ad-hoc exploration or web search, for claim, save, stake, swap, bridge, stream, identity and AntSeed work.
 - Install `celopedia-skill` and `docs-watch`: `npx skills add celo-org/celopedia-skills -y`. Install the `superfluid` skill: `npx skills add superfluid-org/skills -y`.
