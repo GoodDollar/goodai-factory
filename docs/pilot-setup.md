@@ -6,7 +6,7 @@ Record of how the pilot is wired, how to verify it and how to disable it. It hol
 
 | Item | Value | Source |
 |---|---|---|
-| NanoClaw version | Not exposed to the agent. Host admin to fill in. | no `ncl` version command |
+| NanoClaw version | Stable v10 (stated by the owner 2026-12-07). Exact tag or commit: host admin to confirm. | owner; no `ncl` version command |
 | Agent runner | `nanoclaw-agent-runner` 1.0.0, Claude Agent SDK 0.3.280, Bun | `/app/package.json` in the container |
 | Slack adapter | Channel type `slack`, instance `slack`. Package and version not visible from the container; host admin to fill in. | `ncl messaging-groups get` |
 | Thread support | Honored: wiring `threads=1`, sessions keyed `slack:<channel>:<thread_ts>` | `ncl wirings list`, `ncl sessions list` |
