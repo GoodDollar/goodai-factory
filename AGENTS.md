@@ -1,18 +1,31 @@
 # AGENTS.md
 
-Proposed structure for the GoodAI factory repo. Most folders below have no content yet; this file describes the target layout.
+Proposed structure for the GoodAI factory repo. Only `agents/bounty-manager/` and `docs/pilot-setup.md` have content today; other folders are placeholders.
 
-## Layout
-
-- `AGENTS.md`: this file, the map of the repo.
-- `WORKFLOW.md`: how work moves between agents and admins. Not yet written.
-- `docs/`: setup guides. `docs/pilot-setup.md` is a placeholder.
-- `agents/bounty-manager/`: BountyManager (GoodBounties lifecycle manager).
-  - `instructions.prepend.md`: standing rules, the single source of truth.
-  - `scripts/board/`: read-only board scripts (refresh, activity, link), run in that order. Runtime paths come from `BOUNTY_STATE_DIR` and `BOUNTY_DECISION_LOG`.
-  - `references/`: current source references (Notion page IDs, lifecycle image).
-- `agents/patch-agent/`: Patch role. Not yet present; source not located.
-- `goodbounties/`: legacy folder. `rules/` and `README.md` stay until the admin decides whether to retire them.
+```
+├── AGENTS.md                 # Start here; route agents to their role instructions
+├── WORKFLOW.md               # One guide to owners, handoffs, and approval gates
+├── agents/
+│   ├── bounty-lead/          # Bounty Lead Manager: feature building orchestration
+│   ├── bounty-manager/       # GoodBounties Manager: triage, reviewers, follow-ups
+│   │   ├── instructions.prepend.md
+│   │   ├── scripts/board/
+│   │   └── references/
+│   ├── patch-agent/          # Existing Patch role and its references
+│   ├── bounty-coder/         # Plan, build, draft PR, and fixes
+│   ├── designer/             # Penpot design reference and states
+│   ├── reviewer/             # Agent review and QA
+│   └── gooddocs/             # Read-only documentation proposals
+├── docs/
+│   ├── pilot-setup.md        # Configure, verify, and disable the pilot (blank placeholder)
+│   └── gooddocs/             # Proposed home for docs content; no sync cutover
+├── workflows/                # Routing and handoffs
+├── schemas/                  # Handoff and event formats
+├── evals/                    # Acceptance scenarios and fixtures
+├── skills/                   # Reusable instructions
+├── improvements/             # Proposed workflow and instruction changes
+└── scripts/                  # Setup and verification tools
+```
 
 ## Not committed
 
