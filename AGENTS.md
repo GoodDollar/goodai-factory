@@ -12,6 +12,7 @@ Start here. This file routes you to the instructions for your role. It holds no 
 
 Each agent takes its instructions only from its own folder. Do not use another agent's files as your instructions, and do not add role rules to this file or to `WORKFLOW.md`.
 
+- Bounty Lead: `agents/bounty-lead/instructions.prepend.md` (role, limits, standing rules). Routing and setup record: `docs/pilot-setup.md`.
 - BountyManager: `agents/bounty-manager/instructions.prepend.md` (role, limits, standing rules). Assignment, board and review rules: `agents/bounty-manager/leading-rules.md`. Cutover and source map: `agents/bounty-manager/README.md`.
 - Other agents: their folder's `instructions.prepend.md` or `README.md`. Where a folder has neither yet, the role is planned and has no instructions.
 
@@ -25,7 +26,8 @@ Each agent takes its instructions only from its own folder. Do not use another a
 ├── AGENTS.md                 # This file
 ├── WORKFLOW.md               # Owners, handoffs and approval gates (shared)
 ├── agents/
-│   ├── bounty-lead/          # Bounty Lead: feature building orchestration (planned)
+│   ├── bounty-lead/          # Bounty Lead: feature building orchestration
+│   │   └── instructions.prepend.md   # Role, limits and standing rules
 │   ├── bounty-manager/       # BountyManager: triage, screening, follow-ups
 │   │   ├── instructions.prepend.md   # Role, limits and standing rules
 │   │   ├── leading-rules.md          # Assignment, tiers, board, review and QA rules
@@ -38,7 +40,7 @@ Each agent takes its instructions only from its own folder. Do not use another a
 │   ├── reviewer/             # Agent review and QA (planned)
 │   └── gooddocs/             # Read-only documentation proposals (planned)
 ├── docs/
-│   ├── pilot-setup.md        # Configure, verify and disable the pilot (planned; not yet written)
+│   ├── pilot-setup.md        # Routing record, owner decisions, verify and disable steps (Bounty Lead section written)
 │   └── gooddocs/             # Proposed home for docs content; no sync cutover (planned)
 ├── workflows/                # Routing and handoffs (planned)
 ├── schemas/                  # Handoff and event formats (planned)
