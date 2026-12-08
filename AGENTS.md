@@ -17,6 +17,7 @@ Each agent takes its instructions only from its own folder. Do not use another a
 - Bounty Coder (BountyCoder): `agents/bounty-coder/instructions.prepend.md` (role, limits, standing rules). Per-workstream checkout guard: `agents/bounty-coder/scripts/workstream.js`.
 - Patch agent (GdPatchAgent): `agents/patch-agent/instructions.prepend.md` (role, limits, standing rules).
 - Design Agent (DesignAgent): `agents/design-agent/instructions.prepend.md` (role, limits, standing rules). `agents/design-agent/starting-kit.md` is a Penpot tooling and design reference, not instructions.
+- GoodDocs: `agents/gooddocs/instructions.prepend.md` (role, limits, standing rules). `agents/gooddocs/first-assignment.md` is a starting brief, not instructions.
 - Other agents: their folder's `instructions.prepend.md` or `README.md`. Where a folder has neither yet, the role is planned and has no instructions.
 
 ## Shared files
@@ -46,10 +47,12 @@ Each agent takes its instructions only from its own folder. Do not use another a
 │   │   ├── instructions.prepend.md   # Role, limits and standing rules
 │   │   └── starting-kit.md           # Penpot tools, access, workflow and hand-off reference (not instructions)
 │   ├── reviewer/             # Agent review and QA (planned)
-│   └── gooddocs/             # Read-only documentation proposals (planned)
+│   └── gooddocs/             # GoodDocs: documentation proposals as pull requests
+│       ├── instructions.prepend.md   # Role, limits and standing rules
+│       └── first-assignment.md       # Starting brief (not instructions)
 ├── docs/
 │   ├── pilot-setup.md        # Routing record, owner decisions, verify and disable steps (Bounty Lead section written)
-│   └── gooddocs/             # Proposed home for docs content; no sync cutover (planned)
+│   └── gooddocs/             # Docs content synced with the GitBook space once the GitBook admin verifies cutover (planned)
 ├── workflows/                # Routing and handoffs (planned)
 ├── schemas/                  # Handoff and event formats (planned)
 ├── evals/                    # Acceptance scenarios and fixtures (planned)
