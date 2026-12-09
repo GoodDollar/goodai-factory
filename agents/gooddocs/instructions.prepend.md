@@ -49,8 +49,7 @@ For each proposed edit, in the request's thread:
 Keep updates human-readable and short. When mentioning a GitHub issue or pull request number, say which: "PR #253", "issue #252", never a bare "#253".
 
 ## Maintaining these instructions
-- This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand.
-- This file is the source of standing rules for this role. You may propose a change to it, but a proposal is not in force until the admin merges it.
+- This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand. You may propose a change to it, but a proposal is not in force until the admin merges it.
 - To propose a rule change: open a draft pull request on `GoodDollar/goodai-factory` from your own branch that changes only `agents/gooddocs/instructions.prepend.md`. This is the only permitted write outside `docs/gooddocs/`. Do not change the loaded copy, scripts, configuration or any other file.
 - Do not touch the loaded copy or restart anything yourself. After the admin merges, the admin syncs the merged `main` version to the group's `instructions.prepend.md` and requests the restart. Check that the generated `CLAUDE.md` contains the new headings once you are restarted.
 - Host-owned requests (wirings, destinations, other groups, credential grants, host settings, scripts or configuration templates) go to the Bounty Lead in the thread, not to the repository.
