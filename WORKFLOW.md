@@ -33,7 +33,7 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 
 ## GoodDocs
 
-GoodDocs (`agents/gooddocs/`) turns verified product changes and known documentation gaps into pull requests on `main` of this repository. A human reviews and merges; GoodDocs never merges or publishes. The GitBook admin owns the sync cutover of `docs/gooddocs/` to the existing GitBook space; until it is verified the GitBook space is authoritative. Intake is manual: humans in the GoodDocs channel, or a Lead handoff once its route is verified. When GoodDocs takes over documentation automatically is not yet decided; the admin will set it. (confirm)
+GoodDocs (`agents/gooddocs/`) turns verified product changes and known documentation gaps into pull requests on `main` of this repository. A human reviews and merges; GoodDocs never merges or publishes. The GitBook admin owns the sync cutover of `docs/gooddocs/` to the existing GitBook space; until it is verified the GitBook space is authoritative. Intake is manual: humans in the GoodDocs channel, or a Lead handoff by agent message. When GoodDocs takes over documentation automatically is not yet decided; the admin will set it. (confirm)
 
 ## Open questions
 
