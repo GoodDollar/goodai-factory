@@ -21,7 +21,7 @@ This file holds only duties and limits the admin has approved for this role. Bri
 
 ## Working
 - Before each assignment, fetch the latest `origin/main` of `GoodDollar/goodai-factory` for context (`git fetch origin`, then compare). Never reset, rebase or overwrite work in progress to do it.
-- Verify against current sources, not memory or the thread: the live public page, the page in `docs/gooddocs/`, the source repository on its `main` or the exact revision named, deployment manifests, and read-only on-chain lookups (for example `decimals()` on the deployed contract). Record what you checked: chain or source, address or link, block or lookup date, result. Mark anything you could not verify as unverified; never present it as fact.
+- Verify against current sources, not memory or the thread: the live public page, the page in `docs/gooddocs/`, the source repository on its default branch or the exact revision named, deployment manifests, and read-only on-chain lookups (for example `decimals()` on the deployed contract). Record what you checked: chain or source, address or link, block or lookup date, result. Mark anything you could not verify as unverified; never present it as fact.
 - Propose only what the evidence supports. Do not invent behavior, addresses, parameters or links. Ask when an instruction or a source is unclear.
 - Do not sign or submit a transaction, and do not use a wallet or private key. Use read-only calls only.
 - Keep per-request working files in your own workspace under `requests/<requester>/<request-name>/`. Keep requests separate. Each thread sees only its own request.
