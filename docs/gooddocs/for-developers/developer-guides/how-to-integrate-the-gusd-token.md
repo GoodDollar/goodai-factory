@@ -44,16 +44,25 @@ In a marketplace dApp, a user can pay 10 G$ and specify an item ID, completing a
 Example: Viem/Wagmi (React)
 
 ```tsx
-import { useContractWrite, usePrepareContractWrite } from 'wagmi';
-import { parseUnits, encodeAbiParameters } from 'viem';
+import { useContractRead, useContractWrite, usePrepareContractWrite } from 'wagmi';
+import { parseAbi, parseUnits, encodeAbiParameters } from 'viem';
 
-const G$Address = '0x...'; // G$ token contract
+const G$Address = '0x...'; // G$ token contract on the connected chain
 const marketplaceAddress = '0x...';
-const amount = parseUnits('10', 18); // 10 G$
+
+// Read the decimals from the token on the connected chain (18 on Celo, 2 on Fuse and Ethereum)
+const { data: decimals } = useContractRead({
+  address: G$Address,
+  abi: parseAbi(['function decimals() view returns (uint8)']),
+  functionName: 'decimals',
+});
+
+const amount = decimals !== undefined ? parseUnits('10', decimals) : undefined; // 10 G$
 const itemId = 1;
 const data = encodeAbiParameters([{ type: 'uint256' }], [itemId]);
 
 const { config } = usePrepareContractWrite({
+  enabled: amount !== undefined,
   address: G$Address,
   abi: [{
     name: 'transferAndCall',
@@ -87,7 +96,10 @@ const signer = await provider.getSigner();
 
 const G$Contract = new ethers.Contract(G$Address, abi, signer);
 const marketplaceAddress = '0x...';
-const amount = ethers.parseUnits('10', 18);
+
+// Read the decimals from the token on the connected chain (18 on Celo, 2 on Fuse and Ethereum)
+const decimals = await G$Contract.decimals(); // the ABI must include decimals()
+const amount = ethers.parseUnits('10', decimals); // 10 G$
 const itemId = 1;
 const data = ethers.AbiCoder.defaultAbiCoder().encode(['uint256'], [itemId]);
 
@@ -205,9 +217,17 @@ Use this method when the receiving contract **does not** implement `onTokenTrans
 **Step 1: Approve G$ spending**
 
 ```tsx
-const amountToApprove = parseUnits('10', 18);
+// Read the decimals from the token on the connected chain (18 on Celo, 2 on Fuse and Ethereum)
+const { data: decimals } = useContractRead({
+  address: G$Address,
+  abi: parseAbi(['function decimals() view returns (uint8)']),
+  functionName: 'decimals',
+});
+
+const amountToApprove = decimals !== undefined ? parseUnits('10', decimals) : undefined; // 10 G$
 
 const { config: approveConfig } = usePrepareContractWrite({
+  enabled: amountToApprove !== undefined,
   address: G$Address,
   abi: [{
     name: 'approve',
@@ -262,7 +282,9 @@ const signer = await provider.getSigner();
 const G$Contract = new ethers.Contract(G$Address, abi, signer);
 const marketplaceContract = new ethers.Contract(marketplaceAddress, marketplaceAbi, signer);
 
-const amountToApprove = ethers.parseUnits('10', 18);
+// Read the decimals from the token on the connected chain (18 on Celo, 2 on Fuse and Ethereum)
+const decimals = await G$Contract.decimals(); // the ABI must include decimals()
+const amountToApprove = ethers.parseUnits('10', decimals); // 10 G$
 const itemId = 1;
 
 await G$Contract.approve(marketplaceAddress, amountToApprove);
@@ -279,7 +301,7 @@ G$ transfers may include a **protocol fee** via the `_processFees` function. Thi
 
 #### Token Decimals
 
-G$ uses **18 decimals** on Celo, and **2 decimals** on Fuse and Ethereum . Use utilities like `parseUnits` or `formatUnits` for correct calculations.
+G$ uses **18 decimals** on Celo and XDC, and **2 decimals** on Fuse and Ethereum. Do not hardcode the number of decimals: read `decimals()` from the G$ contract on the chain you are connected to, and pass it to `parseUnits` or `formatUnits`. For example, 10 G$ is `10000000000000000000` base units on Celo (18 decimals) and `1000` on Fuse (2 decimals).
 
 #### Balance Checks
 
