@@ -7,7 +7,7 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 - Feature intake, planning and delegation: Bounty Lead (`agents/bounty-lead/`).
 - Plan drafting and building: Bounty Coder (`agents/bounty-coder/`), which drafts the execution plan, turns the approved plan into a BountyCoder draft PR and applies fixes.
 - Design: Design Agent (`agents/design-agent/`), which produces and revises the Penpot design for human sign-off.
-- Pre-PR hands-on QA: a QA job that the Bounty Lead dispatches to the approved QA runner (for now the Bounty Coder group, in a separate checkout; see `docs/pilot-setup.md`). Procedure: `agents/bounty-coder/qa-runbook.md`.
+- Pre-PR hands-on QA: BountyQA (`agents/bounty-qa/`), an agent group with its own checkout that the Bounty Lead dispatches QA jobs to. Procedure: `agents/bounty-qa/qa-runbook.md`.
 - Pull request review: Sourcery/Copilot, then humans. A separate Reviewer agent is not part of the pilot.
 - Status, triage and follow-ups: BountyManager (`agents/bounty-manager/`). Its role and limits are in its own instructions.
 - Accountable person for a feature: its GitHub assignee.
@@ -40,5 +40,5 @@ GoodDocs (`agents/gooddocs/`) turns verified product changes and known documenta
 
 ## Open questions
 
-- Whether pre-PR QA moves from the interim Bounty Coder QA job to a dedicated QA agent, and any separate Reviewer agent. (admin)
+- A separate Reviewer agent. (admin)
 - The GoodDocs takeover trigger. (admin)

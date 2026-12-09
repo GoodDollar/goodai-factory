@@ -1,10 +1,10 @@
 # Pre-PR QA runbook
 
-Procedure for a QA job (see "QA jobs" in `instructions.prepend.md`) and the runner it needs. Use the Playwright, Chromium and Anvil versions the runner image provides, and record what you used.
+Procedure for a QA job (see `instructions.prepend.md`) and the runner it needs. Use the Playwright, Chromium and Anvil versions the runner image provides, and record what you used.
 
 ## What a QA job tests
 
-- The exact commit named in the job, checked out separately (`git fetch`, then `git worktree add` or a fresh clone at that SHA in `<workstream>/qa/<sha>/`). Never the latest branch head.
+- The exact commit named in the job, checked out separately (`git fetch`, then `git worktree add` or a fresh clone at that SHA in `/workspace/agent/qa/<lead-name>/<task-name>/<sha>/`). Never the latest branch head.
 - The acceptance checks from the request, by running the changed flow in the running app. Storybook or mocks are for isolated UI states only.
 - Blocked, with what is missing, if the SHA or test setup is unavailable.
 

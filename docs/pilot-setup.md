@@ -52,6 +52,15 @@ Status: wired, not ready. Role instructions (`agents/gooddocs/instructions.prepe
 | GitBook sync | Owned by the GitBook admin (access check, snapshot, seed of `docs/gooddocs/`, initial GitHub to GitBook import). Not started. The GitBook space stays authoritative until verified |
 | Intake and thread replies | GoodDocs replies in its channel at the root, not in a thread: its `send_message` has no thread parameter. Human intake by keyword is untested with members |
 
+## BountyQA bindings
+
+Status: group created, not ready. Role instructions (`agents/bounty-qa/instructions.prepend.md`) load only after merge, sync and restart.
+
+| Item | State |
+|---|---|
+| Agent group | `BountyQA` (folder `bountyqa`), model `claude-sonnet-5-5`. Destination `parent` (the Lead); the Lead has `bountyqa`. No channel, no wiring: work arrives only by Lead agent message |
+| Credentials | GitHub App identity like BountyCoder, read access only; not yet granted or verified |
+
 ## Disable
 
 Each needs host approval.
@@ -69,7 +78,7 @@ Each needs host approval.
 | Lead > BountyManager | Live, information requests only. Destination `bountymanager` |
 | Lead > Design | **Not live.** Agent group `DesignAgent` and the #goodbounties-design channel are being set up (see Design Agent bindings). The Lead delegates by starting a thread in #goodbounties-design that names DesignAgent; the route counts as verified only when this file says so |
 | Lead > GoodDocs | **Live.** Destination `gooddocsagent` (`ag-1251d1f3-59b2-4a43-bd84-161cf05ca6ba`); GoodDocs replies through `parent`. The Lead delegates by agent message, because Slack posts by the bot do not wake GoodDocs. Thread-aware replies need host support like the BountyCoder per-thread patch |
-| Lead > QA (pre-PR) | **Configured, not verified.** Interim QA runner: the BountyCoder group (`bountycoder`), same thread session, QA job with its own job ID in a separate checkout `<workstream>/qa/<sha>/`; not an independent agent. Coder request > Lead > QA job > Lead > same Coder job. The Coder routing patch is not assumed to route QA replies; they return only through the Lead thread. Procedure: `agents/bounty-coder/qa-runbook.md` |
+| Lead > QA (pre-PR) | **Configured, not verified.** Destination `bountyqa` (BountyQA group, own checkout per job). Coder request > Lead > BountyQA > Lead > same Coder job. The Coder routing patch is not assumed to route BountyQA replies or sessions; they must return to the originating Lead thread and nowhere else |
 | Lead > Reviewer | Missing: no agent group exists; PR review is Sourcery/Copilot then humans |
 
 ## Open
@@ -77,7 +86,7 @@ Each needs host approval.
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
 2. Untested: a real `[dispatch:new]` assignment that creates a checkout, and a follow-up that reuses it. Check on the first prepared bounties, with replies in their own threads.
 3. Coder sessions are separate per thread, but they share one filesystem. Folder separation is only guarded by `agents/bounty-coder/scripts/workstream.js`. Needed from the host owner if stronger isolation is required: per-workstream mounts.
-4. QA runner (host): the Coder image needs headless Chromium with Playwright and its Linux dependencies, Foundry `anvil`, and unprivileged job execution with the browser sandbox on, no desktop and no exposed browser-control port. The Lead container has Chromium 156 and Node 22 only; no Playwright or Anvil. The Coder image is not visible from here. Verification (pre-PR request reaches QA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork) is pending the first prepared bounty.
-5. A dedicated QA or Reviewer agent, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
+4. QA runner (host): BountyQA installs `playwright-core` and `anvil` itself, unprivileged (`agents/bounty-qa/scripts/setup-qa-tools.sh`, tested in the Lead container: playwright-core 1.65.2, anvil 1.10.1, system Chromium 156). The browser sandbox does not start in an agent container (`unshare` is blocked by the seccomp profile), so sandboxed headless Chromium needs a host change for the BountyQA container, for example a seccomp profile that allows user namespaces as in Playwright's Docker guidance. Until then BountyQA returns Blocked rather than use `--no-sandbox`. Also open: BountyQA's read-only GitHub credential scoping (OneCLI), and verification (pre-PR request reaches BountyQA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork) on the first prepared bounty.
+5. A separate Reviewer agent, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.
