@@ -75,31 +75,31 @@ GoodDollar is the ERC20 and also a streamable pure [Supertoken](https://superflu
 * Mainnet: not deployed
 * Fuse: not deployed
 * Celo: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
-* XDC: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
+* XDC: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://xdcscan.com/address/0x94a3240f484a04f5e3d524f528d02694c109463b)
 * Source: [Reserve.sol](https://github.com/GoodDollar/mento-core/blob/develop/contracts/swap/Reserve.sol)
 
 #### [MentoExpansionController](mentoexpansioncontroller.md)
 
 * Mainnet: not deployed
 * Fuse: not deployed
-* Celo: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
-* XDC: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
+* Celo: [0x5557E9dEF86ad6564462741a7A3f3679C1223f5d](https://celoscan.io/address/0x5557E9dEF86ad6564462741a7A3f3679C1223f5d)
+* XDC: [0x5557E9dEF86ad6564462741a7A3f3679C1223f5d](https://xdcscan.com/address/0x5557e9def86ad6564462741a7a3f3679c1223f5d)
 * Source: [GoodDollarExpansionController.sol](https://github.com/GoodDollar/mento-core/blob/develop/contracts/goodDollar/GoodDollarExpansionController.sol)
 
 #### [MentoExchangeProvider](mentoexchangeprovider.md)
 
 * Mainnet: not deployed
 * Fuse: not deployed
-* Celo: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
-* XDC: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
+* Celo: [0x2fFBB49055d487DdBBb0C052Cd7c2a02A7971e41](https://celoscan.io/address/0x2fFBB49055d487DdBBb0C052Cd7c2a02A7971e41)
+* XDC: [0x2fFBB49055d487DdBBb0C052Cd7c2a02A7971e41](https://xdcscan.com/address/0x2ffbb49055d487ddbbb0c052cd7c2a02a7971e41)
 * Source: [GoodDollarExchangeProvider.sol](https://github.com/GoodDollar/mento-core/blob/develop/contracts/goodDollar/GoodDollarExchangeProvider.sol)
 
 #### [MentoBroker](mentobroker.md)
 
 * Mainnet: not deployed
 * Fuse: not deployed
-* Celo: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
-* XDC: [0x94A3240f484A04F5e3d524f528d02694c109463b](https://celoscan.io/address/0x94A3240f484A04F5e3d524f528d02694c109463b)
+* Celo: [0x88de45906D4F5a57315c133620cfa484cB297541](https://celoscan.io/address/0x88de45906D4F5a57315c133620cfa484cB297541)
+* XDC: [0x88de45906D4F5a57315c133620cfa484cB297541](https://xdcscan.com/address/0x88de45906d4f5a57315c133620cfa484cb297541)
 * Source: [Broker.sol](https://github.com/GoodDollar/mento-core/blob/develop/contracts/swap/Broker.sol)
 
 ### Bridge Contracts
