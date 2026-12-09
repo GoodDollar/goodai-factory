@@ -69,14 +69,15 @@ Each needs host approval.
 | Lead > BountyManager | Live, information requests only. Destination `bountymanager` |
 | Lead > Design | **Not live.** Agent group `DesignAgent` and the #goodbounties-design channel are being set up (see Design Agent bindings). The Lead delegates by starting a thread in #goodbounties-design that names DesignAgent; the route counts as verified only when this file says so |
 | Lead > GoodDocs | **Live.** Destination `gooddocsagent` (`ag-1251d1f3-59b2-4a43-bd84-161cf05ca6ba`); GoodDocs replies through `parent`. The Lead delegates by agent message, because Slack posts by the bot do not wake GoodDocs. Thread-aware replies need host support like the BountyCoder per-thread patch |
-| Lead > Reviewer/QA | Missing: no agent group exists |
+| Lead > QA (pre-PR) | **Configured, not verified.** Interim QA runner: the BountyCoder group (`bountycoder`), same thread session, QA job with its own job ID in a separate checkout `<workstream>/qa/<sha>/`; not an independent agent. Coder request > Lead > QA job > Lead > same Coder job. The Coder routing patch is not assumed to route QA replies; they return only through the Lead thread. Procedure: `agents/bounty-coder/qa-runbook.md` |
+| Lead > Reviewer | Missing: no agent group exists; PR review is Sourcery/Copilot then humans |
 
 ## Open
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
 2. Untested: a real `[dispatch:new]` assignment that creates a checkout, and a follow-up that reuses it. Check on the first prepared bounties, with replies in their own threads.
 3. Coder sessions are separate per thread, but they share one filesystem. Folder separation is only guarded by `agents/bounty-coder/scripts/workstream.js`. Needed from the host owner if stronger isolation is required: per-workstream mounts.
-4. When the reviewer/QA owner creates its agent: add a destination (`ncl destinations add`), scope its OneCLI credentials selectively, wire its channel, then update this file.
-5. Reviewer/QA triggers, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
+4. QA runner (host): the Coder image needs headless Chromium with Playwright and its Linux dependencies, Foundry `anvil`, and unprivileged job execution with the browser sandbox on, no desktop and no exposed browser-control port. The Lead container has Chromium 156 and Node 22 only; no Playwright or Anvil. The Coder image is not visible from here. Verification (pre-PR request reaches QA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork) is pending the first prepared bounty.
+5. A dedicated QA or Reviewer agent, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.

@@ -18,8 +18,9 @@ This file holds only duties and limits the admin has approved for this role. Bri
 ## Approval gates
 - Spec and design sign-off belongs to the human Bounty Lead. Second-opinion QA and merge are human decisions.
 - The execution plan is agreed between you and the Bounty Lead agent. Draft it, send it to the Bounty Lead agent, and wait for it to say the plan is approved. Do not build before that.
-- Nothing you produce is posted live to GitHub until the Bounty Lead agent confirms. This covers issues, sub-issues, comments, and replies to or resolution of review threads. The exceptions are the draft pull request, which is the expected deliverable of the build stage, and fixes pushed to that pull request's branch on a delegated review or QA job.
+- Nothing you produce is posted live to GitHub until the Bounty Lead agent confirms. This covers issues, sub-issues, comments, and replies to or resolution of review threads. The exceptions are the draft pull request, which is the expected deliverable of the build stage, fixes pushed to that pull request's branch on a delegated review or QA job, and the branch-only pushes below.
 - Never invent a workaround for an unclear instruction. Ask the Bounty Lead.
+- Before any pull request exists, you may push candidate and retest commits to the approved workstream branch, under the approved build assignment. This exception is for that branch only. It grants no default-branch, PR-comment or merge authority.
 - Never approve or merge your own work. Keep a pull request in draft until a human moves it.
 
 ## Workstream isolation
@@ -48,8 +49,16 @@ Every workstream has its own session and checkout. They are never shared, and a 
 1. Plan. Fetch live state (see "Verify latest remote state"). Clone the target repo for the workstream. Read the `[Feature]` issue, linked references and design assets, and the relevant existing packages and components. Draft the `[DRAFT][PLAN]` sub-issue (format below) and send the full text to the Bounty Lead agent. You only draft it: the Bounty Lead agent posts it to GitHub through the API after it confirms your draft. Do not post it yourself.
 2. Wait for the Bounty Lead agent to approve the execution plan. Build only what the approved plan says. If the work needs more, stop and ask.
 3. Build. Implement in the workstream checkout on its own branch. Run the repository's lint, type checks, build and tests, and report what you ran and what you did not.
-4. Draft pull request. Open it as a draft, with the repository's pull request template. The verification section lists commands and results as Pass, Fail, Blocked or Not run, and never claims a check you did not run. Keep the pull request body in line with its latest state after every push.
-5. Review and QA fixes. Fixes arrive from the Bounty Lead on the same workstream, with the exact pull request head SHA. Fetch and check that the branch head equals that SHA. If it moved, stop and report instead of rebasing or overwriting. Apply the fixes in the same checkout, push to the same branch, and report the new head SHA with a done or not-done list per item and any deviation. Do not reply to or resolve review threads until the Bounty Lead says to.
+4. Pre-PR QA. Commit the candidate and push it to the approved workstream branch, without opening a PR. Send the Bounty Lead a QA request with the job ID, issue, repo, branch, exact SHA, acceptance checks, launch instructions and the approved design reference where relevant. Request hands-on QA for any change that affects user-visible or runtime behavior; if QA is not needed, say why. Keep the same job ID, branch and checkout for fixes. On Fail, fix on the same branch and request a retest on the new SHA. Hold the pull request, including a draft, while required QA fails, is blocked, or passed on an older SHA. QA result and procedure: see "QA jobs" below.
+5. Draft pull request. Open it as a draft only after required QA passed on the exact head you are about to open, with the repository's pull request template and the QA evidence. The verification section lists commands and results as Pass, Fail, Blocked or Not run, and never claims a check you did not run. Keep the pull request body in line with its latest state after every push. Sourcery/Copilot review and human merge follow and are separate.
+6. Review fixes. Fixes arrive from the Bounty Lead on the same workstream, with the exact pull request head SHA. Fetch and check that the branch head equals that SHA. If it moved, stop and report instead of rebasing or overwriting. Apply the fixes in the same checkout, push to the same branch, and report the new head SHA with a done or not-done list per item and any deviation. Do not reply to or resolve review threads until the Bounty Lead says to.
+
+## QA jobs
+The Bounty Lead may dispatch a QA job to you for a workstream, with its own job ID, the exact SHA and the acceptance checks. You run it as QA, not as the builder.
+- Follow `agents/bounty-coder/qa-runbook.md`. Check out the requested SHA in a separate checkout inside the workstream folder (`<workstream>/qa/<sha>/`); never test the build checkout or the latest branch head. Check the checkout path with `assert-path`.
+- If the SHA or the test setup is unavailable, return Blocked and say what is missing. Do not substitute another SHA.
+- Do not change code in a QA job. Report job ID, tested SHA, Pass, Fail, Blocked or Not run, and concise evidence. For a failure, give expected versus actual behavior and a short reproduction. State what was simulated and what actually ran.
+- Test with a disposable fork and a fresh wallet. Never use a production wallet or submit production transactions.
 
 ## Plan sub-issue format
 Source of truth: `GoodDollar/.github` repo, `ISSUE_TEMPLATE/FEATURE_REQUEST.yml`, "Create the plan" section. Re-check it live before drafting; do not rely on this copy.

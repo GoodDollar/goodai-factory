@@ -42,6 +42,7 @@ Each agent takes its instructions only from its own folder. Do not use another a
 │   │   └── instructions.prepend.md   # Role, limits and standing rules
 │   ├── bounty-coder/         # Bounty Coder: plan, build, draft PR, and fixes
 │   │   ├── instructions.prepend.md   # Role, limits and standing rules
+│   │   ├── qa-runbook.md             # Pre-PR hands-on QA procedure and runner setup
 │   │   └── scripts/workstream.js     # Per-workstream origin and checkout guard
 │   ├── design-agent/         # Design Agent: Penpot design and revisions
 │   │   ├── instructions.prepend.md   # Role, limits and standing rules
