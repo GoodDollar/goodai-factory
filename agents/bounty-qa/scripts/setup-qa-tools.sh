@@ -1,5 +1,5 @@
 #!/bin/sh
-# Idempotent, unprivileged QA tool setup: playwright-core (driven with the system Chromium) and Foundry's anvil.
+# Idempotent, unprivileged QA tool setup: playwright-core (driven with the system Chromium), viem (test signer) and Foundry's anvil.
 # Usage: setup-qa-tools.sh [tools-dir]   (default /workspace/agent/qa-tools). Prints what is available and whether the browser sandbox works.
 set -eu
 TOOLS="${1:-/workspace/agent/qa-tools}"
@@ -8,11 +8,12 @@ CHROMIUM="${QA_CHROMIUM:-$(command -v chromium || command -v chromium-browser ||
 mkdir -p "$TOOLS/bin"
 cd "$TOOLS"
 
-if [ ! -d node_modules/playwright-core ]; then
+if [ ! -d node_modules/playwright-core ] || [ ! -d node_modules/viem ]; then
   [ -f package.json ] || npm init -y >/dev/null
-  npm install playwright-core
+  npm install playwright-core viem
 fi
 echo "playwright-core $(node -p "require('playwright-core/package.json').version")"
+echo "viem $(node -p "require('viem/package.json').version")"
 
 if [ ! -x bin/anvil ]; then
   if [ -z "$FOUNDRY_VERSION" ]; then

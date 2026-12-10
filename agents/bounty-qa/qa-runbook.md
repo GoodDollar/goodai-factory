@@ -1,6 +1,6 @@
 # Pre-PR QA runbook
 
-Procedure for a QA job (see `instructions.prepend.md`) and the runner it needs. Use the Playwright, Chromium and Anvil versions the runner image provides, and record what you used.
+Procedure for a QA job (see `instructions.prepend.md`) and the runner it needs. Record the Playwright, Chromium, Anvil and viem versions you used.
 
 ## What a QA job tests
 
@@ -11,13 +11,18 @@ Procedure for a QA job (see `instructions.prepend.md`) and the runner it needs. 
 ## Runner
 
 - Headless Chromium driven by Playwright (clicks, keyboard, assertions, screenshots, traces). No desktop on the VPS and no exposed browser-control port.
-- The image installs the matching browser and Linux dependencies at build time (for example `npx playwright install --with-deps chromium`). See Playwright's Docker guidance.
+- Tools come from `scripts/setup-qa-tools.sh`: `playwright-core` (driven with the system Chromium, not a downloaded browser), `viem` for the test signer, and Foundry `anvil`/`cast`, all under `/workspace/agent/qa-tools`.
+- The container sets `HTTP_PROXY` without `NO_PROXY`, so local calls fail. Before starting anvil, the app, curl, node or the browser, export `NO_PROXY=127.0.0.1,localhost`.
+- Run the target repo's own install and build first. A Storybook or demo needs every workspace package it depends on built (for a pnpm/turbo repo, the full build), which takes minutes.
+- Track background processes (anvil, dev server) with pid files and stop them by pid. `pgrep -f` and `pkill -f` can match and kill your own shell. There is no python3; use node for scripting.
 - Jobs run unprivileged with the browser sandbox enabled. Evidence is saved privately for visual review.
 - If a case needs an extension popup, an interactive wallet or headed visual review, use a controlled display or a human workstation for that case, and say what headless did not cover.
 
 ## Transaction flows: private fork
 
 - Use the target repo's fork harness if it has one. Otherwise: `anvil --host 127.0.0.1 --fork-url "$UPSTREAM_READ_RPC" --fork-block-number "$FORK_BLOCK" --port "$QA_RPC_PORT"`.
+- Chain flags: Celo needs `--celo`. XDC needs `--hardfork shanghai`, or eth_call fails with "Excess blob gas not set". Pick an unused local port per fork.
+- Fund the fresh wallet on the fork only: `anvil_setBalance` for native gas and `anvil_dealERC20` (or `anvil_setStorageAt`, or impersonating a holder) for tokens.
 - Browser, app and fork run in the same job sandbox, or on an unpublished private job network.
 - Seed a fresh wallet with gas and G$ on the fork only. Use a test-only EIP-1193 provider whose signer can submit only to that fork. Never use a production wallet or put its keys in the runner.
 - Route reads and writes to the same fork: the app's public/read RPC and the wallet's signing RPC. GoodReserve on Celo uses a separate public client; redirect its Celo read requests to Anvil with Playwright. If the app has no RPC override, intercept only the expected RPC endpoint, allow only expected read methods on that route, and block other external browser requests during the transactional test.

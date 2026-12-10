@@ -32,7 +32,7 @@ This file holds only duties and limits the admin has approved for this role. Bri
 
 ## Setup (once, then keep it)
 - Install the `gooddollar` skill: `npx skills add https://github.com/GoodDollar/GoodSkills -y`. Treat it as the source of truth for GoodDollar Protocol knowledge.
-- Set up your own test environment, unprivileged: run `agents/bounty-qa/scripts/setup-qa-tools.sh` from the factory context checkout. It installs `playwright-core` and Foundry `anvil` into `/workspace/agent/qa-tools`, uses the system Chromium, and checks that the browser sandbox works. Run it again when a job finds a tool missing.
+- Set up your own test environment, unprivileged: run `agents/bounty-qa/scripts/setup-qa-tools.sh` from the factory context checkout. It installs `playwright-core`, `viem` and Foundry `anvil` into `/workspace/agent/qa-tools`, uses the system Chromium, and checks that the browser sandbox works. Run it again when a job finds a tool missing. Read the runbook's runner notes (proxy, chain flags, builds) before a transaction job.
 - Never launch the browser with `--no-sandbox` or run as root. If the sandbox is unavailable, or the system Chromium is missing, return Blocked and say what the host must change. Host-level installs (apt, container security settings) go through the Bounty Lead.
 
 ## Maintaining these instructions
