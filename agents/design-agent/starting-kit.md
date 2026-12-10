@@ -1,17 +1,25 @@
 # Design Agent starting kit (Penpot)
 
-Reference for whoever configures the Design Agent. It is information, not rules: it holds no approved duties or limits, and nothing here connects a route. Written from the Penpot work done by the Patch agent for the GoodWidget design system and the ecosystem widget wrapper. Facts observed through 2026-12-07.
+Reference for whoever configures the Design Agent. It is information, not rules: it holds no approved duties or limits, and nothing here connects a route. Written from the Penpot work done by the Patch agent for the GoodWidget design system and the ecosystem widget wrapper. Facts observed through 2026-12-10.
 
 ## Tools and required access
 
 | Need | Detail |
 |---|---|
-| Penpot MCP server `penpot` | Remote HTTP server `https://design.penpot.app/mcp/stream`. Tools: `high_level_overview` (read first), `penpot_api_info`, `execute_code` (Penpot plugin API), `export_shape` (PNG/SVG). |
-| Penpot credential | Injected by the OneCLI gateway as a query parameter on that URL. Never put it in this repo, in chat or in config. Template entry: `"penpot": {"type": "http", "url": "https://design.penpot.app/mcp/stream"}` |
-| Penpot account | Edit rights in team GoodDollar-Designlab on the design-system file (below). The plugin API does not expose the team name, so membership cannot be checked from the agent. |
-| Live plugin session | The MCP only works while a person has the target file open in a Penpot tab with the MCP plugin connected and the tab in the foreground. "No Penpot instance connected" or "plugin suspended" means ask the owner to reconnect or refocus (own window, or "Always keep these sites active"). |
+| Penpot API | `POST https://design.penpot.app/api/main/methods/<command>` with a JSON body and `Accept: application/json`, called from the container (Node `fetch` or curl). Keys are camelCase. Do not use `/api/rpc/command/...`: it returns a Cloudflare challenge. |
+| Penpot credential | The existing PAT, injected by the OneCLI gateway. Send no Authorization header. Never request, log or store it; there is no separate DesignAgent login or per-member token. Edits appear under the PAT owner's name. |
 | GitHub | Read `GoodDollar/GoodWidget` for the source of truth. Spec hand-off to a PR is published through the GitHub API as the App (no custom author, committer or signature), not raw `git push`. |
 | Local runtime | Node >= 22.18 (the translator imports `presets.ts` directly). No Python. Optional: Storybook plus headless Chromium or Playwright to capture the rendered truth. |
+
+### Verify access
+
+Run `get-file` with `{"id": "<file-id>"}` from your own container and read `name`, `revn`, `permissions` and `data.pages`. Find files with `get-teams`, `get-projects {teamId}` and `get-team-recent-files {teamId}`. A file/page link carries `file-id` and `page-id`; use those, or confirm exactly one name match in the named team and project. If several match, ask.
+
+### API operations (checked 2026-12-10)
+
+- Verified read: `get-profile`, `get-teams`, `get-projects`, `get-team-recent-files`, `get-file`, `get-file-libraries {fileId}`.
+- Verified write: `update-file {id, revn, vern, sessionId, changes}` with an `add-obj` change. Use the file's current `revn` and `vern` and a fresh UUID as `sessionId`. The response may list the change under `lagged`; that is not an error. Re-read the file and confirm `revn` increased and the shape exists before reporting a change.
+- Not verified: creating a file, linking a library, setting the Tokens source, changing tokens or themes, editing or adding library components, exports. Do not guess an endpoint. Try one only in the named workfile, and if it fails or is unclear, give the person the manual Penpot step.
 
 ## Working from a spec
 
@@ -22,31 +30,28 @@ Reference for whoever configures the Design Agent. It is information, not rules:
 5. Export for the build: run `penpot-extract-spec.js`, then `spec-to-tamagui.mjs` (PR #300 below). The committed result is `design-spec.md` plus `meta.json`; the raw export stays local.
 6. Report upstream bugs and token drift as findings. Do not work around them in the design.
 
-## Where frames and revisions live
+## Workfiles, library and review
 
-- Working design: file "Goodwidget-DesignSystem (copy)" in team GoodDollar-Designlab. It superseded the original "GoodWidget-DesignSystem" file in a personal project. Look the file up by name; page and frame names below are stable, shape ids are not.
-- Pages: `Components`, `Claim Widget Components`, `Claim Widget Journey`, `AI Credits Components`, `AI Credits Journey`, `Streaming Widget Components`, `Streaming Widget Journey`, `Ecosystem Widget Components`, `Ecosystem Widget Journey` (9 frames, 480x800).
-- Viewing: frames are viewable in the Penpot file by team members, and as PNGs from `export_shape`. No view-only share links are recorded; creating them is a Penpot UI step for the file owner.
-- Revisions: the reviewable revision of a design is the exported spec in a git commit (state the head SHA). Penpot's own version history exists in the UI but has not been used or verified from the agent; a named version before large edit batches is a proposal for the owner to confirm.
-- Transfer of Penpot output into git is chat-only today (large `execute_code` results are not committed). Verify a transferred file with a hash before committing.
+- Library (published, shared): file "Goodwidget-DesignSystem (copy)" in team GoodDollar-Designlab (`isShared` true). It holds the tokens, the themes (`Mode/Light`, `Mode/Dark`) and the main components. Pages: `Components`, `Claim Widget Components`, `Claim Widget Journey`, `AI Credits Components`, `AI Credits Journey`, `Streaming Widget Components`, `Streaming Widget Journey`, `Ecosystem Widget Components`, `Ecosystem Widget Journey`. Page and frame names are stable, shape ids are not. Do not modify it as part of a draft.
+- Workfile: where drafts live. Reuse the file the request names, or create one in the correct GoodDollar-Designlab project when asked. It must link the library (`get-file-libraries` lists it) and use it as its Tokens source (`data.tokensSource` equals the library file id). If you cannot set either through the API, say so and give the manual step: add the library under Libraries in the file, and choose it as the tokens source in the Tokens tab.
+- Reuse library components as instances (`componentId` plus `componentFile` = the library id). Do not copy the library or detach instances.
+- Light and Dark reviewable: put the composition on a frame whose fill is bound to `theme.background` (shape `appliedTokens.fill`), as the frames on `AI Credits Journey` do. A reviewer then switches Mode in the Tokens tab. The active theme is `data.tokensStatus.activeThemeIds`; theme names are in the library's `data.tokensLib['$themes']`. Name the theme you leave active.
+- Promote only on explicit human approval. Workfile edits do not sync back to the library. For an approved change to an existing linked component, update its main in the library file. For a new reusable component, check the library for an equivalent before adding a main. Library changes then need publishing, and the workfile accepts the update. API promotion is not verified: document the manual Penpot step for a person.
+- Revisions: the reviewable revision of a design is the exported spec in a git commit (state the head SHA). Penpot's own version history has not been used or verified from the agent; a named version before large edit batches is a proposal for the owner to confirm.
 
 ## What to return to the request owner
 
-- What changed: pages, components and frames by name, and which theme is active at the end. The default theme (Light or Dark) was never decided; ask, and say which one is left active.
-- PNG exports of the changed frames in Light and Dark.
+- What changed: pages, components and frames by name, the file/page link, and which theme is left active. The default theme (Light or Dark) was never decided; ask, and say which one is left active.
+- Labeled Light and Dark captures of the changed frames, only if you visually checked both. If you only verified API settings, say so.
 - Deviations from the spec or the rendered truth (missing font, icons, shadows, inline bold, slots), each as a short list item.
 - Findings that need a decision (token drift, upstream bugs), with an option and a recommendation. Do not post them to GitHub without the owner's sign-off.
 - If a spec was exported: the PR, the head SHA, and the `--check` result.
 
-## Penpot API lessons
+## Design limits
 
-- Apply tokens one `await applyToken` at a time; parallel calls drop bindings. Re-applying a token toggles it off, so check `shape.tokens` first. Token edits show on shapes only after a theme toggle cycle.
-- `penpot.openPage` does not persist between `execute_code` calls: reopen, wait, and confirm the page id each call. `globalThis` persists.
-- Never leave a variant container at (0,0) and create shapes there; they get swallowed. Failed `appendChild` leaves stray shapes at (0,0): delete them.
-- Component copies cannot be appended into (no slots). Use absolute-positioned overlays or a plain board with the same token bindings.
-- Layout sizes settle about a second after creation; re-read positions after a short wait. `addFlexLayout` reverses child z-order. `verticalSizing = 'auto'` makes boards hug content. A theme toggle can reset instance fill sizing; re-apply it.
-- No inline rich text and no token-bound line heights (use literal multipliers). Font mismatch: the source uses Avenir Next, Penpot has Inter.
-- Long calls can time out and still complete; inspect state before redoing. Large exports can time out; retry.
+- Font mismatch: the source uses Avenir Next, Penpot has Inter.
+- No inline rich text and no token-bound line heights (use literal multipliers).
+- Token edits may not show on shapes until the theme is toggled; check in both modes.
 
 ## References (live state on 2026-12-07)
 
@@ -61,7 +66,8 @@ Credentials and gateway state, sessions and logs, the raw `spec/` export, truth 
 
 ## Open for the Design owner
 
-- Name, channel, route, destination and scoped credentials for the Design Agent (host actions).
+- Name, channel, route and destination for the Design Agent (host actions).
 - Default active theme, view-only share links, and whether to use Penpot versions.
 - `input.disabledOpacity`: add the token to `presets.ts` or unbind it in Penpot.
 - Not drawn: single-widget mode (bar hidden), Superfluid Campaign components, and balances loading/error frames.
+- The operations listed above as not verified (file creation, library link, tokens source, promotion), if a person wants them done through the API.
