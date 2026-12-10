@@ -20,12 +20,14 @@ One guide to owners, handoffs and approval gates. Role details live in each agen
 
 ## Handoffs
 
-1. A feature request goes to Bounty Lead, which writes the `[Feature]` spec. The human Bounty Lead signs off the description and the design.
+1. A feature request goes to Bounty Lead, which writes the `[Feature]` spec. While clarifying intent and design, the flows to verify are listed in the acceptance criteria, each marked deterministic (Playwright test in the repo, mocked or fixture states) or hands-on (real click-through against a simulated wallet on a private fork). The human Bounty Lead signs off the description, the QA scope and the design.
 2. Bounty Coder drafts the execution plan. The Lead agent approves it and posts the `[PLAN]` sub-issue after human feedback. Bounty Coder then builds the approved plan.
-3. After build and local checks, Bounty Coder commits the candidate to the approved workstream branch (no PR yet) and sends the Lead a QA request: job ID, issue, repo, branch, exact SHA, acceptance checks, launch instructions and the approved design reference where relevant. Changes that affect user-visible or runtime behavior need hands-on QA.
+3. After build and local checks, Bounty Coder commits the candidate to the approved workstream branch (no PR yet) and sends the Lead a QA request: job ID, issue, repo, branch, exact SHA, acceptance checks, launch instructions and the approved design reference where relevant. Changes that affect user-visible or runtime behavior need hands-on QA. The request carries the hands-on checks; the Coder reports the deterministic Playwright results itself.
 4. The Lead dispatches QA, which tests that exact SHA in a separate checkout. Its result (Pass, Fail, Blocked or Not run, with evidence) returns through the Lead to the same Coder job. The same Coder fixes failures on the same branch and requests a retest on the new SHA. If required QA fails, is blocked, or passed on an older SHA, no PR is opened, including a draft.
 5. On a QA pass for the current head, Bounty Coder opens the BountyCoder draft PR with the QA evidence. Sourcery/Copilot review follows. Fixes from review go back to Bounty Coder on the same PR as "changes requested" review events. (confirm)
 6. BountyManager reads progress and reports it. It does not send fixes and does not review.
+
+One-off tests: a human asks the Lead to test a widget or flow with no feature build. The Lead dispatches BountyQA against the named ref and exact SHA, and returns the result in the same thread. Findings are bug or patch work, drafted on `AGENT_BUG_TEMPLATE.yml` or `AGENT_PATCH_TEMPLATE.yml` after human approval and handed to GdPatchAgent. BountyQA is agent execution and does not replace required human QA (`CONTRIBUTING.md`). Templates come from `GoodDollar/.github`: `FEATURE_REQUEST.yml`, `GoodBounties-QA-Template.md`, `AGENT_BUG_TEMPLATE.yml`, `AGENT_PATCH_TEMPLATE.yml`, `PULL_REQUEST_TEMPLATE.md`.
 
 ## Approval gates (humans)
 

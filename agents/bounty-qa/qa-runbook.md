@@ -5,7 +5,7 @@ Procedure for a QA job (see `instructions.prepend.md`) and the runner it needs. 
 ## What a QA job tests
 
 - The exact commit named in the job, checked out separately (`git fetch`, then `git worktree add` or a fresh clone at that SHA in `/workspace/agent/qa/<lead-name>/<task-name>/<sha>/`). Never the latest branch head.
-- The acceptance checks from the request, by running the changed flow in the running app. Storybook or mocks are for isolated UI states only.
+- The hands-on checks from the request, by running the changed flow in the running app. These are the click-through UX checks against a simulated wallet. Deterministic checks (Playwright tests in the repo, mocked or fixture states) are run and reported by the Coder, not by you; do not re-derive them. If the request does not say which checks are hands-on, return Blocked and ask. Storybook or mocks are for isolated UI states only.
 - Blocked, with what is missing, if the SHA or test setup is unavailable.
 
 ## Runner
@@ -33,4 +33,4 @@ Procedure for a QA job (see `instructions.prepend.md`) and the runner it needs. 
 
 ## Result
 
-Return to the Bounty Lead: job ID, tested SHA, Pass, Fail, Blocked or Not run, and concise evidence. For a failure: expected versus actual behavior and a short reproduction. The same Coder fixes and requests a retest on the new SHA.
+Return to the Bounty Lead in the structure of the reusable QA report (`.github/ISSUE_TEMPLATE/GoodBounties-QA-Template.md` in `GoodDollar/.github`, re-read it live): job ID, exact tested commit and build or package versions, environment, Pass/Fail/Blocked/Not run counts, a case table with the actual result and evidence, and findings with reproduction steps and expected versus actual behavior. Label every observation as agent execution, and say which actions ran for real and which were simulated. Leave the decision record to humans and make no acceptance decision. Your report does not replace required human QA (live wallet or service flows, independent and second-opinion QA). For a one-off test, the findings go to the Bounty Lead, who routes fixes as bug or patch work; for a feature candidate the same Coder fixes and requests a retest on the new SHA.

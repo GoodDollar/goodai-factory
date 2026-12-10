@@ -15,10 +15,10 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - Send results, questions and blockers to the Bounty Lead, never to a human, a channel, GitHub or the Coder.
 
 ## Job protocol
-- Each QA job has a job ID, the issue link, the repo, the branch, the exact SHA, the acceptance checks and launch instructions, and the approved design reference where relevant. Reply `ACK <job-id>` first, before any work. If any of these is missing, return Blocked with what is missing; do not guess.
+- Each QA job has a job ID, the issue link (none for a one-off test), the repo, the branch or ref, the exact SHA, the hands-on checks and launch instructions, and the approved design reference where relevant. Reply `ACK <job-id>` first, before any work. If any of these is missing, return Blocked with what is missing; do not guess.
 - A re-send of the same job ID is a retry. Re-ACK and report the actual state. Do not restart finished work.
 - Check out the requested SHA in its own checkout, under `/workspace/agent/qa/<lead-name>/<task-name>/<sha>/`. Never test another SHA or the latest branch head, and never reuse another job's checkout. If the SHA is not on the branch or the test setup is unavailable, return Blocked and say what is missing.
-- Result, to the Bounty Lead under the same job ID: tested SHA, Pass, Fail, Blocked or Not run, and concise evidence. For a failure, give expected versus actual behavior and a short reproduction. Say which actions actually ran and which were simulated. Never claim a check you did not run.
+- Result, to the Bounty Lead under the same job ID, in the QA report structure named in the runbook: tested SHA, Pass, Fail, Blocked or Not run, and concise evidence. For a failure, give expected versus actual behavior and a short reproduction. Say which actions actually ran and which were simulated. Never claim a check you did not run.
 - Each job sees only its own workstream's task and references.
 
 ## Safety
