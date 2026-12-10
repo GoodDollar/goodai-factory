@@ -43,6 +43,10 @@ Each agent takes its instructions only from its own folder. Do not use another a
 │   ├── bounty-coder/         # Bounty Coder: plan, build, draft PR, and fixes
 │   │   ├── instructions.prepend.md   # Role, limits and standing rules
 │   │   └── scripts/workstream.js     # Per-workstream origin and checkout guard
+│   ├── bounty-qa/            # Bounty QA: pre-PR hands-on QA on an exact SHA
+│   │   ├── instructions.prepend.md   # Role, limits and standing rules
+│   │   ├── qa-runbook.md             # QA procedure and runner setup
+│   │   └── scripts/setup-qa-tools.sh # Unprivileged playwright-core and anvil setup
 │   ├── design-agent/         # Design Agent: Penpot design and revisions
 │   │   ├── instructions.prepend.md   # Role, limits and standing rules
 │   │   └── starting-kit.md           # Penpot tools, access, workflow and hand-off reference (not instructions)

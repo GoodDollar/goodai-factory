@@ -52,6 +52,14 @@ Status: wired, not ready. Role instructions (`agents/gooddocs/instructions.prepe
 | GitBook sync | Owned by the GitBook admin (access check, snapshot, seed of `docs/gooddocs/`, initial GitHub to GitBook import). Not started. The GitBook space stays authoritative until verified |
 | Intake and thread replies | GoodDocs replies in its channel at the root, not in a thread: its `send_message` has no thread parameter. Human intake by keyword is untested with members |
 
+## BountyQA bindings
+
+Status: group created, not ready. Role instructions (`agents/bounty-qa/instructions.prepend.md`) load only after merge, sync and restart.
+
+| Item | State |
+|---|---|
+| Agent group | `BountyQA` (folder `bountyqa`), model `claude-sonnet-5-5`. Destination `parent` (the Lead); the Lead has `bountyqa`. No channel, no wiring: work arrives only by Lead agent message |
+
 ## Disable
 
 Each needs host approval.
@@ -69,14 +77,15 @@ Each needs host approval.
 | Lead > BountyManager | Live, information requests only. Destination `bountymanager` |
 | Lead > Design | **Not live.** Agent group `DesignAgent` and the #goodbounties-design channel are being set up (see Design Agent bindings). The Lead delegates by starting a thread in #goodbounties-design that names DesignAgent; the route counts as verified only when this file says so |
 | Lead > GoodDocs | **Live.** Destination `gooddocsagent` (`ag-1251d1f3-59b2-4a43-bd84-161cf05ca6ba`); GoodDocs replies through `parent`. The Lead delegates by agent message, because Slack posts by the bot do not wake GoodDocs. Thread-aware replies need host support like the BountyCoder per-thread patch |
-| Lead > Reviewer/QA | Missing: no agent group exists |
+| Lead > QA (pre-PR) | **Configured, not verified.** Destination `bountyqa` (BountyQA group, own checkout per job). Coder request > Lead > BountyQA > Lead > same Coder job. The Coder routing patch is not assumed to route BountyQA replies or sessions; they must return to the originating Lead thread and nowhere else |
+| Lead > Reviewer | Missing: no agent group exists; PR review is Sourcery/Copilot then humans |
 
 ## Open
 
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
 2. Untested: a real `[dispatch:new]` assignment that creates a checkout, and a follow-up that reuses it. Check on the first prepared bounties, with replies in their own threads.
 3. Coder sessions are separate per thread, but they share one filesystem. Folder separation is only guarded by `agents/bounty-coder/scripts/workstream.js`. Needed from the host owner if stronger isolation is required: per-workstream mounts.
-4. When the reviewer/QA owner creates its agent: add a destination (`ncl destinations add`), scope its OneCLI credentials selectively, wire its channel, then update this file.
-5. Reviewer/QA triggers, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
+4. BountyQA pre-PR route, to verify on the first prepared bounty: request reaches BountyQA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork.
+5. A separate Reviewer agent, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.
