@@ -59,7 +59,6 @@ Status: group created, not ready. Role instructions (`agents/bounty-qa/instructi
 | Item | State |
 |---|---|
 | Agent group | `BountyQA` (folder `bountyqa`), model `claude-sonnet-5-5`. Destination `parent` (the Lead); the Lead has `bountyqa`. No channel, no wiring: work arrives only by Lead agent message |
-| Credentials | GitHub App identity like BountyCoder, read access only; not yet granted or verified |
 
 ## Disable
 
@@ -86,7 +85,7 @@ Each needs host approval.
 1. Slack adapter package/version and runner concurrency limit: host admin to fill in.
 2. Untested: a real `[dispatch:new]` assignment that creates a checkout, and a follow-up that reuses it. Check on the first prepared bounties, with replies in their own threads.
 3. Coder sessions are separate per thread, but they share one filesystem. Folder separation is only guarded by `agents/bounty-coder/scripts/workstream.js`. Needed from the host owner if stronger isolation is required: per-workstream mounts.
-4. BountyQA: read-only GitHub credential scoping (OneCLI) is not yet granted or verified. The pre-PR route (request reaches BountyQA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork) still to verify on the first prepared bounty.
+4. BountyQA pre-PR route, to verify on the first prepared bounty: request reaches BountyQA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork.
 5. A separate Reviewer agent, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.
