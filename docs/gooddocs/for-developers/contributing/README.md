@@ -28,13 +28,11 @@ The **GoodBuilders Program** supports teams building on GoodDollar with mentorsh
 
 #### 2. Solve/Review a Bounty&#x20;
 
-Bounties are how most open source contributors get involved. There are four roles in the pipeline:
+Bounties are how most open source contributors get involved. AI agents build, test and fix each feature. Humans bring the judgment the agents can't. There are three roles in the pipeline:
 
-**Contributor** — the AI opens a PR with a first-pass solution. You take it from there: review the AI's code, fix what's wrong, fill gaps, and get it to a standard worth reviewing by a human.
+**Bounty Lead** — you own the feature. You write the spec, sign off the design and QA scope, and confirm the checks on the pull request before it goes to Review & QA. Bounty Leads are invited by the GoodDollar team.
 
-**Reviewer** — a human reviewer checks the Contributor's corrected version. You validate correctness, catch anything still missed, and approve it for QA.
-
-**QA** — test the actual behavior of the changes in a real environment. You confirm the fix works end-to-end and file structured bug reports for anything that doesn't pass.
+**Review & QA** — technical review and QA are one role. You give a second opinion on the code, after the AI agents have reviewed and fixed it, and you test the feature as a real user would. Your findings go back to the agents, who pick them up and fix them.
 
 **Maintainer** — final sign-off before merge and payout approval.
 
@@ -43,7 +41,7 @@ Bounties are how most open source contributors get involved. There are four role
 Issues are labeled `gd-bounty-<tier>` (e.g. `gd-bounty-basic`)
 {% endhint %}
 
-> A single person can hold both Reviewer and QA roles on the same bounty. See \[Open Source Contributors] for the full role guide and how to progress.
+> See [Open Source Contributors](open-source-contributors/) for the full role guide and how to progress.
 
 * We follow the [GitHub contribution guidelines](https://guides.github.com/introduction/flow/) — everything below builds on top of that.
 
@@ -64,13 +62,13 @@ Have something in mind? Propose it through the Gardens Pool for Open Source Cont
 Each bounty follows this flow. [Learn more](open-source-contributors/#every-bounty-follows-the-same-path)
 
 ```
-Bounty posted → AI opens PR → Contributor fixes AI code → Reviewer checks → QA tests → Maintainer sign-off → Merge & payout
+Feature request → Bounty Lead spec → AI agents build, test and fix → Automated review → Human Review & QA → Maintainer sign-off → Merge & payout
 ```
 
 {% hint style="info" %}
 &#x20;New here?&#x20;
 
-Start with  [Open Source Contributors ](open-source-contributors/contributor-growth-path.md)to find the right role for you, then head over to the [Bounty Tiers](open-source-contributors/payments-for-reviews-contributors-and-qa.md) to understand scope and rewards
+Start with  [Open Source Contributors ](open-source-contributors/contributor-growth-path.md)to see how to join and which role fits you, then head over to the [Bounty Tiers](open-source-contributors/payments-for-reviews-contributors-and-qa.md) to understand scope and rewards
 {% endhint %}
 
 ***
