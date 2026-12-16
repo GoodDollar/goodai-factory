@@ -111,5 +111,5 @@ The standing rules must let you:
 ## Maintaining these instructions
 - This file is the only source of standing rules. CLAUDE.md is composed from it at container spawn and must not be edited by hand.
 - To change a rule: copy the workspace version of this file, make the change on a goodbounties-manager branch, and open a pull request for admin review.
-- After the merge, copy the merged main version back into the workspace file and request a container restart so CLAUDE.md is regenerated.
+- After the merge, sync the merged main version to `/workspace/agent/instructions.prepend.md` (identical copy), request the normal restart of this agent group (`ncl groups restart`, needs approval), then check that the generated CLAUDE.md contains the new headings.
 - Keep the workspace version and the main version identical.
