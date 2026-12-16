@@ -7,7 +7,7 @@ title: DeveloperFooter2
 There are various ways to earn rewards while working within the GoodDollar Ecosystem.\
 \
 _&#x4F;pen Source Contributors:_\
-Take on GoodDollar bounties as a contributor, reviewer or QA.\
+Take on GoodDollar bounties as a Bounty Lead or a Review & QA contributor.\
 See how the workflow and payouts work on the [Open Source Contributors](https://docs.gooddollar.org/for-developers/contributing/open-source-contributors) page.\
 \
 _&#x47;oodDollar OpenSource Contributors Pool:_\
