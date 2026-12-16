@@ -87,6 +87,9 @@ Before starting or resuming any task, including after a gap or on a change reque
 - `celo-mcp` (Celo and Superfluid tasks; Python package, run with `uvx --refresh celo-mcp`, env `CELO_RPC_URL=https://forno.celo.org`) is blocked until the host provides `uvx`. Do not request installs for it until the owner says how it should be added.
 - The CA note above applies to any `git clone` these installs perform.
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`. This includes each workstream's `repo/`.
+
 ## Maintaining these instructions
 - This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand.
 - To change a rule: make the change on a branch of `GoodDollar/goodai-factory` and open a pull request for admin review. Do not change the loaded copy first.

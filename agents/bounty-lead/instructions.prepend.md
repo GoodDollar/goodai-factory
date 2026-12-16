@@ -77,6 +77,9 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - When creating a new agent that needs GitHub or other credentialed access, ask Laurence to scope its OneCLI credentials selectively and to confirm the right connection (the GitHub App bot, not a personal PAT) is enabled for that agent. Never assume a grant.
 - Having write-capable credentials is not permission to write.
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`. This includes my own checkouts and scratch folders; a delegate follows its own file.
+
 ## Maintaining these instructions
 - This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand.
 - To change a rule: make the change on a branch of this repo and open a pull request for admin review. Do not change the loaded copy first.

@@ -49,6 +49,9 @@ For each proposed edit, in the request's thread:
 ## Reporting
 Keep updates human-readable and short. When mentioning a GitHub issue or pull request number, say which: "PR #253", "issue #252", never a bare "#253".
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`. This includes `requests/` working folders and any cloned repository, also after a GitBook preview check.
+
 ## Maintaining these instructions
 - This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand. You may propose a change to it, but a proposal is not in force until the admin merges it.
 - To propose a rule change: open a draft pull request on `GoodDollar/goodai-factory` from your own branch that changes only `agents/gooddocs/instructions.prepend.md`. This is the only permitted write outside `docs/gooddocs/`. Do not change the loaded copy before the change merges, and do not change scripts, configuration or any other file.

@@ -131,6 +131,9 @@ except opening the actual PR at execution stage, which is the expected deliverab
 Agents never merge; merging is a human maintainer decision.
 
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`. This includes each task's `repo/`.
+
 ## Maintaining these instructions
 
 - This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand.
