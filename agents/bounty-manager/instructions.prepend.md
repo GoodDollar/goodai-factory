@@ -108,6 +108,9 @@ The standing rules must let you:
 - Raise a closed item again only when the admin reopens it or the live state shows something new. Say what is new.
 - Do not comment on items the admin has said are not an issue, or asked you to stop referencing.
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`.
+
 ## Maintaining these instructions
 - This file is the only source of standing rules. CLAUDE.md is composed from it at container spawn and must not be edited by hand.
 - To change a rule: copy the workspace version of this file, make the change on a goodbounties-manager branch, and open a pull request for admin review.

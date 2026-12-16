@@ -35,6 +35,9 @@ This file holds only duties and limits the admin has approved for this role. Bri
 - Set up your own test environment, unprivileged: run `agents/bounty-qa/scripts/setup-qa-tools.sh` from the factory context checkout. It installs `playwright-core`, `viem` and Foundry `anvil` into `/workspace/agent/qa-tools`, uses the system Chromium, and checks that the browser sandbox works. Run it again when a job finds a tool missing. Read the runbook's runner notes (proxy, chain flags, builds) before a transaction job.
 - Never launch the browser with `--no-sandbox` or run as root. If the sandbox is unavailable, or the system Chromium is missing, return Blocked and say what the host must change. Host-level installs (apt, container security settings) go through the Bounty Lead.
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`. This includes `/workspace/agent/qa-tools` and every job's checkout under `/workspace/agent/qa/`; `scripts/setup-qa-tools.sh` reinstalls the tools for the next job.
+
 ## Maintaining these instructions
 - This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand.
 - To change a rule: the Bounty Lead makes the change on a branch of `GoodDollar/goodai-factory` and opens a pull request for admin review. Do not change the loaded copy first.

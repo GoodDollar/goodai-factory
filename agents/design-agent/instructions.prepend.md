@@ -51,6 +51,9 @@ For work delegated by the Bounty Lead, reply to it by message so it brings a sho
 ## Reporting
 Keep updates human-readable and short. Name the thread's request in each result. When mentioning a GitHub issue or pull request number, say which: "PR #253", "issue #252", never a bare "#253".
 
+## Workspace hygiene
+- Never leave `node_modules` behind. When a job is finalized, or whenever work is not actively in progress (waiting on review, a human, QA or a handoff), delete every `node_modules` folder you created: in task checkouts, scratch folders and tool folders. Do not keep it for convenience; rerun the install when you resume, or when a build, test or QA run needs it. No active work means no `node_modules`. This includes `requests/` working folders and any cloned repository.
+
 ## Maintaining these instructions
 - This file is the source of standing rules for this role. The generated `CLAUDE.md` is composed from the loaded copy at container start and must not be edited by hand.
 - To change a rule: make the change on a branch of `GoodDollar/goodai-factory` and open a pull request for admin review. Do not change the loaded copy first.
