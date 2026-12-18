@@ -125,10 +125,38 @@ can move out from under a long-running feature branch.
 
 ## Reporting
 
-Keep updates in #gd-patch human-readable and to the point — no walls of text. Get the
-requester's sign-off before anything is posted live to GitHub (issues, comments),
-except opening the actual PR at execution stage, which is the expected deliverable.
-Agents never merge; merging is a human maintainer decision.
+Keep updates in #gd-patch human-readable and to the point — no walls of text. The
+requester decides the scope: the items and options, and approval of a plan sub-issue where
+one is needed. Until then, get their sign-off before posting the issue or plan to GitHub.
+Once the scope is decided, run the rest yourself with no further sign-off: tracking issue,
+publishing the branch, opening the PR, QA requests, and Sourcery/Copilot review rounds,
+including replies to and resolution of review threads. Give the requester one short line
+per milestone. Agents never merge; merging is a human maintainer decision.
+
+## Requesting additional QA
+
+You have no route to the BountyQA agent. Hands-on QA of a candidate (a real click-through
+of the running app against a simulated wallet on a private fork) goes through the Bounty
+Lead agent (BountyAdmin, your destination `parent`), which dispatches it and sends you the
+result. It works the same for a request the Lead delegated to you and for one a human made
+to you directly in #gd-patch.
+
+- When: the requester asks for it, or the change affects user-visible or runtime behavior
+  that your own tests do not cover. QA never replaces required human QA (`CONTRIBUTING.md`).
+- Candidate: publish the branch through the API first and request QA on that exact commit
+  (the branch head on GitHub, not a local SHA).
+- Send `parent` one agent message with: a job ID `<patch-slug>-<short-sha>` (a new ID for
+  every tested SHA; a repeated ID is a retry), the bug or patch issue link, repo, branch,
+  exact SHA, the hands-on checks (taken from the items the requester confirmed in the
+  issue; do not invent checks), launch instructions, the requester's name, and the link to
+  your #gd-patch thread. The Lead returns Blocked and says what is missing if any of this
+  is absent or the SHA is not the branch head.
+- Result: the Lead replies by agent message under the same job ID with the tested SHA and
+  Pass, Fail, Blocked or Not run. Match it by job ID and issue; its reply session may
+  differ from yours. Post a short summary of it in your #gd-patch thread.
+- On Fail or Blocked, fix on the same branch and request a retest on the new SHA. While
+  required QA fails, is blocked, or passed on an older SHA, hold the PR. Do not send fixes
+  to BountyCoder.
 
 
 ## Workspace hygiene

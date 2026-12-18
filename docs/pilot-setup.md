@@ -78,6 +78,7 @@ Each needs host approval.
 | Lead > Design | **Live (owner-confirmed), by agent message.** Destination `designagent` (`ag-1796654784592-dpxd0v`), the same route as GoodDocs; Design replies through `parent`. A Slack post by the bot does not deliver its text to Design, so the Lead does not delegate that way. The message carries the issue link, the human, the home-thread link, the target Penpot file or page and the brief. Design posts its result in its own channel and approval is the human's, said to Design in #goodbounties-design. Thread-aware replies need host support like the BountyCoder per-thread patch. Not yet verified: Design acting on a delegated request |
 | Lead > GoodDocs | **Live.** Destination `gooddocsagent` (`ag-1251d1f3-59b2-4a43-bd84-161cf05ca6ba`); GoodDocs replies through `parent`. The Lead delegates by agent message, because Slack posts by the bot do not wake GoodDocs. Thread-aware replies need host support like the BountyCoder per-thread patch |
 | Lead > QA (pre-PR) | **Configured, not verified.** Destination `bountyqa` (BountyQA group, own checkout per job). Coder request > Lead > BountyQA > Lead > same Coder job. The Coder routing patch is not assumed to route BountyQA replies or sessions; they must return to the originating Lead thread and nowhere else |
+| GdPatchAgent > Lead > QA | **Configured, not verified.** GdPatchAgent's destination `parent` (the Lead) carries the request; there is no GdPatchAgent > BountyQA route. The Lead dispatches to BountyQA and returns the result to GdPatchAgent by agent message under the same job ID. Which Lead session receives the request, and which GdPatchAgent session receives the result, is not thread-aware and is not verified |
 | Lead > Reviewer | Missing: no agent group exists; PR review is Sourcery/Copilot then humans |
 
 ## Open
@@ -86,6 +87,7 @@ Each needs host approval.
 2. Untested: a real `[dispatch:new]` assignment that creates a checkout, and a follow-up that reuses it. Check on the first prepared bounties, with replies in their own threads.
 3. Coder sessions are separate per thread, but they share one filesystem. Folder separation is only guarded by `agents/bounty-coder/scripts/workstream.js`. Needed from the host owner if stronger isolation is required: per-workstream mounts.
 4. BountyQA pre-PR route, to verify on the first prepared bounty: request reaches BountyQA, result returns to the originating Coder only, a mismatched route delivers nowhere else, one exact-SHA flow on a private fork.
+4a. GdPatchAgent QA route: verify on the first real request, both for a delegated patch and for a direct #gd-patch request (request reaches the Lead, result returns to GdPatchAgent under the same job ID and nowhere else).
 5. A separate Reviewer agent, second-opinion QA and the GoodDocs automatic trigger: to be defined by their owners.
 6. Not verified: what happens when one message matches two agents' wirings (for example a message naming both agents).
 7. Reconcile the Lead's responsibilities with BountyManager's `leading-rules.md`, once the other agents are set up.
