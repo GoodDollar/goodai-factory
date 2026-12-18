@@ -1,0 +1,18 @@
+name: gooddollar-storybook
+title: GoodDollar Storybook
+description: Display existing GoodWidget Storybook stories in GoodDocs.
+organization: replace-with-gooddollar-org-id
+visibility: private
+target: space
+script: ./src/index.tsx
+scopes: []
+blocks:
+  - id: storybook-demo
+    title: Storybook Demo
+    description: Show an existing GoodWidget story.
+    urlUnfurl:
+      - https://goodwidgets.gooddollar.org/
+      - https://goodwidgets.gooddollar.org/iframe.html
+    markdown:
+      codeblock: goodwidget-story
+      body: storyUrl

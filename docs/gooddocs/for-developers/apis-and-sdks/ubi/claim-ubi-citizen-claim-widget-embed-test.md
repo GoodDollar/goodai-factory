@@ -12,9 +12,11 @@ This is a temporary test page. It checks whether the GoodWidgets Storybook can b
 
 ## Citizen Claim widget
 
-The Citizen Claim widget lets a verified user claim their daily G$ UBI. The embed below is the `Widgets/CitizenClaimWidget/Showcase` story (`InjectedWallet`) from the GoodWidgets Storybook. It uses the browser's injected wallet.
+The Citizen Claim widget lets a verified user claim their daily G$ UBI. The embed below is the `Widgets/CitizenClaimWidget/Showcase` story (`InjectedWallet`) from the GoodWidgets Storybook. It uses the browser's injected wallet. For this test, confirm the canvas responds without connecting a wallet or signing anything.
 
-{% embed url="https://goodwidgets.gooddollar.org/iframe.html?id=widgets-citizenclaimwidget-showcase--injected-wallet&viewMode=story" %}
+```goodwidget-story
+https://goodwidgets.gooddollar.org/?path=/story/widgets-citizenclaimwidget-showcase--injected-wallet
+```
 
 If the embed does not load, open the [full Storybook demo](https://goodwidgets.gooddollar.org/?path=/story/widgets-citizenclaimwidget-showcase--injected-wallet) directly. The Storybook also has the controls (theme, environment) and the API documentation for this widget.
 
