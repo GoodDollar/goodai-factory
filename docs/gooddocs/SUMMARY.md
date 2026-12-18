@@ -61,7 +61,7 @@
     * [Claim UBI (Ethers v5/ React)](for-developers/apis-and-sdks/ubi/claim-ubi-ethers-v5-react.md)
     * [Claim UBI (Viem/Wagmi)](for-developers/apis-and-sdks/ubi/claim-ubi-viem-wagmi.md)
     * [Claim UBI (Web-components)](for-developers/apis-and-sdks/ubi/claim-ubi-web-components.md)
-    * [Claim UBI (Claim widget embed test)](for-developers/apis-and-sdks/ubi/claim-ubi-citizen-claim-widget-embed-test.md)
+  * [Widgets](for-developers/apis-and-sdks/widgets/README.md)
   * [Sybil Resistance](for-developers/apis-and-sdks/sybil-resistance/README.md)
     * [Identity (Ethers v5 / React)](for-developers/apis-and-sdks/sybil-resistance/identity-ethers-v5-react.md)
     * [Identity (Viem/Wagmi)](for-developers/apis-and-sdks/sybil-resistance/identity-viem-wagmi.md)

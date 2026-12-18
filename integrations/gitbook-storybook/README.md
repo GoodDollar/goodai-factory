@@ -28,18 +28,18 @@ In a Git-synced docs page, use a `goodwidget-story` fence:
 
 ````markdown
 ```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/widgets-citizenclaimwidget-showcase--injected-wallet
+https://goodwidgets.gooddollar.org/?path=/story/qa-bridgingwidget-runtime-fixtures--interactive-submit
 ```
 
-[Open full Storybook](https://goodwidgets.gooddollar.org/?path=/story/widgets-citizenclaimwidget-showcase--injected-wallet)
+[Open full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-bridgingwidget-runtime-fixtures--interactive-submit)
 ````
 
 Change only the URL for another story. Keep the full Storybook link as a fallback. The renderer accepts the GoodWidget Storybook origin only and discards unrelated parameters.
 
-## Draft #21 acceptance
+## Verify the draft preview
 
-1. Install for the test space and open the rendered PR preview. Verify the canvas renders and responds on desktop and around 390 px. Do not connect a wallet or sign anything.
-2. Change only the URL to another existing Storybook story. Verify the preview changes, then restore the Claim fixture.
-3. If the preview displays a plain fence, compare with a disposable Git-synced test page to distinguish a preview limitation from an integration problem.
+In PR #21, open the latest rendered GitBook preview and go to **For Developers → APIs & SDKs → Widgets**. The gallery tests eight existing stories using the same block. No GitBook configuration or republish is needed when only story URLs or docs change.
 
-The Claim fixture is the development injected-wallet story. Use a wallet-free story in the same Storybook for a public docs pilot. Do not merge this temporary test page as production documentation.
+If GitBook printed a code fence instead of loading a frame, confirm this integration is installed in the synced space and trigger a fresh import of the Markdown. An older revision can still show the pre-install code block.
+
+Keep the gallery out of production. The separate Claim Widget Theme Demo link belongs with the UBI integration guidance, not in the gallery.
