@@ -14,10 +14,10 @@ npm run check
 
 The skipped CLI postinstall downloads cloudflared, which is only needed for local integration development, not these checks or publishing.
 
-A GoodDollar GitBook member with integration publishing access must authenticate the local CLI (`npm exec -- gitbook auth`), or publish through an approved credential gateway. Never commit a token or environment file. Set `GITBOOK_ORGANIZATION` to the actual GoodDollar GitBook organization ID, not the space ID:
+A GoodDollar GitBook organization admin must authenticate the local CLI (`npm exec -- gitbook auth`), or publish through an approved credential gateway. Never commit a token or environment file. Set `GITBOOK_ORG_ID` to the actual GoodDollar GitBook organization ID, not the space ID:
 
 ```bash
-npm exec -- gitbook integration publish --organization "${GITBOOK_ORGANIZATION:?Set the GitBook organization ID}"
+npm exec -- gitbook integration publish --organization "${GITBOOK_ORG_ID:?Set the GitBook organization ID}"
 ```
 
 The checked-in manifest has a placeholder org ID; the flag overrides it. Publishing registers or updates the **private integration**, not a docs page. Open the printed install link and enable it for the test space only.
