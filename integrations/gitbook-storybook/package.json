@@ -1,0 +1,19 @@
+{
+  "name": "gooddollar-gitbook-storybook",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.21.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "gitbook integration check"
+  },
+  "dependencies": {
+    "@gitbook/runtime": "0.26.1"
+  },
+  "devDependencies": {
+    "@gitbook/cli": "0.34.9"
+  }
+}
