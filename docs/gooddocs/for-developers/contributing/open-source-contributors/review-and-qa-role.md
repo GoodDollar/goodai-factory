@@ -19,8 +19,10 @@ How you join, and how access works, is in the [Contributor Growth Path](contribu
 ### Where you come in
 
 ```
-AI agents build, test and fix → Automated review → Bounty Lead confirms the checks → You: Review & QA → AI agents pick up your findings → You re-check → Maintainer sign-off
+Draft PR → Automated review and fixes → Bounty Lead confirms the PR checks → Ready for review: You, Review & QA → AI agents pick up your findings and fix → You re-check → Maintainer sign-off
 ```
+
+You are assigned once the Bounty Lead has confirmed the draft-to-review checks in a comment on the pull request. If that confirmation is missing, or required evidence is missing, say so on the pull request before you start. See [the draft-to-review gate](README.md#the-draft-to-review-gate).
 
 The AI agents do the fixing. You do not rewrite the solution. You find what is wrong and report it, and the agents pick up your findings, fix them on the same pull request and ask for a re-check.
 

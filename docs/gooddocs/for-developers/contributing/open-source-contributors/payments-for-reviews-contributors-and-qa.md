@@ -1,10 +1,12 @@
 ---
-description: 'Please note: Payout requests has to be done by a G$ verified wallet.'
+description: Payout requests must be submitted using a G$-verified wallet.
 ---
 
 # Payments for Bounty Leads and Review & QA
 
-You're paid after the pull request is merged, to a G$ verified wallet.
+Payout requests must be submitted using a G$-verified wallet.
+
+Work that was assigned to you, accepted and merged is normally paid after you request it through Gardens and the GoodDollar team approves it. Unassigned or unapproved work is not eligible for a reward.
 
 ### Bounty tiers
 
@@ -65,4 +67,12 @@ Add: PR link, issue link, bounty tier, your role, payout address
 The GoodDollar team reviews and approves it.
 {% endhint %}
 
-> No verified wallet yet? Open one at [goodwallet.xyz](https://goodwallet.xyz) or claim
+### Partial rewards, rejections and disputes
+
+Partial rewards, rejected submissions, disputes and exceptional cases are decided case by case by the GoodDollar team. Raise them on the pull request or in the [GoodDollar bounties Telegram](https://t.me/gooddollarbounties/4115).
+
+### Source of truth
+
+The canonical payment rules are kept in [PAYMENTS.md](https://github.com/GoodDollar/.github/blob/master/PAYMENTS.md). If this page and PAYMENTS.md differ, PAYMENTS.md applies.
+
+> No G$-verified wallet yet? Open one at [goodwallet.xyz](https://goodwallet.xyz) and complete Face Verification in the Claim app. See [GoodWallet](../../../wallet-and-dapps/new-goodwallet.md).
