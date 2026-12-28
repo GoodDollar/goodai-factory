@@ -1,85 +1,24 @@
+---
+description: >-
+  GoodWidget mini-apps for GoodDollar flows, with interactive demos you can try
+  in the docs.
+---
+
 # Widgets
 
-{% hint style="warning" %}
-Temporary PR preview. These examples use Storybook fixtures and do not require a personal wallet. Do not publish this test gallery.
-{% endhint %}
+GoodWidgets are embeddable mini-apps for GoodDollar flows such as claiming UBI, bridging and streaming G$. Each page below explains what a widget does and has an interactive demo. The demos use simulated data: they do not connect a wallet, sign anything or send a transaction.
 
-## Citizen Claim
+| Widget | What it does |
+| --- | --- |
+| [Citizen Claim](citizen-claim.md) | Lets a verified GoodDollar user claim their daily G$ UBI, and can offer an optional next task after a successful claim. |
+| [Reserve](reserve.md) | A buy and sell flow for G$ against the GoodReserve, on Celo and XDC. |
+| [Bridge](bridge.md) | Bridge G$ across supported networks from a connected wallet. |
+| [Streaming](streaming.md) | Create and update G$ streams (Superfluid) from a connected wallet. |
+| [AI Credits](ai-credits.md) | Buy AI coding credits with G$ on Celo. Credits settle on Base and are redeemable with AntSeed-compatible AI coding tools such as Cursor and Cline. |
+| [Superfluid Campaign](superfluid-campaign.md) | Shows the Superfluid Ecosystem Rewards campaign: reward pools with their eligible actions, a leaderboard and the campaign FAQ. |
+| [GoodData](gooddata.md) | Hosts analytics dashboards. Today it shows the AI Credits dashboard: G$ deposit and stream volume and AI credit usage, from the AntSeed Worker. |
+| [Connect a Wallet](connect-a-wallet.md) | Links a secondary wallet address to the connected wallet's GoodID, on Fuse, Celo and XDC. |
 
-Try the simulated claim and see the suggested next task. The claim is mocked and the widget is set to development.
+## Storybook
 
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-citizenclaimwidget-runtime-fixtures--mock-claim-execution-with-next-task
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-citizenclaimwidget-runtime-fixtures--mock-claim-execution-with-next-task)
-
-## Reserve
-
-Inspect a sample buy quote and its review controls. This fixture does not initialize the live swap SDK or submit a swap.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-goodreservewidget-runtime-fixtures--quote-ready-buy
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-goodreservewidget-runtime-fixtures--quote-ready-buy)
-
-## Bridge
-
-Choose a route and amount, then review and simulate a bridge submission.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-bridgingwidget-runtime-fixtures--interactive-submit
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-bridgingwidget-runtime-fixtures--interactive-submit)
-
-## Streaming
-
-Edit a sample stream. This form does not send a transaction.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-streamingwidget-runtime-fixtures--create-update-form
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-streamingwidget-runtime-fixtures--create-update-form)
-
-## AI Credits
-
-Change a sample withdrawal amount to see the effect on unused bonus credits.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-aicreditswidget-runtime-fixtures--credits-management-withdraw
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-aicreditswidget-runtime-fixtures--credits-management-withdraw)
-
-## Superfluid Campaign
-
-Browse the campaign leaderboard with sample data.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-superfluidcampaignwidget-runtime-fixtures--no-wallet-leaderboard
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-superfluidcampaignwidget-runtime-fixtures--no-wallet-leaderboard)
-
-## GoodData
-
-Explore the analytics dashboard with sample data.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-gooddatawidget-runtime-fixtures--demo
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-gooddatawidget-runtime-fixtures--demo)
-
-## Connect a Wallet
-
-Preview wallet-linking statuses across chains. This fixture does not link or unlink accounts.
-
-```goodwidget-story
-https://goodwidgets.gooddollar.org/?path=/story/qa-connectawalletwidget-runtime-fixtures--ready-mixed-row-statuses
-```
-
-[Open in full Storybook](https://goodwidgets.gooddollar.org/?path=/story/qa-connectawalletwidget-runtime-fixtures--ready-mixed-row-statuses)
+The [GoodWidgets Storybook](https://goodwidgets.gooddollar.org/) is the authoritative reference for every widget: properties, theming and integration examples. Start with the [overview](https://goodwidgets.gooddollar.org/?path=/docs/start-here-overview--docs) and [embedding a widget](https://goodwidgets.gooddollar.org/?path=/docs/integrators-embedding-a-widget--docs). Source code: [GoodDollar/GoodWidget](https://github.com/GoodDollar/GoodWidget).

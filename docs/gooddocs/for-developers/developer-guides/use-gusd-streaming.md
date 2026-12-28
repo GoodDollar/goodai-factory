@@ -167,3 +167,5 @@ The Celo network requires a 'deployer' to be whitelisted before it can be regist
 9. **G$ token contract on CeloScan** ([Celo Chain Blockchain Explorer](https://celoscan.io/address/0x62b8b11039fcfe5ab0c56e502b1c372a3d2a9c7a?a=0xe738edd568147d3fc4583894ff0ad19d2ced11f8))
 
 ***
+
+See also: the [Streaming widget](../apis-and-sdks/widgets/streaming.md) page, with an interactive demo.

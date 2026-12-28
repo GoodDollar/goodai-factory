@@ -77,3 +77,5 @@ The bridge enforces some transfer limits for security. To make sure your request
 ### Fuse Bridge
 
 Fuse runs a bridge that enables bridging between Ethereum and Fuse. It has an easy-to-use UI here: [https://app.voltage.finance/#/bridge](https://app.voltage.finance/#/bridge)
+
+See also: the [Bridge widget](../for-developers/apis-and-sdks/widgets/bridge.md) page, with an interactive demo for developers.
