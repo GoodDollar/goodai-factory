@@ -1,36 +1,22 @@
 ---
 description: >-
-  Review and QA are one role. Give a second opinion on the code and test the
-  feature as a real user, after the AI agents have reviewed and fixed it.
+  How to review, test and report on a bounty: the technical review, the human QA
+  and the evidence to provide.
 ---
 
-# Review & QA Role
+# Review & QA
 
-As a Review/QA contributor, you are the human check on a bounty. The AI agents have already built the feature, run automated QA and addressed the automated review. Your job is to bring what they can't: a second opinion on the code, and the experience of a real person using the feature.
+You are the human check on a bounty. The AI agents have built the feature, run QA before the pull request and addressed the automated review. You bring an independent opinion on the code and the experience of a real person using the feature. Review and QA are one role, and you do both on the same bounty.
 
-Review and QA are one role. You do both on the same bounty.
+You are assigned once the Bounty Lead has confirmed in a comment on the pull request that it is ready for review. If that confirmation or required evidence is missing, say so on the pull request before you start. How the process works is in the [overview](README.md). The checks are in the [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist).
 
-{% hint style="info" %}
-How you join, and how access works, is in the [Contributor Growth Path](contributor-growth-path.md).
-{% endhint %}
+The AI agents do the fixing. You do not rewrite the solution: you report what is wrong, and the agents fix it on the same pull request.
 
 ***
 
-### Where you come in
+### Technical review: an independent opinion
 
-```
-Draft PR → Automated review and fixes → Bounty Lead confirms the PR checks → Ready for review: You, Review & QA → AI agents pick up your findings and fix → You re-check → Maintainer sign-off
-```
-
-You are assigned once the Bounty Lead has confirmed the draft-to-review checks in a comment on the pull request. If that confirmation is missing, or required evidence is missing, say so on the pull request before you start. See [the draft-to-review gate](README.md#the-draft-to-review-gate).
-
-The AI agents do the fixing. You do not rewrite the solution. You find what is wrong and report it, and the agents pick up your findings, fix them on the same pull request and ask for a re-check.
-
-***
-
-### Technical review: the second opinion
-
-Copilot and Sourcery have reviewed the pull request, and the AI agents have addressed their findings. Do not repeat that work. Review for what the agents are likely to miss:
+Automated reviewers have already looked at the pull request, and the agents have addressed their findings. Your review is an independent opinion. You can recheck anything, including what an automated reviewer covered. Focus on what needs human judgment:
 
 * [ ] Does the solution actually solve what the issue describes?
 * [ ] Are there edge cases or error states not handled?
@@ -46,17 +32,17 @@ You can use your own AI tools to assist, but the review judgment must be yours.
 
 **Submit your review** as **Approve**, **Comment** or **Request Changes**. After approving, request maintainer sign-off.
 
-**✅ Good review comment:**
+**✅ Good review comment (example):**
 
-\`File: StakeModal.tsx — line 147
-
-Issue: The distribute() function does not check whether `amount` exceeds the pool balance before transferring. If it does, the transaction will revert on-chain but state will already be updated on line 143, leaving the contract in an inconsistent state.
-
-Fix: Add a balance check before the state update: require(poolBalance >= amount, "Insufficient pool balance"); Or move the state update after the transfer so it only commits if the transfer succeeds.\`
+> **File:** GoodPool.sol, lines 147-150
+>
+> **Issue:** distribute() sends the tokens on line 147 and only reduces poolBalance on line 150. A recipient contract can call distribute() again from its receive hook before the balance is reduced, and withdraw more than its share.
+>
+> **Fix:** Update poolBalance before the transfer (checks-effects-interactions), or add a reentrancy guard such as OpenZeppelin's nonReentrant.
 
 **❌ Weak comment (not acceptable):**
 
-`"This function looks a bit risky, might want to double check the logic here."`
+> "This function looks a bit risky, might want to double check the logic here."
 
 ***
 
@@ -89,25 +75,31 @@ Post your QA report on the pull request, using the [QA report template](https://
 
 File each bug as a **separate comment** on the pull request, so the agents can pick it up and fix it on its own.
 
-**✅ Good bug report:**
+**✅ Good bug report (example):**
 
-\`Severity: Blocker Summary: Staking flow fails silently when wallet has insufficient G$ balance
-
-Environment: Chrome 123 / MacOS 14.4 / MetaMask 11.9 / Fuse network
-
-Steps to reproduce:
-
-1. Connect wallet with 0 G$ balance
-2. Navigate to the Stake tab
-3. Enter any amount and click Confirm
-
-Expected: Error message — insufficient balance Actual: Modal closes, no error shown, no transaction sent
-
-Evidence: \[screen recording link] Related to this PR? Yes — balance check removed on line 89 of StakeModal.tsx\`
+> **Severity:** Blocker
+>
+> **Summary:** Staking flow fails silently when wallet has insufficient G$ balance
+>
+> **Environment:** Chrome 123 / macOS 14.4 / MetaMask 11.9 / Fuse network
+>
+> **Steps to reproduce:**
+>
+> 1. Connect wallet with 0 G$ balance
+> 2. Navigate to the Stake tab
+> 3. Enter any amount and click Confirm
+>
+> **Expected:** Error message: insufficient balance
+>
+> **Actual:** Modal closes, no error shown, no transaction sent
+>
+> **Evidence:** [screen recording link]
+>
+> **Related to this PR?** Yes, balance check removed on line 89 of StakeModal.tsx
 
 **❌ Weak bug report (not acceptable):**
 
-`"The staking thing doesn't seem to work on my end"`
+> "The staking thing doesn't seem to work on my end"
 
 #### Bug severity
 

@@ -28,58 +28,18 @@ The **GoodBuilders Program** supports teams building on GoodDollar with mentorsh
 
 #### 2. Solve/Review a Bounty
 
-Bounties are how most open source contributors get involved. AI agents build, test and fix each feature. Humans bring the judgment the agents can't. There are three roles in the pipeline:
+Bounties are how most open source contributors get involved. AI agents build, test and fix each feature. Humans bring the judgment, review and QA the agents can't.
 
-**Review & QA** — the role open to contributors today. Technical review and QA are one role. You give a second opinion on the code, after the AI agents have reviewed and fixed it, and you test the feature as a real user would. Your findings go back to the agents, who pick them up and fix them.
-
-**Bounty Lead** — you own the feature. You write the spec, sign off the design and QA scope, and confirm the checks on the pull request before it goes to Review & QA. Bounty Leads are invited by the GoodDollar team. It is not an open assignment.
-
-**Maintainer** — final sign-off before merge and payout approval. Maintainers are invited by the GoodDollar team. It is not an open assignment.
-
-Bounty Lead and Maintainer are reached by invitation. There is no automatic promotion from Review & QA.
-
-New contributors start with the available assignments on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1). Issues are labeled `gd-bounty-<tier>` (for example `gd-bounty-basic`).
-
-{% hint style="info" %}
-[Browse Open Bounties on the GitHub Board](https://github.com/orgs/GoodDollar/projects/5/views/1)
-{% endhint %}
-
-**Bounty tiers.** Every bounty has a tier: Basic, Common, Rare, Epic, Mythic or Legendary. See [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md) for the scope and reward of each tier.
-
-> See [Open Source Contributors](open-source-contributors/) for the full role guide and how to progress.
-
-* We follow the [GitHub contribution guidelines](https://guides.github.com/introduction/flow/) — everything below builds on top of that.
-* The canonical rules live in [CONTRIBUTING.md](https://github.com/GoodDollar/.github/blob/master/CONTRIBUTING.md#3-open-a-draft-then-pass-the-review-gate) and the [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist).
-
-{% hint style="info" %}
-Learn the [growth path for GoodDollar Open Source Contributors](open-source-contributors/contributor-growth-path.md)
-{% endhint %}
-
-**Getting paid.** Payout requests must be submitted using a G$-verified wallet. After your work is assigned, accepted and merged, you request the payout in the **OS Contributors Pool** on Gardens, and the GoodDollar team approves it. See [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md).
+* Browse available bounties on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1). Issues are labeled `gd-bounty-<tier>` (for example `gd-bounty-basic`)
+* Learn who participates and how the process works in [Open Source Contributors](open-source-contributors/)
+* Follow the [contributing rules](https://github.com/GoodDollar/.github/blob/master/CONTRIBUTING.md) and the [GitHub contribution guidelines](https://guides.github.com/introduction/flow/)
+* Contributor roles are by invitation. See the [Growth Path](open-source-contributors/contributor-growth-path.md)
 
 #### 3. Propose Your Own Idea
 
-Have something in mind? Open a contribution proposal as a GitHub issue in the affected repository, using the [OS contribution proposal template](https://github.com/GoodDollar/.github/blob/master/ISSUE_TEMPLATE/OS-Contribution-Proposal.md), and discuss it in the issue comments. A proposal is not an authorization: wait to be assigned before you start.
-
-A proposal is not a payment request. Payment requests are made in Gardens, after the work is merged.
+Have something in mind? Open a contribution proposal as a GitHub issue in the affected repository, using the [OS contribution proposal template](https://github.com/GoodDollar/.github/blob/master/ISSUE_TEMPLATE/OS-Contribution-Proposal.md), and discuss it in the issue comments. A proposal is not an authorization: wait to be assigned before you start. Rewards are requested separately after merge, see [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md).
 
 * Forum: [https://forum.gooddollar.org](https://forum.gooddollar.org)
-
-***
-
-### Summary of how a Bounty Works
-
-Each bounty follows this flow. [Learn more](open-source-contributors/#every-bounty-follows-the-same-path)
-
-```
-Feature request → Bounty Lead spec → AI agents build, test and fix → Draft PR → Maintainer-requested automated review and fixes → Bounty Lead confirms the PR checks → Ready for review: human Review & QA → AI agents fix, human re-checks → Maintainer sign-off → Merge & payout
-```
-
-{% hint style="info" %}
-&#x20;New here?&#x20;
-
-Start with [Open Source Contributors](open-source-contributors/contributor-growth-path.md) to see how to join (Review & QA is the open role), then head over to the [Bounty Tiers](open-source-contributors/payments-for-reviews-contributors-and-qa.md) to understand scope and rewards
-{% endhint %}
 
 ***
 

@@ -31,8 +31,6 @@ Anything touching smart contracts or moving funds is at least Rare.
 
 The AI agents build the feature. The reward goes to the two human roles: **75% to the Bounty Lead** and **25% to the Review & QA contributor**.
 
-The Bounty Lead writes the spec and checks it with AI so it's ready for the agents to build. Bounty Leads are invited by the GoodDollar team. Review and QA are one role, held by one person on the bounty.
-
 | Role                      | Basic   | Common  | Rare          | Epic          | Mythic        | Legendary     |
 | ------------------------- | ------- | ------- | ------------- | ------------- | ------------- | ------------- |
 | Bounty Lead (75%)         | 187,500 | 375,000 | 1,500,000     | 2,512,500     | 3,525,000     | 4,500,000     |
