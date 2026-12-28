@@ -27,12 +27,15 @@ Anything touching smart contracts or moving funds is at least Rare.
 
 ### How the reward is split
 
-The AI agents build the feature. The reward goes to the two human roles: **75% to the Bounty Lead** and **25% to the Review & QA contributor**.
+The AI agents build the feature. The reward goes to the human roles:
 
-| Role                      | Basic   | Common  | Rare          | Epic          | Mythic        | Legendary     |
-| ------------------------- | ------- | ------- | ------------- | ------------- | ------------- | ------------- |
-| Bounty Lead (75%)         | 187,500 | 375,000 | 1,500,000     | 2,512,500     | 3,525,000     | 4,500,000     |
-| Review & QA (25%)         | 62,500  | 125,000 | 500,000       | 837,500       | 1,175,000     | 1,500,000     |
+* **Basic and Common:** the Bounty Lead receives 100%. There is no separate Review & QA reward.
+* **Rare and up:** **75% to the Bounty Lead** and **25% to the Review & QA contributor**.
+
+| Role                      | Basic       | Common      | Rare          | Epic          | Mythic        | Legendary     |
+| ------------------------- | ----------- | ----------- | ------------- | ------------- | ------------- | ------------- |
+| Bounty Lead               | 250,000     | 500,000     | 1,500,000 (75%)     | 2,512,500 (75%)     | 3,525,000 (75%)     | 4,500,000 (75%)     |
+| Review & QA               | none        | none        | 500,000 (25%)       | 837,500 (25%)       | 1,175,000 (25%)     | 1,500,000 (25%)     |
 | **Total bounty (G$)**     | **250,000** | **500,000** | **2,000,000** | **3,350,000** | **4,700,000** | **6,000,000** |
 
 ### Bugs
