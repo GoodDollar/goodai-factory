@@ -26,18 +26,13 @@ The **GoodBuilders Program** supports teams building on GoodDollar with mentorsh
 * Apply: [https://ubi.gd/goodbuilders](https://ubi.gd/goodbuilders)
 * Community Telegram: [https://ubi.gd/GoodBuildersTG](https://ubi.gd/GoodBuildersTG)
 
-#### 2. Solve/Review a Bounty
+#### 2. Review a Bounty
 
-Bounties are how most open source contributors get involved. AI agents build, test and fix each feature. Humans bring the judgment, review and QA the agents can't.
-
-* Browse available bounties on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1). Issues are labeled `gd-bounty-<tier>` (for example `gd-bounty-basic`)
-* Learn who participates and how the process works in [Open Source Contributors](open-source-contributors/)
-* Follow the [contributing rules](https://github.com/GoodDollar/.github/blob/master/CONTRIBUTING.md) and the [GitHub contribution guidelines](https://guides.github.com/introduction/flow/)
-* Contributor roles are by invitation. See the [Growth Path](open-source-contributors/contributor-growth-path.md)
+AI agents build, test and fix the features on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1). Humans review and test them. Roles are by invitation: see [Open Source Contributors](open-source-contributors/). Tiers and rewards are on [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md#bounty-tiers).
 
 #### 3. Propose Your Own Idea
 
-Have something in mind? Open a contribution proposal as a GitHub issue in the affected repository, using the [OS contribution proposal template](https://github.com/GoodDollar/.github/blob/master/ISSUE_TEMPLATE/OS-Contribution-Proposal.md), and discuss it in the issue comments. A proposal is not an authorization: wait to be assigned before you start. Rewards are requested separately after merge, see [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md).
+Have something in mind? Open a contribution proposal as a GitHub issue in the affected repository, using the [OS contribution proposal template](https://github.com/GoodDollar/.github/blob/master/.github/ISSUE_TEMPLATE/OS-Contribution-Proposal.md), and discuss it in the issue comments. A proposal is not an authorization: wait to be assigned before you start. Rewards are requested separately after merge, see [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md).
 
 * Forum: [https://forum.gooddollar.org](https://forum.gooddollar.org)
 

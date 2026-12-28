@@ -36,7 +36,7 @@ You can use your own AI tools to assist, but the review judgment must be yours.
 
 > **File:** GoodPool.sol, lines 147-150
 >
-> **Issue:** distribute() sends the tokens on line 147 and only reduces poolBalance on line 150. A recipient contract can call distribute() again from its receive hook before the balance is reduced, and withdraw more than its share.
+> **Issue:** distribute() makes an external call to the recipient on line 147 and only reduces poolBalance on line 150. If the recipient is a contract or the token has a transfer callback (for example ERC-777), the recipient can call distribute() again from that callback before the balance is reduced, and withdraw more than its share.
 >
 > **Fix:** Update poolBalance before the transfer (checks-effects-interactions), or add a reentrancy guard such as OpenZeppelin's nonReentrant.
 
@@ -77,7 +77,7 @@ File each bug as a **separate comment** on the pull request, so the agents can p
 
 **✅ Good bug report (example):**
 
-> **Severity:** Blocker
+> **Severity:** Major
 >
 > **Summary:** Staking flow fails silently when wallet has insufficient G$ balance
 >
@@ -105,11 +105,11 @@ File each bug as a **separate comment** on the pull request, so the agents can p
 
 | Severity    | Definition                                                                       | Examples                                                                                    |
 | ----------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **Blocker** | Feature broken, data loss, security issue, or breaks an existing working feature | Transaction fails silently, funds sent to wrong address, previously working flow now broken |
+| **Blocker** | Feature broken, data loss, security issue, or breaks an existing working feature | Funds sent to the wrong address, data loss, a previously working flow now broken |
 | **Major**   | Feature works but behaves incorrectly under normal usage                         | Wrong amount shown, confirmation missing, edge case affecting many users                    |
 | **Minor**   | Small cosmetic or UX issue                                                       | Typo, misaligned element, brief flicker                                                     |
 
-When unsure, go one level higher. Maintainers can downgrade. Maintainers may cap bug bonuses per pull request. If a cap applies, it will be stated in the pull request announcement.
+Pick the level that matches the actual impact, and say why if it is borderline. Maintainers can adjust it. Maintainers may cap bug bonuses per pull request. If a cap applies, it will be stated in the pull request announcement.
 
 #### What counts as an accepted bug
 

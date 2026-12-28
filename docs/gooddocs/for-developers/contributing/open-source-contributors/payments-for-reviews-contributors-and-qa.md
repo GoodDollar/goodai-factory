@@ -4,9 +4,7 @@ description: Payout requests must be submitted using a G$-verified wallet.
 
 # Payments for Bounty Leads and Review & QA
 
-Payout requests must be submitted using a G$-verified wallet.
-
-Work that was assigned to you, accepted and merged is normally paid after you request it through Gardens and the GoodDollar team approves it. Unassigned or unapproved work is not eligible for a reward.
+Assigned, accepted and merged work is normally paid after you request it through Gardens and the GoodDollar team approves it. Unassigned or unapproved work is not eligible for a reward.
 
 ### Bounty tiers
 
