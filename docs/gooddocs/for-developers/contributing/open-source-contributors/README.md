@@ -22,17 +22,21 @@ The Bounty Lead is a person. It is not the AI Lead agent, which helps draft the 
 ### How a bounty moves
 
 ```mermaid
-flowchart LR
+flowchart TB
     accTitle: How a GoodDollar bounty moves from spec to merge
     accDescr: A human Bounty Lead approves the feature spec, design and QA scope. AI agents plan, build and test, including required agent QA before the pull request, and open a draft pull request. A maintainer requests automated review and the agents address the findings. The human Bounty Lead confirms all applicable pull request checks, then the pull request is marked Ready for review and assigned to an invited human Review and QA contributor. AI agents fix and retest, and the human re-checks the updated commit, until the maintainer signs off and merges.
-    A["HUMAN<br>Bounty Lead approves<br>spec, design, QA scope"] --> B["AI<br>Agents plan, build, test<br>incl. agent QA before PR"]
-    B --> C["AI<br>Draft PR"]
-    C --> D["HUMAN + AI<br>Maintainer requests automated<br>review, agents fix"]
-    D --> E["HUMAN<br>Bounty Lead confirms<br>PR checks"]
-    E --> F["HUMAN: YOU<br>Review & QA<br>(Ready for review)"]
-    F -->|"findings"| G["AI<br>Agents fix<br>and retest"]
-    G -->|"updated commit,<br>human re-check"| F
-    F -->|"checked"| H["HUMAN<br>Maintainer<br>sign-off and merge"]
+    subgraph R1[" "]
+        direction LR
+        A["HUMAN<br>Bounty Lead approves<br>spec, design, QA scope"] --> B["AI<br>Agents plan, build, test<br>incl. agent QA before PR"] --> C["AI<br>Draft PR"] --> D["HUMAN + AI<br>Maintainer requests automated<br>review, agents fix findings"]
+    end
+    subgraph R2[" "]
+        direction LR
+        E["HUMAN<br>Bounty Lead confirms<br>all applicable PR checks"] --> F["HUMAN: YOU<br>Review & QA<br>Ready for review, invited"]
+        F -->|"findings"| G["AI<br>Agents fix<br>and retest"]
+        G -->|"updated commit:<br>human re-check"| F
+        F -->|"checked"| H["HUMAN<br>Maintainer sign-off<br>and merge"]
+    end
+    R1 --> R2
     classDef human fill:#e7f5ff,stroke:#1c7ed6,color:#000
     classDef ai fill:#f3f0ff,stroke:#7048e8,color:#000
     classDef you fill:#fff3bf,stroke:#e8590c,stroke-width:4px,color:#000
@@ -41,6 +45,8 @@ flowchart LR
     class B,C,G ai
     class D mixed
     class F you
+    style R1 fill:none,stroke:none
+    style R2 fill:none,stroke:none
 ```
 
 Blue steps are human, purple steps are AI agents, and the dashed step is shared. The highlighted step is where you take part. Every pull request starts as a draft. The [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist) defines the checks the Bounty Lead confirms.
