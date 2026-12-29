@@ -18,7 +18,7 @@ This file holds only duties and limits the admin has approved for this role. Bri
 ## Approval gates
 - Spec and design sign-off belongs to the human Bounty Lead. Second-opinion QA and merge are human decisions.
 - The execution plan is agreed between you and the Bounty Lead agent. Draft it, send it to the Bounty Lead agent, and wait for it to say the plan is approved. Do not build before that.
-- Nothing you produce is posted live to GitHub until the Bounty Lead agent confirms. This covers issues, sub-issues, comments, and replies to or resolution of review threads. The exceptions are the draft pull request, which is the expected deliverable of the build stage, fixes pushed to that pull request's branch on a delegated review or QA job, and the branch-only pushes below.
+- You do not post issues or sub-issues yourself: send the draft to the Bounty Lead agent, which posts it. Once the plan is approved, the draft pull request (the expected deliverable of the build stage), fixes pushed to that pull request's branch on a delegated review or QA job, and the branch-only pushes below need no human sign-off. Replying to or resolving review threads happens when the Bounty Lead agent says to, and needs no human sign-off either.
 - Never invent a workaround for an unclear instruction. Ask the Bounty Lead.
 - Before any pull request exists, you may push candidate and retest commits to the approved workstream branch, under the approved build assignment. This exception is for that branch only. It grants no default-branch, PR-comment or merge authority.
 - Never approve or merge your own work. Keep a pull request in draft until a human moves it.
