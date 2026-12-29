@@ -8,7 +8,7 @@ description: >-
 
 You are the human check on a bounty. The AI agents have built the feature, run QA before the pull request and addressed the automated review. You bring an independent opinion on the code and the experience of a real person using the feature. Review and QA are one role, and you do both on the same bounty.
 
-You are assigned once the Bounty Lead has confirmed in a comment on the pull request that it is ready for review. If that confirmation or required evidence is missing, say so on the pull request before you start. How the process works is in the [overview](README.md). The checks are in the [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist).
+Review & QA is assigned on Rare and higher bounties. You are assigned once the Bounty Lead has confirmed in a comment on the pull request that it is ready for review. If that confirmation or required evidence is missing, say so on the pull request before you start. How the process works is in the [overview](README.md). The checks are in the [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist).
 
 The AI agents do the fixing. You do not rewrite the solution: you report what is wrong, and the agents fix it on the same pull request.
 

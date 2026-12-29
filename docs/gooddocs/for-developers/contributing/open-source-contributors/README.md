@@ -49,7 +49,7 @@ flowchart TB
     style R2 fill:none,stroke:none
 ```
 
-Blue steps are human, purple steps are AI agents, and the dashed step is shared. The highlighted step is where you take part. Every pull request starts as a draft. The [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist) defines the checks the Bounty Lead confirms.
+Blue steps are human, purple steps are AI agents, and the dashed step is shared. The highlighted step is where you take part. It applies to Rare and higher bounties, which is where Review & QA is assigned. Every pull request starts as a draft. The [draft-to-review checklist](https://github.com/GoodDollar/.github/blob/master/.github/PULL_REQUEST_TEMPLATE.md#draft-to-review-checklist) defines the checks the Bounty Lead confirms.
 
 ### Rewards
 
