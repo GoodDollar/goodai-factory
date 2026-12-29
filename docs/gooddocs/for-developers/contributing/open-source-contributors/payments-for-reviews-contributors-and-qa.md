@@ -1,10 +1,10 @@
 ---
-description: 'Please note: Payout requests has to be done by a G$ verified wallet.'
+description: Payout requests must be submitted using a G$-verified wallet.
 ---
 
-# Payments for Reviews, contributors & QA
+# Payments for Bounty Leads and Review & QA
 
-You're paid after your PR is merged, to a G$ verified wallet.
+Assigned, accepted and merged work is normally paid after you request it through Gardens and the GoodDollar team approves it. Unassigned or unapproved work is not eligible for a reward.
 
 ### Bounty tiers
 
@@ -18,47 +18,38 @@ You're paid after your PR is merged, to a G$ verified wallet.
 | Legendary | Major features or protocol-level changes   | 6,000,000 |
 
 {% hint style="info" %}
-All bounties are priced in G$. &#x20;
+All bounties are priced in G$.
 
-The tier is set before work starts. Taking longer doesn't change it, but if the scope grows, the GoodDollar team can move it up a tier before more work is done. You keep the bounty even if the new tier is above your level, and the new tier's split applies. A Common bounty that becomes Rare gets a Bounty Lead and a Rare-eligible Reviewer.
+The tier is set before work starts. Taking longer doesn't change it, but if the scope grows, the GoodDollar team can move it up a tier before more work is done. The new tier's amounts then apply to the Bounty Lead and the Review & QA contributor.
 {% endhint %}
 
 Anything touching smart contracts or moving funds is at least Rare.
 
-### Basic & Common
+### How the reward is split
 
-The Contributor gets the full amount: 250,000 G$ for Basic, 500,000 G$ for Common. The GoodDollar team reviews the code. When testing is needed, it's posted as a separate one-off QA task with its own reward.
+The AI agents build the feature. The reward goes to the human roles:
 
-### Rare and above
+* **Basic and Common:** the Bounty Lead receives 100%. There is no separate Review & QA reward.
+* **Rare and up:** **75% to the Bounty Lead** and **25% to the Review & QA contributor**.
 
-These bounties are split 25% to the Bounty Lead, 37.5% to the Contributor and 37.5% to Review and QA.
+| Role                      | Basic       | Common      | Rare          | Epic          | Mythic        | Legendary     |
+| ------------------------- | ----------- | ----------- | ------------- | ------------- | ------------- | ------------- |
+| Bounty Lead               | 250,000     | 500,000     | 1,500,000 (75%)     | 2,512,500 (75%)     | 3,525,000 (75%)     | 4,500,000 (75%)     |
+| Review & QA               | none        | none        | 500,000 (25%)       | 837,500 (25%)       | 1,175,000 (25%)     | 1,500,000 (25%)     |
+| **Total bounty (G$)**     | **250,000** | **500,000** | **2,000,000** | **3,350,000** | **4,700,000** | **6,000,000** |
 
-The Bounty Lead writes the spec and checks it with AI so it's ready for a Contributor, then a Reviewer. Bounty Leads are invited by the GoodDollar team.
+### Bugs
 
-| Role                                      | Rare          | Epic          | Mythic        | Legendary     |
-| ----------------------------------------- | ------------- | ------------- | ------------- | ------------- |
-| Bounty Lead (25%)                         | 500,000       | 837,500       | 1,175,000     | 1,500,000     |
-| Contributor (37.5%)                       | 750,000       | 1,256,250     | 1,762,500     | 2,250,000     |
-| Code Reviewer (30%)                       | 600,000       | 1,005,000     | 1,410,000     | 1,800,000     |
-| QA (7.5%)                                 | 150,000       | 251,250       | 352,500       | 450,000       |
-| Reviewer + QA, posted as one role (37.5%) | 750,000       | 1,256,250     | 1,762,500     | 2,250,000     |
-| **Total bounty (G$)**                     | **2,000,000** | **3,350,000** | **4,700,000** | **6,000,000** |
+Accepted bugs earn 50,000 G$ each on top of the bounty, up to 5 per bounty. A bug counts if it's reproducible, in scope and wasn't there before the pull request.
 
-### QA and bugs
-
-On Rare and above, each bounty is marked QA Open or QA Internal.
-
-* QA Open: anyone can pick it up, first come first served. If no one does within 48 hours, we assign a tester with a track record.
-* QA Internal: the GoodDollar team tests it, and the Code Reviewer gets 30%.
-
-{% hint style="info" icon="face-smiling-hands" %}
-Review and QA go to the same person only when the bounty posts them as one combined role. When they're posted separately, they must be different people, and the flow is: QA reports findings, the Contributor fixes them, the Reviewer confirms the fix, QA retests.
-{% endhint %}
-
-Accepted bugs earn 50,000 G$ each on top of the bounty, up to 5 per bounty. A bug counts if it's reproducible, in scope and wasn't there before the PR.
+See the [Review & QA Role](review-and-qa-role.md) for how to file a finding.
 
 {% hint style="info" %}
 ### How to get paid
+
+{% hint style="warning" %}
+A G$-verified wallet is required. No G$-verified wallet yet? Open one at [goodwallet.xyz](https://goodwallet.xyz) and complete Face Verification in the Claim app. See [GoodWallet](../../../wallet-and-dapps/new-goodwallet.md).
+{% endhint %}
 
 {% hint style="success" %}
 Connect your wallet to [Gardens](https://app.gardens.fund/gardens/42220/0x62b8b11039fcfe5ab0c56e502b1c372a3d2a9c7a/0xf42c9ca2b10010142e2bac34ebdddb0b82177684/94)
@@ -79,4 +70,10 @@ Add: PR link, issue link, bounty tier, your role, payout address
 The GoodDollar team reviews and approves it.
 {% endhint %}
 
-> No verified wallet yet? Open one at [goodwallet.xyz](https://goodwallet.xyz) or claim
+### Partial rewards, rejections and disputes
+
+Partial rewards, rejected submissions, disputes and exceptional cases are decided case by case by the GoodDollar team. Raise them on the pull request or in the [GoodDollar bounties Telegram](https://t.me/gooddollarbounties/4115).
+
+### Source of truth
+
+The canonical payment rules are kept in [PAYMENTS.md](https://github.com/GoodDollar/.github/blob/master/PAYMENTS.md). If this page and PAYMENTS.md differ, PAYMENTS.md applies.

@@ -26,61 +26,26 @@ The **GoodBuilders Program** supports teams building on GoodDollar with mentorsh
 * Apply: [https://ubi.gd/goodbuilders](https://ubi.gd/goodbuilders)
 * Community Telegram: [https://ubi.gd/GoodBuildersTG](https://ubi.gd/GoodBuildersTG)
 
-#### 2. Solve/Review a Bounty&#x20;
+#### 2. Review a Bounty
 
-Bounties are how most open source contributors get involved. There are four roles in the pipeline:
-
-**Contributor** — the AI opens a PR with a first-pass solution. You take it from there: review the AI's code, fix what's wrong, fill gaps, and get it to a standard worth reviewing by a human.
-
-**Reviewer** — a human reviewer checks the Contributor's corrected version. You validate correctness, catch anything still missed, and approve it for QA.
-
-**QA** — test the actual behavior of the changes in a real environment. You confirm the fix works end-to-end and file structured bug reports for anything that doesn't pass.
-
-**Maintainer** — final sign-off before merge and payout approval.
-
-{% hint style="info" %}
-[Browse Open Bounties Github Board](https://github.com/orgs/GoodDollar/projects/5). \
-Issues are labeled `gd-bounty-<tier>` (e.g. `gd-bounty-basic`)
-{% endhint %}
-
-> A single person can hold both Reviewer and QA roles on the same bounty. See \[Open Source Contributors] for the full role guide and how to progress.
-
-* We follow the [GitHub contribution guidelines](https://guides.github.com/introduction/flow/) — everything below builds on top of that.
-
-{% hint style="info" %}
-Learn the [growth path for Gooddollar Open Source Contributors](open-source-contributors/contributor-growth-path.md)&#x20;
-{% endhint %}
+AI agents build, test and fix the features on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1). Humans review and test them. Roles are by invitation: see [Open Source Contributors](open-source-contributors/). Tiers and rewards are on [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md#bounty-tiers).
 
 #### 3. Propose Your Own Idea
 
-Have something in mind? Propose it through the Gardens Pool for Open Source Contributors.
+Have something in mind? Open a contribution proposal as a GitHub issue in the affected repository, using the [OS contribution proposal template](https://github.com/GoodDollar/.github/blob/master/.github/ISSUE_TEMPLATE/OS-Contribution-Proposal.md), and discuss it in the issue comments. A proposal is not an authorization: wait to be assigned before you start. Rewards are requested separately after merge, see [Payments](open-source-contributors/payments-for-reviews-contributors-and-qa.md).
 
 * Forum: [https://forum.gooddollar.org](https://forum.gooddollar.org)
 
 ***
 
-### Summary of how a Bounty Works
-
-Each bounty follows this flow. [Learn more](open-source-contributors/#every-bounty-follows-the-same-path)
-
-```
-Bounty posted → AI opens PR → Contributor fixes AI code → Reviewer checks → QA tests → Maintainer sign-off → Merge & payout
-```
-
-{% hint style="info" %}
-&#x20;New here?&#x20;
-
-Start with  [Open Source Contributors ](open-source-contributors/contributor-growth-path.md)to find the right role for you, then head over to the [Bounty Tiers](open-source-contributors/payments-for-reviews-contributors-and-qa.md) to understand scope and rewards
-{% endhint %}
-
-***
-
 ### Repositories
 
-* [https://github.com/GoodDollar/GoodProtocolUI](https://github.com/GoodDollar/GoodProtocolUI)
-* [https://github.com/GoodDollar/GoodSdks](https://github.com/GoodDollar/GoodSdks)
-* [https://github.com/GoodDollar/GoodCollective](https://github.com/GoodDollar/GoodCollective)
-* [https://github.com/GoodDollar/GoodWeb3-Mono](https://github.com/GoodDollar/GoodWeb3-Mono)
+* [GoodWallet](https://github.com/GoodDollar/GoodWallet) — the wallet and UBI app
+* [GoodWidget](https://github.com/GoodDollar/GoodWidget) — embeddable widgets
+* [GoodSDKs](https://github.com/GoodDollar/GoodSDKs) — SDKs for identity, claim, engagement and savings
+* [GoodProtocolUI](https://github.com/GoodDollar/GoodProtocolUI) — the protocol dApp
+* [GoodCollective](https://github.com/GoodDollar/GoodCollective) — reward and basic-income pools
+* [GoodWeb3-Mono](https://github.com/GoodDollar/GoodWeb3-Mono) — shared Web3 SDK and integrations
 
 ***
 

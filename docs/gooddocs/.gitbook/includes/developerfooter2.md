@@ -6,10 +6,9 @@ title: DeveloperFooter2
 
 There are various ways to earn rewards while working within the GoodDollar Ecosystem.\
 \
-_&#x53;coutgame:_\
-Scoutgame rewards builders who take up pre-defined tasks.\
-Contribute to GoodDollar repositories and earn bounty rewards!\
-More information about the program can be found on our ScoutGame[ page.](https://scoutgame.xyz/info/partner-rewards/gooddollar)\
+_&#x4F;pen Source Contributors:_\
+Take on GoodDollar bounties as a Bounty Lead or a Review & QA contributor.\
+See how the workflow and payouts work on the [Open Source Contributors](https://docs.gooddollar.org/for-developers/contributing/open-source-contributors) page.\
 \
 _&#x47;oodDollar OpenSource Contributors Pool:_\
 The GoodDollar OpenSource Contributors pool is for anyone who wants to contribute more autonomously.\
