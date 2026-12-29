@@ -16,13 +16,14 @@ flowchart LR
     class T,L route
 ```
 
-Review & QA is the contributor role available today. Slack membership is not required for it. Maintainer is a GoodDollar team responsibility rather than an invitation route. Questions go to the [bounty support channel](https://t.me/gooddollarbounties/4115).
+Review & QA is the contributor role available today. Slack membership is not required for it. To express interest, follow the instructions in the [reviewer group thread on GitHub](https://github.com/GoodDollar/GoodWidget/issues/285); the team contacts the people it wants to add. Maintainer is a GoodDollar team responsibility rather than an invitation route. Questions go to the [bounty support channel](https://t.me/gooddollarbounties/4115).
 
 ### Picking up bounties
 
 Start with the bounties available to you on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1).
 
-* Start on Basic or Common bounties. After that, you can take bounties up to one tier above the highest tier you've completed
+* Review & QA is rewarded on Rare and higher bounties. Basic and Common bounties pay the Bounty Lead only, see [Payments](payments-for-reviews-contributors-and-qa.md)
+* After you complete a bounty, you can take bounties up to one tier above the highest tier you've completed
 * Apply in the bounty's issue and wait for the GoodDollar team to assign it to you. Work done before you are assigned is not eligible for a reward
 * If several people ask for the same bounty, we pick based on track record for that kind of work. Newer contributors still get picked when their early work shows promise
 * You can hold different roles on different bounties, but one role on a single bounty. Review and QA are one role

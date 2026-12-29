@@ -11,7 +11,7 @@ Both ways in are by invitation. Neither is a prerequisite for the other:
 * **Review & QA**: invitation to the GitHub Review & QA group (Trusted OS Contributors). You review assigned bounties on GitHub. Slack membership is not required.
 * **Bounty Lead**: a separate invitation into the GoodAI Factory Slack workspace.
 
-Invitations are made by the GoodDollar team. See the [Growth Path](contributor-growth-path.md) for invitations and eligibility. Questions go to the [bounty support channel](https://t.me/gooddollarbounties/4115). Meanwhile, you can follow the open work on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1).
+Invitations are made by the GoodDollar team. To express interest in Review & QA, follow the instructions in the [reviewer group thread on GitHub](https://github.com/GoodDollar/GoodWidget/issues/285). See the [Growth Path](contributor-growth-path.md) for invitations and eligibility. Questions go to the [bounty support channel](https://t.me/gooddollarbounties/4115). Meanwhile, you can follow the open work on the [bounty board](https://github.com/orgs/GoodDollar/projects/5/views/1).
 
 ### The roles
 
