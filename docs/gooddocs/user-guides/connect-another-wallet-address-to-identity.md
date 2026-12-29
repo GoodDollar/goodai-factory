@@ -35,3 +35,5 @@ Use the tool below to connect another wallet address to your verified GoodDollar
 3. Review the details, submit the transaction, and approve it in your wallet.
 
 By following these steps, you will successfully call the `connectAccount` method.
+
+See also: the [Connect a Wallet widget](../for-developers/apis-and-sdks/widgets/connect-a-wallet.md) page, with an interactive demo for developers.

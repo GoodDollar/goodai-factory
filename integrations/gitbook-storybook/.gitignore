@@ -1,0 +1,4 @@
+node_modules/
+.gitbook-dev.yaml
+.env
+.env.*
