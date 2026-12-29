@@ -47,6 +47,10 @@ See the [Review & QA Role](review-and-qa-role.md) for how to file a finding.
 {% hint style="info" %}
 ### How to get paid
 
+{% hint style="warning" %}
+A G$-verified wallet is required. No G$-verified wallet yet? Open one at [goodwallet.xyz](https://goodwallet.xyz) and complete Face Verification in the Claim app. See [GoodWallet](../../../wallet-and-dapps/new-goodwallet.md).
+{% endhint %}
+
 {% hint style="success" %}
 Connect your wallet to [Gardens](https://app.gardens.fund/gardens/42220/0x62b8b11039fcfe5ab0c56e502b1c372a3d2a9c7a/0xf42c9ca2b10010142e2bac34ebdddb0b82177684/94)
 {% endhint %}
@@ -73,5 +77,3 @@ Partial rewards, rejected submissions, disputes and exceptional cases are decide
 ### Source of truth
 
 The canonical payment rules are kept in [PAYMENTS.md](https://github.com/GoodDollar/.github/blob/master/PAYMENTS.md). If this page and PAYMENTS.md differ, PAYMENTS.md applies.
-
-> No G$-verified wallet yet? Open one at [goodwallet.xyz](https://goodwallet.xyz) and complete Face Verification in the Claim app. See [GoodWallet](../../../wallet-and-dapps/new-goodwallet.md).
